@@ -50278,5 +50278,1495 @@
    "fg3m": 0,
    "gradedOn": "2026-11-28"
   }
+ },
+ {
+  "id": "2026-11-28|401910048|buddyhield|boost|ast",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:02:55.527Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Buddy Hield",
+  "key": "buddyhield",
+  "team": "CHI",
+  "opp": "IND",
+  "tags": [
+   "w/o Powell",
+   "high team total"
+  ],
+  "mpg": 19.0625,
+  "minProj": 26.516145833333333,
+  "stat": "ast",
+  "proj": 3.160729748870253,
+  "projRaw": 3.230891683125268,
+  "avg": 2,
+  "back": 0,
+  "starBack": false,
+  "min3": 31.333333333333332,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 22,
+   "of": 30,
+   "pct": 3
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910048",
+  "tip": "2026-11-29T01:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 32,
+   "pts": 19,
+   "reb": 6,
+   "ast": 8,
+   "pra": 33,
+   "fg3m": 5,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910048|buddyhield|boost|pts",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:02:55.527Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Buddy Hield",
+  "key": "buddyhield",
+  "team": "CHI",
+  "opp": "IND",
+  "tags": [
+   "w/o Powell",
+   "high team total"
+  ],
+  "mpg": 19.0625,
+  "minProj": 26.516145833333333,
+  "stat": "pts",
+  "proj": 16.124507202092165,
+  "projRaw": 16.558319876017,
+  "avg": 10.25,
+  "back": 0,
+  "starBack": false,
+  "min3": 31.333333333333332,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 22,
+   "of": 30,
+   "pct": 3
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910048",
+  "tip": "2026-11-29T01:00Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 32,
+   "pts": 19,
+   "reb": 6,
+   "ast": 8,
+   "pra": 33,
+   "fg3m": 5,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910047|christiananderson|boost|pts",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:02:55.527Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Christian Anderson",
+  "key": "christiananderson",
+  "team": "CHA",
+  "opp": "BKN",
+  "tags": [
+   "w/o Allen",
+   "high team total"
+  ],
+  "mpg": 15.5,
+  "minProj": 21.078166666666668,
+  "stat": "pts",
+  "proj": 10.972121818119382,
+  "projRaw": 11.140459325046669,
+  "avg": 7,
+  "back": 0,
+  "starBack": false,
+  "min3": 24.666666666666668,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 14,
+   "of": 30,
+   "pct": -1
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910047",
+  "tip": "2026-11-28T23:00Z",
+  "modes": [
+   "morning",
+   "pregame"
+  ],
+  "result": {
+   "status": "final",
+   "min": 17,
+   "pts": 5,
+   "reb": 2,
+   "ast": 8,
+   "pra": 15,
+   "fg3m": 1,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910047|christiananderson|boost|ast",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:02:55.527Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Christian Anderson",
+  "key": "christiananderson",
+  "team": "CHA",
+  "opp": "BKN",
+  "tags": [
+   "w/o Allen",
+   "high team total"
+  ],
+  "mpg": 15.5,
+  "minProj": 21.078166666666668,
+  "stat": "ast",
+  "proj": 3.303305343720516,
+  "projRaw": 3.3819251522463096,
+  "avg": 2.125,
+  "back": 0,
+  "starBack": false,
+  "min3": 24.666666666666668,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 14,
+   "of": 30,
+   "pct": -1
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910047",
+  "tip": "2026-11-28T23:00Z",
+  "modes": [
+   "morning",
+   "pregame"
+  ],
+  "result": {
+   "status": "final",
+   "min": 17,
+   "pts": 5,
+   "reb": 2,
+   "ast": 8,
+   "pra": 15,
+   "fg3m": 1,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910048|buddyhield|boost|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:02:55.527Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Buddy Hield",
+  "key": "buddyhield",
+  "team": "CHI",
+  "opp": "IND",
+  "tags": [
+   "w/o Powell",
+   "high team total"
+  ],
+  "mpg": 19.0625,
+  "minProj": 26.516145833333333,
+  "stat": "pra",
+  "proj": 23.33473121970139,
+  "projRaw": 23.936003339939205,
+  "avg": 15.125,
+  "back": 0,
+  "starBack": false,
+  "min3": 31.333333333333332,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 22,
+   "of": 30,
+   "pct": 3
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910048",
+  "tip": "2026-11-29T01:00Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 32,
+   "pts": 19,
+   "reb": 6,
+   "ast": 8,
+   "pra": 33,
+   "fg3m": 5,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910050|jabariwalker|boost|reb",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:02:55.527Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Jabari Walker",
+  "key": "jabariwalker",
+  "team": "PHI",
+  "opp": "HOU",
+  "tags": [
+   "w/o Embiid, James, Wade",
+   "blowout risk",
+   "+13.5 underdog",
+   "b2b 2nd night"
+  ],
+  "mpg": 15,
+  "minProj": 20.374969999999998,
+  "stat": "reb",
+  "proj": 7.009828018238329,
+  "projRaw": 7.337806813416485,
+  "avg": 4.5625,
+  "back": 0,
+  "starBack": false,
+  "min3": 20,
+  "rest": 1,
+  "dvp": {
+   "pos": "F",
+   "rank": 5,
+   "of": 30,
+   "pct": -7
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910050",
+  "tip": "2026-11-29T01:30Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 23,
+   "pts": 6,
+   "reb": 5,
+   "ast": 0,
+   "pra": 11,
+   "fg3m": 0,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910046|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:02:55.528Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910046",
+  "tip": "2026-11-28T22:00Z",
+  "home": "WAS",
+  "away": "ORL",
+  "name": "ORL @ WAS",
+  "proj": -1.358821768606424,
+  "projTotal": 224.63127686946433,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 17,
+    "pa": 112.3529411764706,
+    "l10": 110.7,
+    "rank": 17,
+    "of": 30
+   },
+   "home": {
+    "n": 19,
+    "pa": 116.21052631578948,
+    "l10": 119.7,
+    "rank": 22,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "home",
+  "team": "WAS",
+  "line": 6.5,
+  "edge": 5.141178231393576,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "hs": 91,
+   "as": 116,
+   "cover": -18.5,
+   "gradedOn": "2026-11-29"
+  },
+  "close": 6.5
+ },
+ {
+  "id": "2026-11-28|401910048|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:02:55.528Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910048",
+  "tip": "2026-11-29T01:00Z",
+  "home": "CHI",
+  "away": "IND",
+  "name": "IND @ CHI",
+  "proj": 4.018659069857719,
+  "projTotal": 237.0705296316501,
+  "b2b": [
+   "IND"
+  ],
+  "def": {
+   "away": {
+    "n": 19,
+    "pa": 115.47368421052632,
+    "l10": 116.6,
+    "rank": 20,
+    "of": 30
+   },
+   "home": {
+    "n": 18,
+    "pa": 122.55555555555556,
+    "l10": 116.9,
+    "rank": 30,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "home",
+  "team": "CHI",
+  "line": 1.5,
+  "edge": 5.518659069857719,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "hs": 108,
+   "as": 107,
+   "cover": 2.5,
+   "gradedOn": "2026-11-29"
+  },
+  "close": 1.5
+ },
+ {
+  "id": "2026-11-28|401910049|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:02:55.528Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910049",
+  "tip": "2026-11-29T01:00Z",
+  "home": "MIL",
+  "away": "OKC",
+  "name": "OKC @ MIL",
+  "proj": -16.534474678751117,
+  "projTotal": 222.90264241707519,
+  "b2b": [
+   "MIL"
+  ],
+  "def": {
+   "away": {
+    "n": 19,
+    "pa": 110.36842105263158,
+    "l10": 113,
+    "rank": 8,
+    "of": 30
+   },
+   "home": {
+    "n": 20,
+    "pa": 119.85,
+    "l10": 118.1,
+    "rank": 27,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "away",
+  "team": "OKC",
+  "line": -12.5,
+  "edge": 4.034474678751117,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "hs": 119,
+   "as": 111,
+   "cover": -20.5,
+   "gradedOn": "2026-11-29"
+  },
+  "close": -13.5
+ },
+ {
+  "id": "2026-11-28|401910050|anferneesimons|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Anfernee Simons",
+  "key": "anferneesimons",
+  "team": "PHI",
+  "opp": "HOU",
+  "mpg": 22.3,
+  "minProj": 21.66604206666667,
+  "proj": 13.813227736343897,
+  "projRaw": 14.107203438984536,
+  "avg": 13.9,
+  "line": 21.5,
+  "po": 0.1450247191058076,
+  "price": -122,
+  "book": "FanDuel",
+  "prob": 0.6836452759150764,
+  "ev": 0.24401025617333572,
+  "modelP": 0.8549752808941924,
+  "mktP": 0.5123152709359605,
+  "mktEV": -0.06775417911653087,
+  "soft": 0,
+  "why": "model",
+  "fair": {
+   "p": 0.5123152709359605,
+   "book": "BetOnline.ag",
+   "L": 21.5
+  },
+  "l5": [
+   22,
+   19,
+   3,
+   8,
+   24
+  ],
+  "hits": 3,
+  "games": 5,
+  "h2h": null,
+  "tags": [
+   "w/o Embiid, James, Wade",
+   "blowout risk",
+   "+13.5 underdog",
+   "b2b 2nd night"
+  ],
+  "rest": 1,
+  "dvp": {
+   "pos": "G",
+   "rank": 18,
+   "of": 30,
+   "pct": 1
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 19.333333333333332,
+  "gameId": "401910050",
+  "tip": "2026-11-29T01:30Z",
+  "modes": [
+   "board"
+  ],
+  "result": {
+   "status": "final",
+   "min": 18,
+   "pts": 9,
+   "reb": 1,
+   "ast": 0,
+   "pra": 10,
+   "fg3m": 3,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910049|ryanrollins|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Ryan Rollins",
+  "key": "ryanrollins",
+  "team": "MIL",
+  "opp": "OKC",
+  "mpg": 23.833334,
+  "minProj": 25.025375954665336,
+  "proj": 20.066151413665665,
+  "projRaw": 21.183578764432834,
+  "avg": 18.4444441,
+  "line": 27.5,
+  "po": 0.18101550086185747,
+  "price": -122,
+  "book": "FanDuel",
+  "prob": 0.6770449972147978,
+  "ev": 0.23199991296463218,
+  "modelP": 0.8189844991381425,
+  "mktP": 0.5351054952914531,
+  "mktEV": -0.026283442994241013,
+  "soft": 0,
+  "why": "model",
+  "fair": {
+   "p": 0.5351054952914531,
+   "book": "Pinnacle",
+   "L": 27.5
+  },
+  "l5": [
+   24,
+   15,
+   10,
+   8,
+   22
+  ],
+  "hits": 5,
+  "games": 5,
+  "h2h": null,
+  "tags": [
+   "w/o Herro, Jakucionis, Jr., Kuzma",
+   "blowout risk",
+   "+12.5 underdog",
+   "b2b 2nd night"
+  ],
+  "rest": 1,
+  "dvp": {
+   "pos": "G",
+   "rank": 10,
+   "of": 30,
+   "pct": -4
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 23.666666666666668,
+  "gameId": "401910049",
+  "tip": "2026-11-29T01:00Z",
+  "modes": [
+   "board"
+  ],
+  "result": {
+   "status": "final",
+   "min": 38,
+   "pts": 28,
+   "reb": 4,
+   "ast": 6,
+   "pra": 38,
+   "fg3m": 7,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910050|vjedgecombe|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "VJ Edgecombe",
+  "key": "vjedgecombe",
+  "team": "PHI",
+  "opp": "HOU",
+  "mpg": 34.31579,
+  "minProj": 33.2167244192,
+  "proj": 22.3244044522255,
+  "projRaw": 22.47018345919801,
+  "avg": 24.263157999999997,
+  "line": 28.5,
+  "po": 0.23222491660253253,
+  "price": -106,
+  "book": "FanDuel",
+  "prob": 0.624310928795508,
+  "ev": 0.21328350313089284,
+  "modelP": 0.7677750833974675,
+  "mktP": 0.4808467741935484,
+  "mktEV": -0.06552419354838712,
+  "soft": 0,
+  "why": "model",
+  "fair": {
+   "p": 0.4808467741935484,
+   "book": "Pinnacle",
+   "L": 28.5
+  },
+  "l5": [
+   38,
+   25,
+   26,
+   29,
+   21
+  ],
+  "hits": 3,
+  "games": 5,
+  "h2h": {
+   "n": 2,
+   "diff": 2.7
+  },
+  "tags": [
+   "w/o Embiid, James, Wade",
+   "blowout risk",
+   "+13.5 underdog",
+   "b2b 2nd night"
+  ],
+  "rest": 1,
+  "dvp": {
+   "pos": "G",
+   "rank": 18,
+   "of": 30,
+   "pct": 1
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 34.333333333333336,
+  "gameId": "401910050",
+  "tip": "2026-11-29T01:30Z",
+  "modes": [
+   "board"
+  ],
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 14,
+   "reb": 4,
+   "ast": 7,
+   "pra": 25,
+   "fg3m": 1,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910048|nicclaxton|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Nic Claxton",
+  "key": "nicclaxton",
+  "team": "CHI",
+  "opp": "IND",
+  "mpg": 27.826086,
+  "minProj": 27.557173518,
+  "proj": 23.299332385182154,
+  "projRaw": 24.3749883157013,
+  "avg": 22.3333327,
+  "line": 16.5,
+  "po": 0.7864659420527377,
+  "price": -115,
+  "book": "FanDuel",
+  "prob": 0.6473346937499127,
+  "ev": 0.21023442744548893,
+  "modelP": 0.7864659420527377,
+  "mktP": 0.5082034454470878,
+  "mktEV": -0.04988051503370533,
+  "soft": 0,
+  "why": "model",
+  "fair": {
+   "p": 0.5082034454470878,
+   "book": "BetOnline.ag",
+   "L": 16.5
+  },
+  "l5": [
+   19,
+   19,
+   null,
+   12,
+   12
+  ],
+  "hits": 2,
+  "games": 4,
+  "h2h": null,
+  "tags": [
+   "w/o Powell",
+   "high team total"
+  ],
+  "rest": 3,
+  "dvp": {
+   "pos": "C",
+   "rank": 22,
+   "of": 30,
+   "pct": 6
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 27,
+  "gameId": "401910048",
+  "tip": "2026-11-29T01:00Z",
+  "modes": [
+   "board"
+  ],
+  "result": {
+   "status": "final",
+   "min": 18,
+   "pts": 7,
+   "reb": 2,
+   "ast": 1,
+   "pra": 10,
+   "fg3m": 0,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910050|tyresemaxey|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Tyrese Maxey",
+  "key": "tyresemaxey",
+  "team": "PHI",
+  "opp": "HOU",
+  "mpg": 35.68421,
+  "minProj": 33.37847558079999,
+  "proj": 29.965337390853072,
+  "projRaw": 29.798482334920056,
+  "avg": 34.157895100000005,
+  "line": 36.5,
+  "po": 0.2415178784401728,
+  "price": -120,
+  "book": "FanDuel",
+  "prob": 0.6198523474108102,
+  "ev": 0.1363959702531521,
+  "modelP": 0.7584821215598272,
+  "mktP": 0.4812225732617933,
+  "mktEV": -0.11775861568671225,
+  "soft": -1,
+  "why": "model",
+  "fair": {
+   "p": 0.4812225732617933,
+   "book": "Pinnacle",
+   "L": 37.5
+  },
+  "l5": [
+   null,
+   25,
+   29,
+   40,
+   21
+  ],
+  "hits": 3,
+  "games": 4,
+  "h2h": {
+   "n": 2,
+   "diff": 5.8
+  },
+  "tags": [
+   "w/o Embiid, James, Wade",
+   "blowout risk",
+   "+13.5 underdog",
+   "b2b 2nd night"
+  ],
+  "rest": 1,
+  "dvp": {
+   "pos": "G",
+   "rank": 18,
+   "of": 30,
+   "pct": 1
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 33.666666666666664,
+  "gameId": "401910050",
+  "tip": "2026-11-29T01:30Z",
+  "modes": [
+   "board"
+  ],
+  "result": {
+   "status": "final",
+   "min": 26,
+   "pts": 17,
+   "reb": 2,
+   "ast": 7,
+   "pra": 26,
+   "fg3m": 2,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910050|kentaviouscaldwellpope|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Kentavious Caldwell-Pope",
+  "key": "kentaviouscaldwellpope",
+  "team": "PHI",
+  "opp": "HOU",
+  "mpg": 23.55,
+  "minProj": 23.865692900000003,
+  "proj": 10.495032185861312,
+  "projRaw": 10.758622517353963,
+  "avg": 10.15,
+  "line": 14.5,
+  "po": 0.27525739733116894,
+  "price": -125,
+  "book": "FanDuel",
+  "prob": 0.6262157512482724,
+  "ev": 0.1271883522468904,
+  "modelP": 0.7247426026688311,
+  "mktP": 0.5276888998277137,
+  "mktEV": -0.05015998031011526,
+  "soft": 0,
+  "why": "model",
+  "fair": {
+   "p": 0.5276888998277137,
+   "book": "BetOnline.ag",
+   "L": 14.5
+  },
+  "l5": [
+   17,
+   14,
+   6,
+   9,
+   9
+  ],
+  "hits": 4,
+  "games": 5,
+  "h2h": null,
+  "tags": [
+   "w/o Embiid, James, Wade",
+   "blowout risk",
+   "+13.5 underdog",
+   "b2b 2nd night",
+   "day-to-day"
+  ],
+  "rest": 1,
+  "dvp": {
+   "pos": "G",
+   "rank": 18,
+   "of": 30,
+   "pct": 1
+  },
+  "inj": "Day-To-Day",
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 22,
+  "gameId": "401910050",
+  "tip": "2026-11-29T01:30Z",
+  "modes": [
+   "board"
+  ],
+  "result": {
+   "status": "final",
+   "min": 25,
+   "pts": 14,
+   "reb": 2,
+   "ast": 4,
+   "pra": 20,
+   "fg3m": 2,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910048|trejones|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Tre Jones",
+  "key": "trejones",
+  "team": "CHI",
+  "opp": "IND",
+  "mpg": 19.444445,
+  "minProj": 19.732222451666665,
+  "proj": 19.912363638034684,
+  "projRaw": 20.38582950003598,
+  "avg": 17.555555,
+  "line": 23.5,
+  "po": 0.32961244389800903,
+  "price": -111,
+  "book": "FanDuel",
+  "prob": 0.5892955007745394,
+  "ev": 0.12019234831916947,
+  "modelP": 0.670387556101991,
+  "mktP": 0.5082034454470878,
+  "mktEV": -0.033955612708688854,
+  "soft": 0,
+  "why": "model",
+  "fair": {
+   "p": 0.5082034454470878,
+   "book": "BetOnline.ag",
+   "L": 23.5
+  },
+  "l5": [
+   18,
+   20,
+   15,
+   29,
+   22
+  ],
+  "hits": 4,
+  "games": 5,
+  "h2h": {
+   "n": 2,
+   "diff": 1.4
+  },
+  "tags": [
+   "w/o Powell",
+   "high team total"
+  ],
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 22,
+   "of": 30,
+   "pct": 3
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 19.666666666666668,
+  "gameId": "401910048",
+  "tip": "2026-11-29T01:00Z",
+  "modes": [
+   "board"
+  ],
+  "result": {
+   "status": "final",
+   "min": 36,
+   "pts": 19,
+   "reb": 2,
+   "ast": 8,
+   "pra": 29,
+   "fg3m": 0,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910047|moussadiabate|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Moussa Diabate",
+  "key": "moussadiabate",
+  "team": "CHA",
+  "opp": "BKN",
+  "mpg": 30.533333,
+  "minProj": 33.038599862333335,
+  "proj": 24.774909194002703,
+  "projRaw": 26.22889698486789,
+  "avg": 22.799999600000003,
+  "line": 21.5,
+  "po": 0.6461126410475073,
+  "price": -115,
+  "book": "FanDuel",
+  "prob": 0.5771580432472976,
+  "ev": 0.07903460259277373,
+  "modelP": 0.6461126410475073,
+  "mktP": 0.5082034454470878,
+  "mktEV": -0.04988051503370533,
+  "soft": 0,
+  "why": "model",
+  "fair": {
+   "p": 0.5082034454470878,
+   "book": "BetOnline.ag",
+   "L": 21.5
+  },
+  "l5": [
+   26,
+   23,
+   38,
+   23,
+   30
+  ],
+  "hits": 5,
+  "games": 5,
+  "h2h": {
+   "n": 5,
+   "diff": -1.8
+  },
+  "tags": [
+   "high team total",
+   "BKN 30th of 30 vs forwards (+10% pts)"
+  ],
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 30,
+   "of": 30,
+   "pct": 10
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 34.333333333333336,
+  "gameId": "401910047",
+  "tip": "2026-11-28T23:00Z",
+  "modes": [
+   "board",
+   "pregame"
+  ],
+  "result": {
+   "status": "void",
+   "why": "COACH'S DECISION",
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910047|nazreid|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Naz Reid",
+  "key": "nazreid",
+  "team": "CHA",
+  "opp": "BKN",
+  "mpg": 31.764706,
+  "minProj": 35.332156911333335,
+  "proj": 31.994106582615352,
+  "projRaw": 34.28789632462003,
+  "avg": 28.4117656,
+  "line": 28.5,
+  "po": 0.6430725232487322,
+  "price": -120,
+  "book": "FanDuel",
+  "prob": 0.5812638007608667,
+  "ev": 0.06565030139492228,
+  "modelP": 0.6430725232487322,
+  "mktP": 0.5194550782730012,
+  "mktEV": -0.04766568983283115,
+  "soft": 1,
+  "why": "model",
+  "fair": {
+   "p": 0.5194550782730012,
+   "book": "Pinnacle",
+   "L": 29.5
+  },
+  "l5": [
+   24,
+   38,
+   25,
+   33,
+   28
+  ],
+  "hits": 2,
+  "games": 5,
+  "h2h": {
+   "n": 2,
+   "diff": 10.1
+  },
+  "tags": [
+   "high team total",
+   "💰 FanDuel 1 softer than Pinnacle"
+  ],
+  "rest": 3,
+  "dvp": {
+   "pos": "C",
+   "rank": 27,
+   "of": 30,
+   "pct": 10
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 37.333333333333336,
+  "gameId": "401910047",
+  "tip": "2026-11-28T23:00Z",
+  "modes": [
+   "board",
+   "pregame"
+  ],
+  "result": {
+   "status": "final",
+   "min": 38,
+   "pts": 27,
+   "reb": 4,
+   "ast": 2,
+   "pra": 33,
+   "fg3m": 1,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910050|marcussmart|prop|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.434Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Marcus Smart",
+  "key": "marcussmart",
+  "team": "HOU",
+  "opp": "PHI",
+  "mpg": 22.2709676,
+  "minProj": 22.2879096188,
+  "proj": 12.292505320601041,
+  "projRaw": 12.562980066683837,
+  "avg": 12.212903206666667,
+  "line": 9.5,
+  "po": 0.6546173439079028,
+  "price": -130,
+  "book": "FanDuel",
+  "prob": 0.5956778153677065,
+  "ev": 0.053891519496711504,
+  "modelP": 0.6546173439079028,
+  "mktP": 0.5367382868275102,
+  "mktEV": -0.05038610792055881,
+  "soft": 1,
+  "why": "model",
+  "fair": {
+   "p": 0.5367382868275102,
+   "book": "BetOnline.ag",
+   "L": 10.5
+  },
+  "l5": [
+   null,
+   10,
+   7,
+   10,
+   10
+  ],
+  "hits": 3,
+  "games": 4,
+  "h2h": null,
+  "tags": [
+   "blowout risk",
+   "💰 FanDuel 1 softer than BetOnline.ag"
+  ],
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 12,
+   "of": 30,
+   "pct": -3
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 22,
+  "gameId": "401910050",
+  "tip": "2026-11-29T01:30Z",
+  "modes": [
+   "board"
+  ],
+  "result": {
+   "status": "final",
+   "min": 21,
+   "pts": 6,
+   "reb": 3,
+   "ast": 6,
+   "pra": 15,
+   "fg3m": 2,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910047|christiananderson|boost|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.773Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Christian Anderson",
+  "key": "christiananderson",
+  "team": "CHA",
+  "opp": "BKN",
+  "tags": [
+   "high team total"
+  ],
+  "mpg": 15.5,
+  "minProj": 21.078166666666668,
+  "stat": "pra",
+  "proj": 15.624476467956992,
+  "projRaw": 15.937813763440863,
+  "avg": 10.625,
+  "back": 0,
+  "starBack": false,
+  "min3": 24.666666666666668,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 14,
+   "of": 30,
+   "pct": -1
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910047",
+  "tip": "2026-11-28T23:00Z",
+  "modes": [
+   "pregame"
+  ],
+  "result": {
+   "status": "final",
+   "min": 17,
+   "pts": 5,
+   "reb": 2,
+   "ast": 8,
+   "pra": 15,
+   "fg3m": 1,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910047|christiananderson|boost|fg3m",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T22:26:52.773Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Christian Anderson",
+  "key": "christiananderson",
+  "team": "CHA",
+  "opp": "BKN",
+  "tags": [
+   "high team total"
+  ],
+  "mpg": 15.5,
+  "minProj": 21.078166666666668,
+  "stat": "fg3m",
+  "proj": 2.0027430251612905,
+  "projRaw": 2.0942178494623658,
+  "avg": 1.375,
+  "back": 0,
+  "starBack": false,
+  "min3": 24.666666666666668,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 14,
+   "of": 30,
+   "pct": -1
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910047",
+  "tip": "2026-11-28T23:00Z",
+  "modes": [
+   "pregame"
+  ],
+  "result": {
+   "status": "final",
+   "min": 17,
+   "pts": 5,
+   "reb": 2,
+   "ast": 8,
+   "pra": 15,
+   "fg3m": 1,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910048|buddyhield|boost|reb",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T23:24:44.488Z",
+  "kind": "boost",
+  "name": "Buddy Hield",
+  "key": "buddyhield",
+  "team": "CHI",
+  "opp": "IND",
+  "tags": [
+   "w/o Giddey, Powell"
+  ],
+  "mpg": 19.0625,
+  "minProj": 26.516145833333333,
+  "stat": "reb",
+  "proj": 4.156795725170256,
+  "projRaw": 4.309110111645707,
+  "avg": 2.875,
+  "gain": 0.1623183308487679,
+  "gameId": "401910048",
+  "tip": "2026-11-29T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 32,
+   "pts": 19,
+   "reb": 6,
+   "ast": 8,
+   "pra": 33,
+   "fg3m": 5,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910048|buddyhield|boost|fg3m",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-28T23:24:44.488Z",
+  "kind": "boost",
+  "name": "Buddy Hield",
+  "key": "buddyhield",
+  "team": "CHI",
+  "opp": "IND",
+  "tags": [
+   "w/o Giddey, Powell"
+  ],
+  "mpg": 19.0625,
+  "minProj": 26.516145833333333,
+  "stat": "fg3m",
+  "proj": 3.2497142257604366,
+  "projRaw": 3.466023350671547,
+  "avg": 2.3125,
+  "gain": 0.1305603965522697,
+  "gameId": "401910048",
+  "tip": "2026-11-29T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 32,
+   "pts": 19,
+   "reb": 6,
+   "ast": 8,
+   "pra": 33,
+   "fg3m": 5,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910050|jabariwalker|boost|pra",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-29T00:51:02.488Z",
+  "kind": "boost",
+  "name": "Jabari Walker",
+  "key": "jabariwalker",
+  "team": "PHI",
+  "opp": "HOU",
+  "tags": [
+   "w/o Brown, Embiid, James, Wade",
+   "blowout risk",
+   "+13.5 underdog"
+  ],
+  "mpg": 15,
+  "minProj": 20.374969999999998,
+  "stat": "pra",
+  "proj": 19.65799166826131,
+  "projRaw": 20.121958162096796,
+  "avg": 12.3125,
+  "gain": 1.2245926995308842,
+  "gameId": "401910050",
+  "tip": "2026-11-29T01:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 23,
+   "pts": 6,
+   "reb": 5,
+   "ast": 0,
+   "pra": 11,
+   "fg3m": 0,
+   "gradedOn": "2026-11-29"
+  }
+ },
+ {
+  "id": "2026-11-28|401910050|jabariwalker|boost|pts",
+  "sport": "nba",
+  "date": "2026-11-28",
+  "at": "2026-11-29T00:51:02.488Z",
+  "kind": "boost",
+  "name": "Jabari Walker",
+  "key": "jabariwalker",
+  "team": "PHI",
+  "opp": "HOU",
+  "tags": [
+   "w/o Brown, Embiid, James, Wade",
+   "blowout risk",
+   "+13.5 underdog"
+  ],
+  "mpg": 15,
+  "minProj": 20.374969999999998,
+  "stat": "pts",
+  "proj": 10.47827684999401,
+  "projRaw": 10.621169137743438,
+  "avg": 6.6875,
+  "gain": 0.646388690493529,
+  "gameId": "401910050",
+  "tip": "2026-11-29T01:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 23,
+   "pts": 6,
+   "reb": 5,
+   "ast": 0,
+   "pra": 11,
+   "fg3m": 0,
+   "gradedOn": "2026-11-29"
+  }
  }
 ]
