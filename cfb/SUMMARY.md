@@ -1,4 +1,4 @@
-# CFB Lines: weekly review (2026, updated 2026-11-23)
+# CFB Lines: weekly review (2026, updated 2026-11-30)
 
 Every pick the bot sent, graded by `cfb-lines/review.js`. Ledger: `cfb/picks.json`. Lessons so far: `cfb-lines/LEARNINGS.md` on main.
 
@@ -6,33 +6,33 @@ Every pick the bot sent, graded by `cfb-lines/review.js`. Ledger: `cfb/picks.jso
 - Units assume -110 (CFBD has no prices). Breakeven 52.4%.
 - **CLV** = points the closing consensus line moved toward our side (positive = beat the close). It's the early signal: about 50 bets show whether there's an edge, W-L needs hundreds.
 
-## Week 12
+## Week 13
 
 | | graded | W-L-P | win % | units (-110) | beat the close | avg CLV (pts) |
 |---|---|---|---|---|---|---|
-| bets (first-look ✅ spreads) | 21 | 13-7-1 | 65.0% | +4.82u | 33% (7/21) | -0.27 ± 0.31 |
-| all first-look leans | 65 | 30-33-2 | 47.6% | -5.73u | 38% (25/65) | -0.05 ± 0.21 |
-| update card ✅ | 21 | 11-9-1 | 55.0% | +1.00u | 24% (5/21) | -0.55 ± 0.29 |
-| final card ✅ | 23 | 12-11 | 52.2% | -0.09u | 35% (8/23) | -0.14 ± 0.24 |
-| gameday card ✅ | 5 | 5-0 | 100.0% | +4.54u | 60% (3/5) | +0.25 ± 0.14 |
+| bets (first-look ✅ spreads) | 23 | 14-8-1 | 63.6% | +4.73u | 52% (12/23) | +0.71 ± 0.43 |
+| all first-look leans | 68 | 34-33-1 | 50.7% | -2.09u | 40% (27/68) | -0.03 ± 0.24 |
+| update card ✅ | 27 | 15-11-1 | 57.7% | +2.64u | 52% (14/27) | +0.33 ± 0.24 |
+| final card ✅ | 26 | 14-11-1 | 56.0% | +1.73u | 38% (10/26) | -0.13 ± 0.18 |
+| gameday card ✅ | 3 | 1-1-1 | 50.0% | -0.09u | 0% (0/3) | -0.33 ± 0.17 |
 
 ## Season to date
 
 | | graded | W-L-P | win % | units (-110) | beat the close | avg CLV (pts) |
 |---|---|---|---|---|---|---|
-| **bets (first-look ✅ spreads)** | 148 | 77-66-5 | 53.8% | +3.99u | 57% (84/148) | +0.52 ± 0.17 |
-| all first-look leans | 386 | 177-203-6 | 46.6% | -42.11u | 52% (200/386) | +0.26 ± 0.10 |
-| update card ✅ | 84 | 44-38-2 | 53.7% | +2.00u | 48% (40/84) | +0.18 ± 0.15 |
-| final card ✅ | 84 | 45-39 | 53.6% | +1.90u | 42% (35/84) | +0.12 ± 0.11 |
-| gameday card ✅ | 10 | 9-1 | 90.0% | +7.18u | 50% (5/10) | +0.20 ± 0.25 |
-| totals leans, edge 4+ (no ✅: totals are off) | 177 | 93-84 | 52.5% | +0.54u | 63% (111/177) | +0.68 ± 0.14 |
+| **bets (first-look ✅ spreads)** | 171 | 91-74-6 | 55.2% | +8.72u | 56% (96/171) | +0.55 ± 0.15 |
+| all first-look leans | 454 | 211-236-7 | 47.2% | -44.20u | 50% (227/454) | +0.21 ± 0.09 |
+| update card ✅ | 111 | 59-49-3 | 54.6% | +4.63u | 49% (54/111) | +0.22 ± 0.13 |
+| final card ✅ | 110 | 59-50-1 | 54.1% | +3.63u | 41% (45/110) | +0.06 ± 0.10 |
+| gameday card ✅ | 13 | 10-2-1 | 83.3% | +7.09u | 38% (5/13) | +0.08 ± 0.20 |
+| totals leans, edge 4+ (no ✅: totals are off) | 214 | 112-102 | 52.3% | -0.19u | 61% (131/214) | +0.62 ± 0.14 |
 
 ### By model version
 
 | | graded | W-L-P | win % | units (-110) | beat the close | avg CLV (pts) |
 |---|---|---|---|---|---|---|
-| v1 bets | 148 | 77-66-5 | 53.8% | +3.99u | 57% (84/148) | +0.52 ± 0.17 |
-| v1 first-look leans | 386 | 177-203-6 | 46.6% | -42.11u | 52% (200/386) | +0.26 ± 0.10 |
+| v1 bets | 171 | 91-74-6 | 55.2% | +8.72u | 56% (96/171) | +0.55 ± 0.15 |
+| v1 first-look leans | 454 | 211-236-7 | 47.2% | -44.20u | 50% (227/454) | +0.21 ± 0.09 |
 
 ### First-look leans by edge size
 
@@ -40,11 +40,11 @@ The backtest's best sign: the line moving our way should grow with the edge.
 
 | | graded | W-L-P | win % | units (-110) | beat the close | avg CLV (pts) |
 |---|---|---|---|---|---|---|
-| edge 0-2 | 120 | 48-71-1 | 40.3% | -27.37u | 47% (56/120) | -0.01 ± 0.17 |
-| edge 2-4 | 116 | 52-64 | 44.8% | -16.73u | 50% (58/116) | +0.16 ± 0.16 |
-| edge 4-6 | 80 | 45-31-4 | 59.2% | +9.91u | 53% (42/80) | +0.44 ± 0.21 |
-| edge 6-8 | 44 | 18-26 | 40.9% | -9.64u | 57% (25/44) | +0.30 ± 0.34 |
-| edge 8+ | 26 | 14-11-1 | 56.0% | +1.73u | 73% (19/26) | +1.30 ± 0.37 |
+| edge 0-2 | 144 | 59-84-1 | 41.3% | -30.37u | 44% (63/144) | -0.10 ± 0.16 |
+| edge 2-4 | 137 | 61-76 | 44.5% | -20.55u | 48% (66/137) | +0.09 ± 0.15 |
+| edge 4-6 | 91 | 53-34-4 | 60.9% | +14.18u | 51% (46/91) | +0.43 ± 0.20 |
+| edge 6-8 | 53 | 22-31 | 41.5% | -11.00u | 60% (32/53) | +0.44 ± 0.30 |
+| edge 8+ | 29 | 16-11-2 | 59.3% | +3.54u | 69% (20/29) | +1.25 ± 0.35 |
 
 ### Bets by tag (angle tags, first-look ✅ spreads)
 
@@ -52,75 +52,78 @@ Tags are informational: an angle only goes into the model if it beats an out-of-
 
 | | graded | W-L-P | win % | units (-110) | beat the close | avg CLV (pts) |
 |---|---|---|---|---|---|---|
-| **no tags (baseline)** | 26 | 14-11-1 | 56.0% | +1.73u | 58% (15/26) | +0.75 ± 0.30 |
-| out: 3+ players (ours) | 31 | 16-14-1 | 53.3% | +0.54u | 68% (21/31) | +0.73 ± 0.29 |
-| out: 3+ players (theirs) | 30 | 15-13-2 | 53.6% | +0.64u | 63% (19/30) | +0.61 ± 0.29 |
-| out: DB (ours) | 23 | 11-11-1 | 50.0% | -1.00u | 61% (14/23) | +0.50 ± 0.34 |
-| out: DB (theirs) | 23 | 12-10-1 | 54.5% | +0.91u | 65% (15/23) | +0.72 ± 0.35 |
-| out: no report found | 33 | 17-15-1 | 53.1% | +0.45u | 42% (14/33) | -0.26 ± 0.37 |
-| out: OL (ours) | 24 | 13-10-1 | 56.5% | +1.82u | 67% (16/24) | +0.81 ± 0.34 |
-| out: OL (theirs) | 23 | 11-10-2 | 52.4% | -0.00u | 61% (14/23) | +0.68 ± 0.36 |
-| out: QB (ours) | 12 | 4-7-1 | 36.4% | -3.36u | 58% (7/12) | +0.40 ± 0.50 |
+| **no tags (baseline)** | 28 | 15-12-1 | 55.6% | +1.64u | 54% (15/28) | +0.63 ± 0.30 |
+| out: 3+ players (ours) | 37 | 20-16-1 | 55.6% | +2.18u | 68% (25/37) | +0.74 ± 0.26 |
+| out: 3+ players (theirs) | 35 | 18-15-2 | 54.5% | +1.36u | 63% (22/35) | +0.64 ± 0.27 |
+| out: DB (ours) | 27 | 14-12-1 | 53.8% | +0.73u | 59% (16/27) | +0.48 ± 0.32 |
+| out: DB (theirs) | 27 | 14-12-1 | 53.8% | +0.73u | 67% (18/27) | +0.78 ± 0.33 |
+| out: no report found | 44 | 23-20-1 | 53.5% | +0.91u | 45% (20/44) | -0.09 ± 0.30 |
+| out: OL (ours) | 28 | 16-11-1 | 59.3% | +3.54u | 64% (18/28) | +0.77 ± 0.32 |
+| out: OL (theirs) | 28 | 14-12-2 | 53.8% | +0.73u | 61% (17/28) | +0.71 ± 0.33 |
+| out: QB (ours) | 15 | 5-9-1 | 35.7% | -4.46u | 60% (9/15) | +0.63 ± 0.45 |
 | rest: they're off a bye, we aren't | 11 | 6-5 | 54.5% | +0.45u | 73% (8/11) | +0.84 ± 0.46 |
-| rest: we're off a bye, they aren't | 13 | 7-5-1 | 58.3% | +1.36u | 54% (7/13) | +0.25 ± 0.63 |
-| small home crowd: we're home | 14 | 8-6 | 57.1% | +1.27u | 50% (7/14) | +0.29 ± 0.53 |
-| small home crowd: we're the visitor | 32 | 15-17 | 46.9% | -3.37u | 53% (17/32) | +0.43 ± 0.42 |
-| travel (1,000+ mi more): helps us | 14 | 8-6 | 57.1% | +1.27u | 64% (9/14) | +1.13 ± 0.49 |
-| travel (1,000+ mi more): hurts us | 12 | 4-7-1 | 36.4% | -3.36u | 50% (6/12) | -0.44 ± 0.59 |
-| weeknight (Fri) | 15 | 12-3 | 80.0% | +7.91u | 47% (7/15) | +0.82 ± 0.47 |
+| rest: we're off a bye, they aren't | 14 | 8-5-1 | 61.5% | +2.27u | 50% (7/14) | +0.23 ± 0.58 |
+| small home crowd: we're home | 19 | 12-7 | 63.2% | +3.91u | 58% (11/19) | +0.50 ± 0.43 |
+| small home crowd: we're the visitor | 38 | 19-19 | 50.0% | -1.73u | 47% (18/38) | +0.34 ± 0.37 |
+| time zones (2+): helps us | 10 | 7-3 | 70.0% | +3.36u | 60% (6/10) | +0.72 ± 0.56 |
+| travel (1,000+ mi more): helps us | 17 | 10-7 | 58.8% | +2.09u | 71% (12/17) | +1.57 ± 0.51 |
+| travel (1,000+ mi more): hurts us | 14 | 5-8-1 | 38.5% | -3.46u | 43% (6/14) | -0.43 ± 0.51 |
+| weather: wind 15+ mph | 11 | 5-5-1 | 50.0% | -0.45u | 45% (5/11) | +0.75 ± 0.81 |
+| weeknight (Fri) | 20 | 15-5 | 75.0% | +8.63u | 55% (11/20) | +0.95 ± 0.37 |
 
-Rare tags (under 10 graded): altitude climb: helps us (5-2); altitude climb: hurts us (0-4); coming down from altitude: helps us (0-1); coming down from altitude: hurts us (4-2); heat vs home: hurts us (1-0); humidity vs home: helps us (0-1); out: QB (theirs) (3-4-1); rest: they're on a short week (1-2); rest: we're on a short week (2-2); time zones (2+): helps us (6-3); time zones (2+): hurts us (2-3); weather: muggy (dew 68°F+) (5-1); weather: rain (3-2); weather: wind 15+ mph (4-5); weeknight (Thu) (2-5); weeknight (Tue) (3-3); weeknight (Wed) (1-1).
+Rare tags (under 10 graded): altitude climb: helps us (5-2-1); altitude climb: hurts us (0-4); coming down from altitude: helps us (0-1); coming down from altitude: hurts us (4-2); heat vs home: hurts us (1-0); humidity vs home: helps us (0-1); humidity vs home: hurts us (1-0); out: QB (theirs) (3-4-1); rest: they're on a short week (1-2); rest: we're on a short week (2-2); time zones (2+): hurts us (3-3); weather: cold (<35°F) (1-0); weather: muggy (dew 68°F+) (5-1); weather: rain (3-2); weeknight (Thu) (2-5); weeknight (Tue) (4-3); weeknight (Wed) (1-1).
 
 ### All first-look leans by tag (bigger sample)
 
 | | graded | W-L-P | win % | units (-110) | beat the close | avg CLV (pts) |
 |---|---|---|---|---|---|---|
-| **no tags (baseline)** | 55 | 26-27-2 | 49.1% | -3.37u | 49% (27/55) | +0.29 ± 0.21 |
-| altitude climb: helps us | 14 | 11-3 | 78.6% | +7.00u | 79% (11/14) | +1.09 ± 0.36 |
-| altitude climb: hurts us | 12 | 3-9 | 25.0% | -6.27u | 17% (2/12) | -1.04 ± 0.65 |
-| coming down from altitude: helps us | 11 | 5-6 | 45.5% | -1.45u | 45% (5/11) | +0.18 ± 0.71 |
+| **no tags (baseline)** | 60 | 28-30-2 | 48.3% | -4.55u | 48% (29/60) | +0.22 ± 0.20 |
+| altitude climb: helps us | 18 | 14-3-1 | 82.4% | +9.73u | 72% (13/18) | +1.22 ± 0.36 |
+| altitude climb: hurts us | 14 | 4-10 | 28.6% | -6.36u | 21% (3/14) | -0.91 ± 0.56 |
+| coming down from altitude: helps us | 13 | 7-6 | 53.8% | +0.36u | 46% (6/13) | +0.13 ± 0.60 |
 | coming down from altitude: hurts us | 13 | 5-8 | 38.5% | -3.46u | 77% (10/13) | +0.60 ± 0.36 |
-| out: 3+ players (ours) | 85 | 39-45-1 | 46.4% | -9.55u | 61% (52/85) | +0.54 ± 0.19 |
-| out: 3+ players (theirs) | 88 | 41-45-2 | 47.7% | -7.73u | 57% (50/88) | +0.45 ± 0.18 |
-| out: DB (ours) | 67 | 30-36-1 | 45.5% | -8.73u | 60% (40/67) | +0.49 ± 0.22 |
-| out: DB (theirs) | 71 | 33-37-1 | 47.1% | -7.00u | 56% (40/71) | +0.49 ± 0.21 |
-| out: no report found | 92 | 40-51-1 | 44.0% | -14.64u | 47% (43/92) | -0.22 ± 0.20 |
-| out: OL (ours) | 65 | 32-32-1 | 50.0% | -2.91u | 57% (37/65) | +0.51 ± 0.22 |
-| out: OL (theirs) | 65 | 29-34-2 | 46.0% | -7.64u | 62% (40/65) | +0.60 ± 0.23 |
-| out: QB (ours) | 27 | 9-17-1 | 34.6% | -8.82u | 44% (12/27) | +0.05 ± 0.41 |
-| out: QB (theirs) | 18 | 8-9-1 | 47.1% | -1.73u | 89% (16/18) | +1.46 ± 0.35 |
-| rest: they're off a bye, we aren't | 35 | 12-23 | 34.3% | -12.09u | 57% (20/35) | +0.31 ± 0.33 |
-| rest: we're off a bye, they aren't | 27 | 10-16-1 | 38.5% | -6.91u | 41% (11/27) | -0.05 ± 0.34 |
-| rest: we're on a short week | 10 | 2-8 | 20.0% | -6.18u | 70% (7/10) | +1.10 ± 0.46 |
-| small home crowd: we're home | 52 | 27-25 | 51.9% | -0.46u | 50% (26/52) | +0.34 ± 0.24 |
-| small home crowd: we're the visitor | 75 | 31-44 | 41.3% | -15.82u | 53% (40/75) | +0.23 ± 0.23 |
-| time zones (2+): helps us | 31 | 15-16 | 48.4% | -2.37u | 58% (18/31) | +0.74 ± 0.28 |
-| time zones (2+): hurts us | 25 | 10-15 | 40.0% | -5.91u | 48% (12/25) | +0.11 ± 0.46 |
-| travel (1,000+ mi more): helps us | 48 | 21-27 | 43.8% | -7.91u | 56% (27/48) | +0.68 ± 0.26 |
-| travel (1,000+ mi more): hurts us | 46 | 17-28-1 | 37.8% | -12.55u | 48% (22/46) | +0.09 ± 0.32 |
+| out: 3+ players (ours) | 113 | 53-59-1 | 47.3% | -10.82u | 58% (65/113) | +0.45 ± 0.17 |
+| out: 3+ players (theirs) | 115 | 54-59-2 | 47.8% | -9.91u | 54% (62/115) | +0.41 ± 0.16 |
+| out: DB (ours) | 92 | 42-49-1 | 46.2% | -10.82u | 54% (50/92) | +0.34 ± 0.19 |
+| out: DB (theirs) | 94 | 45-48-1 | 48.4% | -7.09u | 55% (52/94) | +0.45 ± 0.19 |
+| out: no report found | 119 | 53-65-1 | 44.9% | -16.82u | 43% (51/119) | -0.31 ± 0.18 |
+| out: OL (ours) | 82 | 41-40-1 | 50.6% | -2.73u | 54% (44/82) | +0.40 ± 0.19 |
+| out: OL (theirs) | 84 | 37-45-2 | 45.1% | -11.37u | 58% (49/84) | +0.53 ± 0.20 |
+| out: QB (ours) | 39 | 12-26-1 | 31.6% | -15.09u | 44% (17/39) | +0.04 ± 0.32 |
+| out: QB (theirs) | 23 | 11-11-1 | 50.0% | -1.00u | 83% (19/23) | +1.30 ± 0.35 |
+| rest: they're off a bye, we aren't | 36 | 12-24 | 33.3% | -13.09u | 56% (20/36) | +0.25 ± 0.33 |
+| rest: they're on a short week | 10 | 2-8 | 20.0% | -6.18u | 60% (6/10) | +0.55 ± 0.64 |
+| rest: we're off a bye, they aren't | 28 | 11-16-1 | 40.7% | -6.00u | 39% (11/28) | -0.04 ± 0.32 |
+| rest: we're on a short week | 11 | 2-9 | 18.2% | -7.18u | 64% (7/11) | +0.80 ± 0.51 |
+| small home crowd: we're home | 63 | 33-30 | 52.4% | -0.00u | 48% (30/63) | +0.17 ± 0.24 |
+| small home crowd: we're the visitor | 88 | 37-51 | 42.0% | -17.37u | 49% (43/88) | +0.14 ± 0.21 |
+| time zones (2+): helps us | 36 | 20-16 | 55.6% | +2.18u | 58% (21/36) | +0.87 ± 0.28 |
+| time zones (2+): hurts us | 28 | 12-16 | 42.9% | -5.09u | 46% (13/28) | +0.02 ± 0.42 |
+| travel (1,000+ mi more): helps us | 56 | 28-28 | 50.0% | -2.55u | 57% (32/56) | +0.86 ± 0.26 |
+| travel (1,000+ mi more): hurts us | 52 | 19-32-1 | 37.3% | -14.73u | 44% (23/52) | -0.01 ± 0.29 |
 | weather: muggy (dew 68°F+) | 18 | 12-6 | 66.7% | +4.91u | 56% (10/18) | +0.96 ± 0.39 |
 | weather: rain | 12 | 6-6 | 50.0% | -0.55u | 75% (9/12) | +1.13 ± 0.66 |
-| weather: wind 15+ mph | 26 | 14-12 | 53.8% | +0.73u | 62% (16/26) | +0.82 ± 0.37 |
-| weeknight (Fri) | 58 | 29-29 | 50.0% | -2.64u | 55% (32/58) | +0.53 ± 0.24 |
-| weeknight (Thu) | 17 | 4-13 | 23.5% | -9.36u | 59% (10/17) | +0.74 ± 0.45 |
-| weeknight (Tue) | 13 | 8-5 | 61.5% | +2.27u | 62% (8/13) | +0.37 ± 0.44 |
+| weather: wind 15+ mph | 30 | 17-12-1 | 58.6% | +3.45u | 57% (17/30) | +0.64 ± 0.33 |
+| weeknight (Fri) | 71 | 38-33 | 53.5% | +1.54u | 56% (40/71) | +0.59 ± 0.21 |
+| weeknight (Thu) | 18 | 4-14 | 22.2% | -10.36u | 56% (10/18) | +0.57 ± 0.46 |
+| weeknight (Tue) | 15 | 10-5 | 66.7% | +4.09u | 60% (9/15) | +0.43 ± 0.44 |
 | weeknight (Wed) | 12 | 5-7 | 41.7% | -2.46u | 50% (6/12) | +0.13 ± 0.47 |
 
-Rare tags (under 10 graded): heat vs home: helps us (1-2); heat vs home: hurts us (1-0); humidity vs home: helps us (2-2); humidity vs home: hurts us (2-2); neutral site (1-1); rest: they're on a short week (2-7); weather: cold (<35°F) (0-1); weather: hot (88°F+) (0-3).
+Rare tags (under 10 graded): heat vs home: helps us (1-2); heat vs home: hurts us (1-0); humidity vs home: helps us (2-2); humidity vs home: hurts us (4-2); neutral site (1-1); weather: cold (<35°F) (2-2); weather: hot (88°F+) (0-3).
 
 ### Bets by situation
 
 | | graded | W-L-P | win % | units (-110) | beat the close | avg CLV (pts) |
 |---|---|---|---|---|---|---|
-| we're home | 70 | 36-32-2 | 52.9% | +0.72u | 59% (41/70) | +0.73 ± 0.20 |
-| we're the visitor | 78 | 41-34-3 | 54.7% | +3.27u | 55% (43/78) | +0.34 ± 0.26 |
-| favorite | 29 | 12-17 | 41.4% | -6.09u | 55% (16/29) | +0.51 ± 0.32 |
-| underdog | 119 | 65-49-5 | 57.0% | +10.08u | 57% (68/119) | +0.53 ± 0.19 |
-| line under 7 | 61 | 35-23-3 | 60.3% | +8.82u | 67% (41/61) | +0.94 ± 0.22 |
-| line 7-13.5 | 44 | 21-22-1 | 48.8% | -2.91u | 55% (24/44) | +0.23 ± 0.33 |
-| line 14+ | 43 | 21-21-1 | 50.0% | -1.91u | 44% (19/43) | +0.23 ± 0.32 |
-| conference game | 141 | 72-64-5 | 52.9% | +1.45u | 57% (80/141) | +0.48 ± 0.17 |
-| non-conference | 7 | 5-2 | 71.4% | +2.55u | 57% (4/7) | +1.29 ± 0.78 |
+| we're home | 83 | 44-36-3 | 55.0% | +4.00u | 60% (50/83) | +0.81 ± 0.19 |
+| we're the visitor | 88 | 47-38-3 | 55.3% | +4.72u | 52% (46/88) | +0.30 ± 0.24 |
+| favorite | 32 | 14-18 | 43.8% | -5.27u | 53% (17/32) | +0.41 ± 0.30 |
+| underdog | 139 | 77-56-6 | 57.9% | +13.99u | 57% (79/139) | +0.58 ± 0.18 |
+| line under 7 | 72 | 42-27-3 | 60.9% | +11.18u | 65% (47/72) | +0.91 ± 0.21 |
+| line 7-13.5 | 53 | 28-24-1 | 53.8% | +1.45u | 55% (29/53) | +0.34 ± 0.29 |
+| line 14+ | 46 | 21-23-2 | 47.7% | -3.91u | 43% (20/46) | +0.21 ± 0.31 |
+| conference game | 158 | 82-71-5 | 53.6% | +3.54u | 57% (90/158) | +0.49 ± 0.16 |
+| non-conference | 13 | 9-3-1 | 75.0% | +5.18u | 46% (6/13) | +1.19 ± 0.68 |
 
 ### By week (bets)
 
@@ -134,29 +137,32 @@ Rare tags (under 10 graded): heat vs home: helps us (1-2); heat vs home: hurts u
 | 10 | 12-11-1 | -0.09u | 67% | +0.77 ± 0.37 | 56% |
 | 11 | 10-11-1 | -1.91u | 59% | +0.17 ± 0.49 | 62% |
 | 12 | 13-7-1 | +4.82u | 33% | -0.27 ± 0.31 | 38% |
+| 13 | 14-8-1 | +4.73u | 52% | +0.71 ± 0.43 | 40% |
 
-## Week 12 bets
+## Week 13 bets
 
-- W ECU @ ARMY: ECU +5.5 (edge 11.7), final ECU 10-6 ARMY, CLV +1 [rest: they're off a bye, we aren't, out: no report found]
-- W CSU @ FRES: CSU +21 (edge 11.6), final CSU 42-49 FRES, CLV +0.5 [coming down from altitude: hurts us, out: no report found]
-- L UTEP @ AF: UTEP +22.5 (edge 10.1), final UTEP 3-52 AF, CLV -0.5 [altitude climb: hurts us, out: no report found, weeknight (Fri)]
-- W UCLA @ MICH: MICH +5.5 (edge 9.8), final UCLA 16-18 MICH, CLV +2 [travel (1,000+ mi more): helps us, time zones (2+): helps us, out: OL (ours), out: 3+ players (ours), out: QB (theirs), out: OL (theirs), out: 3+ players (theirs)]
-- W ODU @ CONN: ODU +14 (edge 8.6), final ODU 21-29 CONN, CLV +0 [rest: we're off a bye, they aren't]
-- W NIU @ NDSU: NIU +24.5 (edge 8.4), final NIU 25-31 NDSU, CLV -0.75 [small home crowd: we're the visitor, out: no report found]
-- W RUTG @ PSU: RUTG +24.5 (edge 7.5), final RUTG 25-24 PSU, CLV -0.25 [out: QB (ours), out: OL (ours), out: DB (ours), out: 3+ players (ours), out: OL (theirs), out: DB (theirs), out: 3+ players (theirs)]
-- L WKU @ LIB: WKU +16.5 (edge 7), final WKU 14-45 LIB, CLV -1.75 [small home crowd: we're the visitor, out: no report found]
-- L OSU @ NEB: OSU -2.5 (edge 6.4), final OSU 28-31 NEB, CLV +1 [out: QB (ours), out: OL (ours), out: DB (ours), out: 3+ players (ours), out: DB (theirs), out: 3+ players (theirs)]
-- W EMU @ WMU: EMU +14.5 (edge 6.2), final EMU 27-34 WMU, CLV -3.5 [rest: we're off a bye, they aren't, small home crowd: we're the visitor, out: no report found, weeknight (Tue)]
-- L STAN @ CAL: CAL +2.5 (edge 5.8), final STAN 44-28 CAL, CLV +0 [out: OL (ours), out: DB (ours), out: 3+ players (ours), out: OL (theirs), out: DB (theirs), out: 3+ players (theirs)]
-- W ARIZ @ KSU: KSU +9.5 (edge 5.5), final ARIZ 35-28 KSU, CLV -0.5 [out: QB (ours), out: OL (ours), out: 3+ players (ours), out: DB (theirs), out: 3+ players (theirs), weeknight (Fri)]
-- L UGA @ SC: SC +16.5 (edge 5.5), final UGA 34-6 SC, CLV +1 [weather: rain, out: OL (ours), out: DB (ours), out: 3+ players (ours)]
-- P OKST @ ASU: ASU +3 (edge 5.4), final OKST 30-27 ASU, CLV -0.25 [out: OL (theirs), out: 3+ players (theirs)]
-- W WAKE @ GT: GT +21.5 (edge 4.7), final WAKE 50-29 GT, CLV -0.75 [out: OL (ours), out: DB (ours), out: 3+ players (ours), out: OL (theirs), out: DB (theirs), out: 3+ players (theirs), weeknight (Fri)]
-- W MTSU @ SHSU: SHSU +6.5 (edge 4.7), final MTSU 31-28 SHSU, CLV +0.5 [small home crowd: we're home, out: no report found]
-- W CLEM @ DUKE: CLEM +11.5 (edge 4.6), final CLEM 20-10 DUKE, CLV +0 [out: QB (ours), out: OL (ours), out: DB (ours), out: 3+ players (ours), out: QB (theirs), out: OL (theirs), out: DB (theirs), out: 3+ players (theirs), weeknight (Fri)]
-- L COLO @ CIN: COLO +3.5 (edge 4.4), final COLO 28-35 CIN, CLV +0.5 [coming down from altitude: hurts us, travel (1,000+ mi more): hurts us, time zones (2+): hurts us, out: DB (ours), out: 3+ players (ours), out: DB (theirs), out: 3+ players (theirs)]
-- L ARST @ LT: ARST +14.5 (edge 4.4), final ARST 3-48 LT, CLV +0 [small home crowd: we're the visitor, out: no report found]
-- W USA @ USM: USM +5.5 (edge 4.3), final USA 40-35 USM, CLV +0 [out: no report found]
-- W SDSU @ BOIS: SDSU +16.5 (edge 4), final SDSU 22-20 BOIS, CLV -4 [out: no report found]
+- W M-OH @ WMU: M-OH +7.5 (edge 9.2), final M-OH 28-24 WMU, CLV +3.25 [small home crowd: we're the visitor, weather: cold (<35°F), out: no report found, weeknight (Tue)]
+- W MICH @ OSU: OSU -10.5 (edge 8.9), final MICH 0-45 OSU, CLV -0.25 [out: QB (ours), out: OL (ours), out: DB (ours), out: 3+ players (ours), out: OL (theirs), out: 3+ players (theirs)]
+- P BOIS @ CSU: CSU +21 (edge 8.9), final BOIS 49-28 CSU, CLV -0.5 [altitude climb: helps us, weather: wind 15+ mph]
+- L USC @ UCLA: UCLA +7 (edge 7.6), final USC 45-10 UCLA, CLV +2.75 [out: QB (ours), out: OL (ours), out: 3+ players (ours), out: OL (theirs), out: DB (theirs), out: 3+ players (theirs)]
+- L SHSU @ FIU: SHSU +11.5 (edge 7.5), final SHSU 16-28 FIU, CLV -0.75 [travel (1,000+ mi more): hurts us, small home crowd: we're the visitor, out: no report found]
+- L ARMY @ RICE: RICE +6.5 (edge 7.3), final ARMY 35-17 RICE, CLV +2 [travel (1,000+ mi more): helps us, out: no report found]
+- L GT @ UGA: GT +35.5 (edge 7.1), final GT 0-63 UGA, CLV -2
+- W TEX @ TA&M: TA&M +11.5 (edge 6.9), final TEX 16-6 TA&M, CLV +1.5 [out: OL (ours), out: DB (ours), out: 3+ players (ours), out: OL (theirs), out: DB (theirs), out: 3+ players (theirs), weeknight (Fri)]
+- L MSST @ MISS: MSST +19.5 (edge 6.8), final MSST 17-41 MISS, CLV +2.25 [out: QB (ours), out: DB (ours), out: 3+ players (ours), out: OL (theirs), out: DB (theirs), out: 3+ players (theirs), weeknight (Fri)]
+- W KU @ OKST: KU +6.5 (edge 6.7), final KU 47-49 OKST, CLV +0.75 [out: 3+ players (ours)]
+- W BUF @ AKR: AKR +8.5 (edge 6.1), final BUF 17-9 AKR, CLV +1 [small home crowd: we're home, out: no report found, weeknight (Fri)]
+- W NDSU @ SJSU: SJSU +12.5 (edge 6), final NDSU 38-31 SJSU, CLV +2.5 [travel (1,000+ mi more): helps us, time zones (2+): helps us, small home crowd: we're home, weeknight (Fri)]
+- L APP @ USA: APP +3 (edge 5.9), final APP 13-20 USA, CLV -0.5 [small home crowd: we're the visitor, out: no report found, weeknight (Fri)]
+- W UL @ GAST: GAST +6 (edge 5.6), final UL 40-38 GAST, CLV +1.75 [small home crowd: we're home, out: no report found]
+- W ORST @ FRES: ORST +1.5 (edge 5.4), final ORST 38-10 FRES, CLV +0
+- W SAC @ HAW: SAC +13.5 (edge 5.4), final SAC 13-16 HAW, CLV +0 [rest: we're off a bye, they aren't, humidity vs home: hurts us, travel (1,000+ mi more): hurts us, time zones (2+): hurts us, small home crowd: we're the visitor]
+- W PSU @ MD: MD +7.5 (edge 5), final PSU 27-26 MD, CLV -2 [out: OL (ours), out: DB (ours), out: 3+ players (ours), out: OL (theirs), out: DB (theirs), out: 3+ players (theirs)]
+- W UAB @ UNT: UNT -4.5 (edge 5), final UAB 8-23 UNT, CLV -1.75 [small home crowd: we're home, weather: wind 15+ mph, out: no report found]
+- W JXST @ DEL: JXST +2.5 (edge 4.8), final JXST 28-14 DEL, CLV -0.5 [small home crowd: we're the visitor, out: no report found]
+- L CMU @ BALL: BALL +5.5 (edge 4.5), final CMU 17-10 BALL, CLV +2 [small home crowd: we're home, out: no report found]
+- W MASS @ BGSU: MASS +1.5 (edge 4.4), final MASS 16-13 BGSU, CLV -2.25 [small home crowd: we're the visitor, out: no report found]
+- W SDSU @ WSU: WSU +3 (edge 4.2), final SDSU 14-20 WSU, CLV +6.5 [travel (1,000+ mi more): helps us]
+- L FAU @ ECU: ECU -2.5 (edge 4.1), final FAU 42-16 ECU, CLV +0.5 [out: no report found]
 
 Weeks with "seeded" picks were rebuilt from run logs (our number rounded to 0.5, no availability or kickoff-weather fields).
