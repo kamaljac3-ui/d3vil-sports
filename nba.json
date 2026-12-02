@@ -53649,5 +53649,361 @@
    "fg3m": 0,
    "gradedOn": "2026-11-30"
   }
+ },
+ {
+  "id": "2026-12-01|401910069|krismurray|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-01",
+  "at": "2026-12-01T05:34:25.716Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "PHI",
+  "tags": [
+   "w/o Boozer, Edey, Grant"
+  ],
+  "mpg": 15.294118,
+  "minProj": 24.95980406733333,
+  "stat": "pts",
+  "proj": 6.543712238204501,
+  "projRaw": 6.483877222086751,
+  "avg": 3.6470587,
+  "back": 0,
+  "starBack": false,
+  "min3": 31.333333333333332,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 21,
+   "of": 30,
+   "pct": 2
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910069",
+  "tip": "2026-12-02T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 30,
+   "pts": 7,
+   "reb": 7,
+   "ast": 3,
+   "pra": 17,
+   "fg3m": 1,
+   "gradedOn": "2026-12-02"
+  }
+ },
+ {
+  "id": "2026-12-01|401910069|krismurray|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-01",
+  "at": "2026-12-01T05:34:25.716Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "PHI",
+  "tags": [
+   "w/o Boozer, Edey, Grant"
+  ],
+  "mpg": 15.294118,
+  "minProj": 24.95980406733333,
+  "stat": "pra",
+  "proj": 11.384804626208922,
+  "projRaw": 11.539813927602616,
+  "avg": 6.4705881000000005,
+  "back": 0,
+  "starBack": false,
+  "min3": 31.333333333333332,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 21,
+   "of": 30,
+   "pct": 2
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910069",
+  "tip": "2026-12-02T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 30,
+   "pts": 7,
+   "reb": 7,
+   "ast": 3,
+   "pra": 17,
+   "fg3m": 1,
+   "gradedOn": "2026-12-02"
+  }
+ },
+ {
+  "id": "2026-12-01|401910069|krismurray|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-01",
+  "at": "2026-12-01T05:34:25.716Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "PHI",
+  "tags": [
+   "w/o Boozer, Edey, Grant"
+  ],
+  "mpg": 15.294118,
+  "minProj": 24.95980406733333,
+  "stat": "reb",
+  "proj": 3.1855835806053765,
+  "projRaw": 3.2780993424685527,
+  "avg": 1.8235294,
+  "back": 0,
+  "starBack": false,
+  "min3": 31.333333333333332,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 21,
+   "of": 30,
+   "pct": 2
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910069",
+  "tip": "2026-12-02T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 30,
+   "pts": 7,
+   "reb": 7,
+   "ast": 3,
+   "pra": 17,
+   "fg3m": 1,
+   "gradedOn": "2026-12-02"
+  }
+ },
+ {
+  "id": "2026-12-01|401910075|kylefilipowski|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-01",
+  "at": "2026-12-01T05:34:25.716Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kyle Filipowski",
+  "key": "kylefilipowski",
+  "team": "UTA",
+  "opp": "GSW",
+  "tags": [
+   "w/o Mykhailiuk",
+   "high team total"
+  ],
+  "mpg": 11.2926412,
+  "minProj": 16.365527482266668,
+  "stat": "pts",
+  "proj": 7.868967924794246,
+  "projRaw": 7.877416324704781,
+  "avg": 4.761038733333333,
+  "back": 0,
+  "starBack": false,
+  "min3": 19.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 26,
+   "of": 30,
+   "pct": 6
+  },
+  "h2h": {
+   "n": 4,
+   "diff": 12.4
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910075",
+  "tip": "2026-12-02T03:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 9,
+   "pts": 8,
+   "reb": 5,
+   "ast": 0,
+   "pra": 13,
+   "fg3m": 1,
+   "gradedOn": "2026-12-02"
+  }
+ },
+ {
+  "id": "2026-12-01|401910075|kylefilipowski|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-01",
+  "at": "2026-12-01T05:34:25.716Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kyle Filipowski",
+  "key": "kylefilipowski",
+  "team": "UTA",
+  "opp": "GSW",
+  "tags": [
+   "w/o Mykhailiuk",
+   "high team total"
+  ],
+  "mpg": 11.2926412,
+  "minProj": 16.365527482266668,
+  "stat": "pra",
+  "proj": 15.080979495516942,
+  "projRaw": 15.374020223565294,
+  "avg": 9.610389479999998,
+  "back": 0,
+  "starBack": false,
+  "min3": 19.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 26,
+   "of": 30,
+   "pct": 6
+  },
+  "h2h": {
+   "n": 4,
+   "diff": 12.4
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910075",
+  "tip": "2026-12-02T03:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 9,
+   "pts": 8,
+   "reb": 5,
+   "ast": 0,
+   "pra": 13,
+   "fg3m": 1,
+   "gradedOn": "2026-12-02"
+  }
+ },
+ {
+  "id": "2026-12-01|401910075|kylefilipowski|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-01",
+  "at": "2026-12-01T05:34:25.716Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kyle Filipowski",
+  "key": "kylefilipowski",
+  "team": "UTA",
+  "opp": "GSW",
+  "tags": [
+   "w/o Mykhailiuk",
+   "high team total"
+  ],
+  "mpg": 11.2926412,
+  "minProj": 16.365527482266668,
+  "stat": "reb",
+  "proj": 5.125820886583819,
+  "projRaw": 5.337799242657982,
+  "avg": 3.5445888599999997,
+  "back": 0,
+  "starBack": false,
+  "min3": 19.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 26,
+   "of": 30,
+   "pct": 6
+  },
+  "h2h": {
+   "n": 4,
+   "diff": 12.4
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910075",
+  "tip": "2026-12-02T03:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 9,
+   "pts": 8,
+   "reb": 5,
+   "ast": 0,
+   "pra": 13,
+   "fg3m": 1,
+   "gradedOn": "2026-12-02"
+  }
+ },
+ {
+  "id": "2026-12-01|401910069|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-12-01",
+  "at": "2026-12-01T05:34:25.717Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910069",
+  "tip": "2026-12-02T00:00Z",
+  "home": "PHI",
+  "away": "MEM",
+  "name": "MEM @ PHI",
+  "proj": -0.8961425254127738,
+  "projTotal": 228.635417665089,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 21,
+    "pa": 110.23809523809524,
+    "l10": 108.4,
+    "rank": 8,
+    "of": 30
+   },
+   "home": {
+    "n": 21,
+    "pa": 112.57142857142857,
+    "l10": 117.7,
+    "rank": 17,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "away",
+  "team": "MEM",
+  "line": 5.5,
+  "edge": 6.396142525412774,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "hs": 103,
+   "as": 97,
+   "cover": -0.5,
+   "gradedOn": "2026-12-02"
+  },
+  "close": 3.5
  }
 ]
