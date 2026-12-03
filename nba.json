@@ -54005,5 +54005,905 @@
    "gradedOn": "2026-12-02"
   },
   "close": 3.5
+ },
+ {
+  "id": "2026-12-02|401910076|krismurray|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T12:54:24.882Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "DET",
+  "tags": [
+   "w/o Boozer, Edey, Grant",
+   "b2b 2nd night"
+  ],
+  "mpg": 15.294118,
+  "minProj": 24.563137400666665,
+  "stat": "reb",
+  "proj": 3.1622029480252434,
+  "projRaw": 3.253279138031044,
+  "avg": 1.8235294,
+  "back": 0,
+  "starBack": false,
+  "min3": 30.666666666666668,
+  "rest": 1,
+  "dvp": {
+   "pos": "F",
+   "rank": 8,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910076",
+  "tip": "2026-12-03T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 30,
+   "pts": 3,
+   "reb": 7,
+   "ast": 0,
+   "pra": 10,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910076|krismurray|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T12:54:24.882Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "DET",
+  "tags": [
+   "w/o Boozer, Edey, Grant",
+   "b2b 2nd night"
+  ],
+  "mpg": 15.294118,
+  "minProj": 24.563137400666665,
+  "stat": "pts",
+  "proj": 6.138677035717032,
+  "projRaw": 6.0579726979148605,
+  "avg": 3.6470587,
+  "back": 0,
+  "starBack": false,
+  "min3": 30.666666666666668,
+  "rest": 1,
+  "dvp": {
+   "pos": "F",
+   "rank": 8,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910076",
+  "tip": "2026-12-03T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 30,
+   "pts": 3,
+   "reb": 7,
+   "ast": 0,
+   "pra": 10,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910076|krismurray|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T12:54:24.882Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "DET",
+  "tags": [
+   "w/o Boozer, Edey, Grant",
+   "b2b 2nd night"
+  ],
+  "mpg": 15.294118,
+  "minProj": 24.563137400666665,
+  "stat": "pra",
+  "proj": 10.837729801078831,
+  "projRaw": 10.972308922280945,
+  "avg": 6.4705881000000005,
+  "back": 0,
+  "starBack": false,
+  "min3": 30.666666666666668,
+  "rest": 1,
+  "dvp": {
+   "pos": "F",
+   "rank": 8,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910076",
+  "tip": "2026-12-03T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 30,
+   "pts": 3,
+   "reb": 7,
+   "ast": 0,
+   "pra": 10,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910088|allengraves|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T12:54:24.882Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Allen Graves",
+  "key": "allengraves",
+  "team": "TOR",
+  "opp": "SAS",
+  "tags": [
+   "w/o Barrett",
+   "blowout risk",
+   "+13.5 underdog",
+   "b2b 2nd night",
+   "SAS 3rd of 30 vs forwards (-7% pts)"
+  ],
+  "mpg": 18.052631,
+  "minProj": 27.37764274831133,
+  "stat": "reb",
+  "proj": 5.315100859302581,
+  "projRaw": 5.538733396287241,
+  "avg": 3.4736843,
+  "back": 0,
+  "starBack": false,
+  "min3": 28.333333333333332,
+  "rest": 1,
+  "dvp": {
+   "pos": "F",
+   "rank": 3,
+   "of": 30,
+   "pct": -7
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910088",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 37,
+   "pts": 25,
+   "reb": 8,
+   "ast": 3,
+   "pra": 36,
+   "fg3m": 3,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910079|nikolavucevic|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T12:54:24.882Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Nikola Vucevic",
+  "key": "nikolavucevic",
+  "team": "ORL",
+  "opp": "DAL",
+  "tags": [
+   "high team total"
+  ],
+  "mpg": 12.8125,
+  "minProj": 17.588229166666665,
+  "stat": "pts",
+  "proj": 6.6860380894449,
+  "projRaw": 6.633536371656047,
+  "avg": 4.375,
+  "back": 0,
+  "starBack": false,
+  "min3": 20.666666666666668,
+  "rest": 3,
+  "dvp": {
+   "pos": "C",
+   "rank": 5,
+   "of": 30,
+   "pct": -11
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910079",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 15,
+   "pts": 6,
+   "reb": 1,
+   "ast": 0,
+   "pra": 7,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910088|carterbryant|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T12:54:24.882Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Carter Bryant",
+  "key": "carterbryant",
+  "team": "SAS",
+  "opp": "TOR",
+  "tags": [
+   "w/o Castle",
+   "blowout risk"
+  ],
+  "mpg": 12.619047,
+  "minProj": 17.508333077666666,
+  "stat": "pts",
+  "proj": 6.143093130711511,
+  "projRaw": 6.0626163309269305,
+  "avg": 4.095238,
+  "back": 0,
+  "starBack": false,
+  "min3": 20.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 9,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": {
+   "n": 2,
+   "diff": -3.3
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910088",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 26,
+   "pts": 5,
+   "reb": 7,
+   "ast": 2,
+   "pra": 14,
+   "fg3m": 1,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910077|adembona|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:16:35.170Z",
+  "kind": "boost",
+  "name": "Adem Bona",
+  "key": "adembona",
+  "team": "PHI",
+  "opp": "DEN",
+  "tags": [
+   "w/o Brown, Embiid, Wade"
+  ],
+  "mpg": 14.2920182,
+  "minProj": 16.017603516599998,
+  "stat": "reb",
+  "proj": 5.232250223146129,
+  "projRaw": 5.450781553233682,
+  "avg": 4.088263306666667,
+  "gain": 0.380710451113055,
+  "gameId": "401910077",
+  "tip": "2026-12-03T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 27,
+   "pts": 14,
+   "reb": 15,
+   "ast": 3,
+   "pra": 32,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910077|jabariwalker|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:16:35.170Z",
+  "kind": "boost",
+  "name": "Jabari Walker",
+  "key": "jabariwalker",
+  "team": "PHI",
+  "opp": "DEN",
+  "tags": [
+   "w/o Brown, Embiid, Wade"
+  ],
+  "mpg": 15.166667,
+  "minProj": 17.370500137666667,
+  "stat": "pts",
+  "proj": 8.90539480986263,
+  "projRaw": 8.96724480532348,
+  "avg": 6.5555553,
+  "gain": 0.6049685222471446,
+  "gameId": "401910077",
+  "tip": "2026-12-03T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 24,
+   "pts": 6,
+   "reb": 7,
+   "ast": 1,
+   "pra": 14,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910077|jabariwalker|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:16:35.170Z",
+  "kind": "boost",
+  "name": "Jabari Walker",
+  "key": "jabariwalker",
+  "team": "PHI",
+  "opp": "DEN",
+  "tags": [
+   "w/o Brown, Embiid, Wade"
+  ],
+  "mpg": 15.166667,
+  "minProj": 17.370500137666667,
+  "stat": "pra",
+  "proj": 16.022815071906194,
+  "projRaw": 16.351028082890245,
+  "avg": 11.9999997,
+  "gain": 1.1031099865429432,
+  "gameId": "401910077",
+  "tip": "2026-12-03T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 24,
+   "pts": 6,
+   "reb": 7,
+   "ast": 1,
+   "pra": 14,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910077|jabariwalker|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:16:35.170Z",
+  "kind": "boost",
+  "name": "Jabari Walker",
+  "key": "jabariwalker",
+  "team": "PHI",
+  "opp": "DEN",
+  "tags": [
+   "w/o Brown, Embiid, Wade"
+  ],
+  "mpg": 15.166667,
+  "minProj": 17.370500137666667,
+  "stat": "reb",
+  "proj": 5.83617634617334,
+  "projRaw": 6.091892087232845,
+  "avg": 4.5,
+  "gain": 0.4109849829809997,
+  "gameId": "401910077",
+  "tip": "2026-12-03T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 24,
+   "pts": 6,
+   "reb": 7,
+   "ast": 1,
+   "pra": 14,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910088|allengraves|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:18:37.776Z",
+  "kind": "boost",
+  "name": "Allen Graves",
+  "key": "allengraves",
+  "team": "TOR",
+  "opp": "SAS",
+  "tags": [
+   "w/o Barrett, Murray-Boyles, Quickley",
+   "blowout risk",
+   "+15.5 underdog"
+  ],
+  "mpg": 18.65,
+  "minProj": 27.655442033333326,
+  "stat": "pra",
+  "proj": 16.74368842971689,
+  "projRaw": 17.098822022527894,
+  "avg": 10.6,
+  "gain": 1.5474921518814924,
+  "gameId": "401910088",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 37,
+   "pts": 25,
+   "reb": 8,
+   "ast": 3,
+   "pra": 36,
+   "fg3m": 3,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910088|allengraves|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:18:37.776Z",
+  "kind": "boost",
+  "name": "Allen Graves",
+  "key": "allengraves",
+  "team": "TOR",
+  "opp": "SAS",
+  "tags": [
+   "w/o Barrett, Murray-Boyles, Quickley",
+   "blowout risk",
+   "+15.5 underdog"
+  ],
+  "mpg": 18.65,
+  "minProj": 27.655442033333326,
+  "stat": "pts",
+  "proj": 9.58285856814489,
+  "projRaw": 9.679614687849515,
+  "avg": 6.2,
+  "gain": 0.8760327315500902,
+  "gameId": "401910088",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 37,
+   "pts": 25,
+   "reb": 8,
+   "ast": 3,
+   "pra": 36,
+   "fg3m": 3,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910088|jamisonbattle|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:18:37.776Z",
+  "kind": "boost",
+  "name": "Jamison Battle",
+  "key": "jamisonbattle",
+  "team": "TOR",
+  "opp": "SAS",
+  "tags": [
+   "w/o Barrett, Murray-Boyles, Quickley",
+   "blowout risk",
+   "+15.5 underdog"
+  ],
+  "mpg": 19.05,
+  "minProj": 24.044960566666663,
+  "stat": "pra",
+  "proj": 15.032898168607556,
+  "projRaw": 15.324143328431076,
+  "avg": 11.35,
+  "gain": 1.3590959893153798,
+  "gameId": "401910088",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 10,
+   "reb": 7,
+   "ast": 0,
+   "pra": 17,
+   "fg3m": 2,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910088|jamisonbattle|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:18:37.776Z",
+  "kind": "boost",
+  "name": "Jamison Battle",
+  "key": "jamisonbattle",
+  "team": "TOR",
+  "opp": "SAS",
+  "tags": [
+   "w/o Barrett, Murray-Boyles, Quickley",
+   "blowout risk",
+   "+15.5 underdog"
+  ],
+  "mpg": 19.05,
+  "minProj": 24.044960566666663,
+  "stat": "pts",
+  "proj": 11.401586320078499,
+  "projRaw": 11.592051861281282,
+  "avg": 8.75,
+  "gain": 1.0280973529772055,
+  "gameId": "401910088",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 10,
+   "reb": 7,
+   "ast": 0,
+   "pra": 17,
+   "fg3m": 2,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910081|trendonwatford|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:54:49.418Z",
+  "kind": "boost",
+  "name": "Trendon Watford",
+  "key": "trendonwatford",
+  "team": "NOP",
+  "opp": "LAL",
+  "tags": [
+   "w/o Jones",
+   "high team total",
+   "+8.5 underdog"
+  ],
+  "mpg": 16.301888,
+  "minProj": 21.873690725077328,
+  "stat": "pts",
+  "proj": 10.04580414924207,
+  "projRaw": 10.16641340614308,
+  "avg": 6.5283017,
+  "gain": 0.3556590550340477,
+  "gameId": "401910081",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 18,
+   "pts": 2,
+   "reb": 4,
+   "ast": 1,
+   "pra": 7,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910081|trendonwatford|boost|ast",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:54:49.418Z",
+  "kind": "boost",
+  "name": "Trendon Watford",
+  "key": "trendonwatford",
+  "team": "NOP",
+  "opp": "LAL",
+  "tags": [
+   "w/o Jones",
+   "high team total",
+   "+8.5 underdog"
+  ],
+  "mpg": 16.301888,
+  "minProj": 21.873690725077328,
+  "stat": "ast",
+  "proj": 3.7720872449871354,
+  "projRaw": 3.878516149350779,
+  "avg": 2.490566,
+  "gain": 0.1356849592383158,
+  "gameId": "401910081",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 18,
+   "pts": 2,
+   "reb": 4,
+   "ast": 1,
+   "pra": 7,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910081|trendonwatford|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:54:49.418Z",
+  "kind": "boost",
+  "name": "Trendon Watford",
+  "key": "trendonwatford",
+  "team": "NOP",
+  "opp": "LAL",
+  "tags": [
+   "w/o Jones",
+   "high team total",
+   "+8.5 underdog"
+  ],
+  "mpg": 16.301888,
+  "minProj": 21.873690725077328,
+  "stat": "pra",
+  "proj": 18.200214860601683,
+  "projRaw": 18.60974155664075,
+  "avg": 12.3018865,
+  "gain": 0.6510381618421412,
+  "gameId": "401910081",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 18,
+   "pts": 2,
+   "reb": 4,
+   "ast": 1,
+   "pra": 7,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910081|trendonwatford|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:54:49.418Z",
+  "kind": "boost",
+  "name": "Trendon Watford",
+  "key": "trendonwatford",
+  "team": "NOP",
+  "opp": "LAL",
+  "tags": [
+   "w/o Jones",
+   "high team total",
+   "+8.5 underdog"
+  ],
+  "mpg": 16.301888,
+  "minProj": 21.873690725077328,
+  "stat": "reb",
+  "proj": 4.39766690508037,
+  "projRaw": 4.56481200114689,
+  "avg": 3.2830188,
+  "gain": 0.15969414756977773,
+  "gameId": "401910081",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 18,
+   "pts": 2,
+   "reb": 4,
+   "ast": 1,
+   "pra": 7,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910081|deandrejordan|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T18:54:49.418Z",
+  "kind": "boost",
+  "name": "DeAndre Jordan",
+  "key": "deandrejordan",
+  "team": "NOP",
+  "opp": "LAL",
+  "tags": [
+   "w/o Jones",
+   "high team total",
+   "+8.5 underdog"
+  ],
+  "mpg": 16.583334,
+  "minProj": 19.548017143358663,
+  "stat": "pra",
+  "proj": 14.744692434201042,
+  "projRaw": 15.02517472427494,
+  "avg": 11.6666667,
+  "gain": 0.5183854793358371,
+  "gameId": "401910081",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "void",
+   "why": "COACH'S DECISION",
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910077|adembona|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-02T22:17:09.386Z",
+  "kind": "boost",
+  "name": "Adem Bona",
+  "key": "adembona",
+  "team": "PHI",
+  "opp": "DEN",
+  "tags": [
+   "w/o Brown, Embiid, James, Wade",
+   "+8.5 underdog"
+  ],
+  "mpg": 14.2920182,
+  "minProj": 18.035821559691595,
+  "stat": "pra",
+  "proj": 11.254417510832827,
+  "projRaw": 11.40455758385148,
+  "avg": 7.107981496000001,
+  "gain": 0.7070702837242848,
+  "gameId": "401910077",
+  "tip": "2026-12-03T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 27,
+   "pts": 14,
+   "reb": 15,
+   "ast": 3,
+   "pra": 32,
+   "fg3m": 0,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910088|allengraves|boost|fg3m",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-03T00:03:42.007Z",
+  "kind": "boost",
+  "name": "Allen Graves",
+  "key": "allengraves",
+  "team": "TOR",
+  "opp": "SAS",
+  "tags": [
+   "w/o Barnes, Barrett, Murray-Boyles, Quickley",
+   "blowout risk",
+   "+16.5 underdog"
+  ],
+  "mpg": 18.65,
+  "minProj": 27.655442033333326,
+  "stat": "fg3m",
+  "proj": 1.49948376039855,
+  "projRaw": 1.5405772941678217,
+  "avg": 0.95,
+  "gain": 0.07976982547145317,
+  "gameId": "401910088",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 37,
+   "pts": 25,
+   "reb": 8,
+   "ast": 3,
+   "pra": 36,
+   "fg3m": 3,
+   "gradedOn": "2026-12-03"
+  }
+ },
+ {
+  "id": "2026-12-02|401910088|jamisonbattle|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-02",
+  "at": "2026-12-03T00:03:42.007Z",
+  "kind": "boost",
+  "name": "Jamison Battle",
+  "key": "jamisonbattle",
+  "team": "TOR",
+  "opp": "SAS",
+  "tags": [
+   "w/o Barnes, Barrett, Murray-Boyles, Quickley",
+   "blowout risk",
+   "+16.5 underdog"
+  ],
+  "mpg": 19.05,
+  "minProj": 24.044960566666663,
+  "stat": "reb",
+  "proj": 3.3412129516884157,
+  "projRaw": 3.4433109890535203,
+  "avg": 2.25,
+  "gain": 0.17490159635497715,
+  "gameId": "401910088",
+  "tip": "2026-12-03T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 10,
+   "reb": 7,
+   "ast": 0,
+   "pra": 17,
+   "fg3m": 2,
+   "gradedOn": "2026-12-03"
+  }
  }
 ]
