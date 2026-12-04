@@ -54905,5 +54905,644 @@
    "fg3m": 2,
    "gradedOn": "2026-12-03"
   }
+ },
+ {
+  "id": "2026-12-03|401910089|kylefilipowski|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T17:03:37.078Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kyle Filipowski",
+  "key": "kylefilipowski",
+  "team": "UTA",
+  "opp": "POR",
+  "tags": [
+   "w/o Green, Mykhailiuk",
+   "high team total",
+   "+10.5 underdog"
+  ],
+  "mpg": 10.266666,
+  "minProj": 14.600616489974668,
+  "stat": "pts",
+  "proj": 7.82223363398012,
+  "projRaw": 7.828274063070578,
+  "avg": 4.5333333,
+  "back": 0,
+  "starBack": false,
+  "min3": 14.666666666666666,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 13,
+   "of": 30,
+   "pct": -2
+  },
+  "h2h": {
+   "n": 5,
+   "diff": 9.1
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 13,
+   "pts": 0,
+   "reb": 4,
+   "ast": 0,
+   "pra": 4,
+   "fg3m": 0,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|kylefilipowski|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T17:03:37.078Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kyle Filipowski",
+  "key": "kylefilipowski",
+  "team": "UTA",
+  "opp": "POR",
+  "tags": [
+   "w/o Green, Mykhailiuk",
+   "high team total",
+   "+10.5 underdog"
+  ],
+  "mpg": 10.266666,
+  "minProj": 14.600616489974668,
+  "stat": "pra",
+  "proj": 14.781369169859207,
+  "projRaw": 15.063221130559345,
+  "avg": 9.0666666,
+  "back": 0,
+  "starBack": false,
+  "min3": 14.666666666666666,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 13,
+   "of": 30,
+   "pct": -2
+  },
+  "h2h": {
+   "n": 5,
+   "diff": 9.1
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 13,
+   "pts": 0,
+   "reb": 4,
+   "ast": 0,
+   "pra": 4,
+   "fg3m": 0,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|bricesensabaugh|boost|ast",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T17:03:37.078Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Brice Sensabaugh",
+  "key": "bricesensabaugh",
+  "team": "UTA",
+  "opp": "POR",
+  "tags": [
+   "w/o Green, Mykhailiuk",
+   "high team total",
+   "+10.5 underdog"
+  ],
+  "mpg": 19.272728,
+  "minProj": 26.828417550330666,
+  "stat": "ast",
+  "proj": 3.0675546230070054,
+  "projRaw": 3.132189219287082,
+  "avg": 1.9090909,
+  "back": 0,
+  "starBack": false,
+  "min3": 26.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 13,
+   "of": 30,
+   "pct": -2
+  },
+  "h2h": {
+   "n": 5,
+   "diff": 5.9
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 28,
+   "pts": 12,
+   "reb": 0,
+   "ast": 3,
+   "pra": 15,
+   "fg3m": 2,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910087|jordanhawkins|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T17:03:37.078Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Jordan Hawkins",
+  "key": "jordanhawkins",
+  "team": "CHI",
+  "opp": "CLE",
+  "tags": [
+   "w/o Powell",
+   "high team total"
+  ],
+  "mpg": 13.847059,
+  "minProj": 19.20550203366667,
+  "stat": "pts",
+  "proj": 10.930047361155651,
+  "projRaw": 11.096216993854522,
+  "avg": 6.81176472,
+  "back": 0,
+  "starBack": false,
+  "min3": 22.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "G",
+   "rank": 20,
+   "of": 30,
+   "pct": 1
+  },
+  "h2h": {
+   "n": 2,
+   "diff": 2.2
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910087",
+  "tip": "2026-12-04T01:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 21,
+   "pts": 0,
+   "reb": 1,
+   "ast": 2,
+   "pra": 3,
+   "fg3m": 0,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|bricesensabaugh|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T17:03:37.078Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Brice Sensabaugh",
+  "key": "bricesensabaugh",
+  "team": "UTA",
+  "opp": "POR",
+  "tags": [
+   "w/o Green, Mykhailiuk",
+   "high team total",
+   "+10.5 underdog"
+  ],
+  "mpg": 19.272728,
+  "minProj": 26.828417550330666,
+  "stat": "pts",
+  "proj": 17.540599636613777,
+  "projRaw": 18.047376063736884,
+  "avg": 11,
+  "back": 0,
+  "starBack": false,
+  "min3": 26.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 13,
+   "of": 30,
+   "pct": -2
+  },
+  "h2h": {
+   "n": 5,
+   "diff": 5.9
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 28,
+   "pts": 12,
+   "reb": 0,
+   "ast": 3,
+   "pra": 15,
+   "fg3m": 2,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910087|jordanhawkins|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T17:03:37.078Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Jordan Hawkins",
+  "key": "jordanhawkins",
+  "team": "CHI",
+  "opp": "CLE",
+  "tags": [
+   "w/o Powell",
+   "high team total"
+  ],
+  "mpg": 13.847059,
+  "minProj": 19.20550203366667,
+  "stat": "pra",
+  "proj": 14.638447316632266,
+  "projRaw": 14.91496194671397,
+  "avg": 9.32156864,
+  "back": 0,
+  "starBack": false,
+  "min3": 22.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "G",
+   "rank": 20,
+   "of": 30,
+   "pct": 1
+  },
+  "h2h": {
+   "n": 2,
+   "diff": 2.2
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910087",
+  "tip": "2026-12-04T01:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": {
+   "status": "final",
+   "min": 21,
+   "pts": 0,
+   "reb": 1,
+   "ast": 2,
+   "pra": 3,
+   "fg3m": 0,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|scoothenderson|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T21:06:44.658Z",
+  "kind": "boost",
+  "name": "Scoot Henderson",
+  "key": "scoothenderson",
+  "team": "POR",
+  "opp": "UTA",
+  "tags": [
+   "w/o Lillard, III",
+   "high team total"
+  ],
+  "mpg": 24.238094,
+  "minProj": 28.455332822,
+  "stat": "pts",
+  "proj": 13.786142248342472,
+  "projRaw": 15.215111548667606,
+  "avg": 10.857142,
+  "gain": 0.4557378009948394,
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 33,
+   "pts": 26,
+   "reb": 3,
+   "ast": 2,
+   "pra": 31,
+   "fg3m": 4,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|scoothenderson|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T21:06:44.658Z",
+  "kind": "boost",
+  "name": "Scoot Henderson",
+  "key": "scoothenderson",
+  "team": "POR",
+  "opp": "UTA",
+  "tags": [
+   "w/o Lillard, III",
+   "high team total"
+  ],
+  "mpg": 24.238094,
+  "minProj": 28.455332822,
+  "stat": "pra",
+  "proj": 19.36172506732477,
+  "projRaw": 21.161494085658372,
+  "avg": 15.3809515,
+  "gain": 0.6338496270313456,
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 33,
+   "pts": 26,
+   "reb": 3,
+   "ast": 2,
+   "pra": 31,
+   "fg3m": 4,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|donovanclingan|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T21:06:44.658Z",
+  "kind": "boost",
+  "name": "Donovan Clingan",
+  "key": "donovanclingan",
+  "team": "POR",
+  "opp": "UTA",
+  "tags": [
+   "w/o Lillard, III",
+   "high team total"
+  ],
+  "mpg": 27.095238,
+  "minProj": 31.420333294,
+  "stat": "pts",
+  "proj": 14.242849397604871,
+  "projRaw": 15.647587770525751,
+  "avg": 11.476191,
+  "gain": 0.3602421513689702,
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 13,
+   "reb": 14,
+   "ast": 1,
+   "pra": 28,
+   "fg3m": 0,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|donovanclingan|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T21:06:44.658Z",
+  "kind": "boost",
+  "name": "Donovan Clingan",
+  "key": "donovanclingan",
+  "team": "POR",
+  "opp": "UTA",
+  "tags": [
+   "w/o Lillard, III",
+   "high team total"
+  ],
+  "mpg": 27.095238,
+  "minProj": 31.420333294,
+  "stat": "pra",
+  "proj": 29.796416633946407,
+  "projRaw": 32.366482053772046,
+  "avg": 24.952381,
+  "gain": 0.7451481530756254,
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 13,
+   "reb": 14,
+   "ast": 1,
+   "pra": 28,
+   "fg3m": 0,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|jrueholiday|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T21:06:44.658Z",
+  "kind": "boost",
+  "name": "Jrue Holiday",
+  "key": "jrueholiday",
+  "team": "POR",
+  "opp": "UTA",
+  "tags": [
+   "w/o Lillard, III",
+   "high team total"
+  ],
+  "mpg": 28.095238,
+  "minProj": 31.039999960666663,
+  "stat": "pts",
+  "proj": 16.474842067922573,
+  "projRaw": 17.966514210353804,
+  "avg": 13.904762,
+  "gain": 0.36914584192837196,
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 27,
+   "pts": 12,
+   "reb": 5,
+   "ast": 3,
+   "pra": 20,
+   "fg3m": 2,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|jrueholiday|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T21:06:44.658Z",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Jrue Holiday",
+  "key": "jrueholiday",
+  "team": "POR",
+  "mpg": 28.095238,
+  "proj": 26.172144340660928,
+  "proj0": 25.74260119394276,
+  "projRaw": 28.274845521308606,
+  "avg": 22.285714300000002,
+  "line": 22.5,
+  "po": 0.6600805748077109,
+  "price": -114,
+  "book": "FanDuel",
+  "prob": 0.6600805748077109,
+  "ev": 0.23909862288465022,
+  "mktP": 0.4948402542722695,
+  "fair": {
+   "p": 0.4948402542722695,
+   "book": "BetOnline.ag",
+   "L": 22.5
+  },
+  "model": "2026-11-02-under-filter",
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 27,
+   "pts": 12,
+   "reb": 5,
+   "ast": 3,
+   "pra": 20,
+   "fg3m": 2,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|donovanclingan|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T21:06:44.658Z",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Donovan Clingan",
+  "key": "donovanclingan",
+  "team": "POR",
+  "mpg": 27.095238,
+  "proj": 29.796416633946407,
+  "proj0": 29.245463031340122,
+  "projRaw": 32.366482053772046,
+  "avg": 24.952381,
+  "line": 26.5,
+  "po": 0.638526221880136,
+  "price": -114,
+  "book": "FanDuel",
+  "prob": 0.638526221880136,
+  "ev": 0.19863694282762367,
+  "mktP": 0.5051597457277304,
+  "fair": {
+   "p": 0.5051597457277304,
+   "book": "BetOnline.ag",
+   "L": 26.5
+  },
+  "model": "2026-11-02-under-filter",
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 13,
+   "reb": 14,
+   "ast": 1,
+   "pra": 28,
+   "fg3m": 0,
+   "gradedOn": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-12-03|401910089|scoothenderson|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-03",
+  "at": "2026-12-03T21:06:44.658Z",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Scoot Henderson",
+  "key": "scoothenderson",
+  "team": "POR",
+  "mpg": 24.238094,
+  "proj": 19.36172506732477,
+  "proj0": 18.893064259293322,
+  "projRaw": 21.161494085658372,
+  "avg": 15.3809515,
+  "line": 18.5,
+  "po": 0.5425555647646587,
+  "price": -106,
+  "book": "FanDuel",
+  "prob": 0.5425555647646587,
+  "ev": 0.05440043718414811,
+  "mktP": 0.5306122448979592,
+  "fair": {
+   "p": 0.5306122448979592,
+   "book": "BetOnline.ag",
+   "L": 18.5
+  },
+  "model": "2026-11-02-under-filter",
+  "gameId": "401910089",
+  "tip": "2026-12-04T03:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 33,
+   "pts": 26,
+   "reb": 3,
+   "ast": 2,
+   "pra": 31,
+   "fg3m": 4,
+   "gradedOn": "2026-12-04"
+  }
  }
 ]
