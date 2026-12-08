@@ -1,6 +1,6 @@
 # NBA weekly review
 
-Updated 2026-12-07. Ledger: `nba.json` on this branch. Read with `nba-edges/LEARNINGS.md` on main.
+Updated 2026-12-08. Ledger: `nba.json` on this branch. Read with `nba-edges/LEARNINGS.md` on main.
 
 ## Last 7 days
 
