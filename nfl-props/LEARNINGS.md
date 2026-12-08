@@ -126,23 +126,42 @@ Backtest 2026 wk 4–12 (Dec 1): rec yds 21.59 vs 23.48 (bias −0.19), rec 1.50
 62.74 vs 67.15 (bias **−5.06**; team-level split shows no real bias, see angle row). Edge-call hit rates 64–72%. Buckets
 calibrated vs the recent average (0.58–0.70 → 65.5%).
 
+**Dec 8 review (week 13):** model picks once per game **10-7 (+1.25u, 58.8% vs 54.5% needed)**, all FanDuel; the ledger row
+11-10 (−1.25u) double-counts 4 Friday repeats and holds the parlay (L). First week above the price since week 9, but one week
+of 17 picks is noise: season FanDuel once per game **115-124 (48.1% vs 54.6% needed, model said 64.0%), −28.65u** on 239.
+Losses clustered in two games: CIN@CLE (Burrow U241.5 projected 150 Fri / 182 game day in 15–18 mph crosswind, threw 306;
+Chase U6.5 rec / U74.5 yds, 12 catches for 172) and GB@NO (Golden and Watson, both status Q, Unders on yards lost by 30–60).
+**Tee Higgins voided again:** status still "q" in Sleeper 80 min out, two Under picks, didn't play: second week running, and
+Chase's projection again assumed Higgins played (role misread on the alpha WR, both Chase picks lost). Questionable tag once
+per game **4-12 (25%, −8.69u, 16 picks)**: watch, now the worst tag. Two-plus picks on one player **47 players, 35-60
+(−30.16u)** vs singles **80-64 (55.6% vs 55.1% needed, +1.52u)**. Rush-yds Unders 18-11 (+4.86u, 29). Snap 15+ over projection
+14-18. Edge buckets <8 / 8–15 / 15+ pts: 49.4% / 48.0% / 44.0% (bigger claimed edge still does worse). Wind-tagged picks 9-10.
+💰 stale props 2-0 (season 19-18: Unders 12-5, Overs 7-13). Every alert that went out landed at 80 min (Friday 2,640).
+Delivery: props game-day checks **8/14**: the 4:05/4:25 PM Sunday games and MNF missed again (props runs Sunday 13:58 → 22:05
+UTC and Monday 16:24 → Tuesday 05:27 UTC; the 2-hourly cron fired about twice a day all week).
+
+Backtest 2026 wk 4–13 (Dec 8): rec yds 21.55 vs 23.32 (bias −0.43), rec 1.49 vs 1.58 (+0.04), rush 22.08 vs 23.52 (+0.31),
+pass 64.35 vs 67.64 (bias −3.13, was −5.06). Edge-call hit rates 64.5–69.1% (vs the recent average, not the book). Buckets
+calibrated (0.58–0.70 → 65.6%). No drift.
+
 ## Open questions for the weekly review
 
-1. **Live edge vs FanDuel (most important):** 222 FanDuel picks, 47.3% vs 54.6% needed, short in all four stretches (wk ≤9,
-   10, 11, 12). `MODEL_PICKS=0` (shadow log) re-proposed Dec 1. Turn picks back on only after 100+ shadow picks beat fresh prices.
-2. **Fresh game-day prices** (`ODDS_ON_GAMEDAY=1`, proposed Nov 24, re-proposed Dec 1): week 12 showed the cost: 13 of 16 games
-   had no line at game day. If applied, compare W-L and 💰 before/after and split 💰 by alert (fri / gameday).
-3. **Delivery:** week 12 missed props checks for 3 late-Sunday games + MNF (and lines Thu 4:30 PM + MNF). Self-relay proposed.
-4. **Two picks on one player:** 45 players, 32-55 live; singles about break-even. No difference in the backtest. At 50 players,
-   decide between a one-pick-per-player cap (info) or nothing.
-5. ~~Passing yards~~ closed Dec 1: team-level projection unbiased in 2025 and 2026. Re-open only if the team-level bias passes ±8.
+1. **Live edge vs FanDuel (most important):** 239 FanDuel picks once per game, 48.1% vs 54.6% needed, −28.65u. Week 13 10-7
+   was the first week above the price since week 9 (noise at 17 picks). `MODEL_PICKS=0` (shadow log) proposed Nov 24, Dec 1, Dec 8.
+2. **Fresh game-day prices** (`ODDS_ON_GAMEDAY=1`, proposed Nov 24, Dec 1, Dec 8). Still off.
+3. **Delivery:** week 13 props checks 8/14 (4:05/4:25 Sunday + MNF), fourth week of cron gaps; the cron fired ~2×/day. Self-relay proposed.
+4. **Two picks on one player:** 47 players, 35-60 live; singles 55.6% vs 55.1% needed. No difference in the backtest. At 50
+   players (likely next week), decide between a one-pick-per-player cap (info) or nothing.
+5. ~~Passing yards~~ closed Dec 1. Team-level re-open bar ±8; QB-row bias now −3.13.
 6. **Reporting fixes** (once per game, parlay row, FanDuel-only row, keep `sharp`): still waiting since Nov 10; dedupe by hand.
-7. **Thin-data picks:** `MIN_PICK_GAMES=2` waiting since Nov 10 (live 2-8).
-8. **Role reads:** snap 15+ over projection → Unders 9-15. "Snap dip" tag (Nov 3) waiting. Grade at 50+ (31 now).
-9. **Questionable players at game day:** 4-8 on 12 picks; week 12 Higgins picked then inactive. Watch; if the inactives feed
-   lags again, test re-pulling Sleeper with no cache (or skipping status-Q players) at the 80-min check.
-10. **💰 stale props:** 17-18 on 35 (Overs 6-13, Unders 11-5). Watch until 50; can't split by reference until the ledger keeps `sharp`.
-11. **Wind:** direction multiplier proposal (Oct 27) waiting. 8 vs 12 mph: noise; re-check end of season.
-12. **Rushing yards:** bias +0.13, live Unders 16-11. Settled unless the bias passes +2.
+7. **Thin-data picks:** `MIN_PICK_GAMES=2` waiting since Nov 10 (live 2-8; no new thin-data picks week 13).
+8. **Role reads:** snap 15+ over projection 14-18. "Snap dip" tag (Nov 3) waiting. Grade at 50+ (32 now).
+9. **Questionable / inactive players at game day:** 4-12 on 16 picks (worst tag). Higgins picked at 80 min and inactive two
+   weeks running (Sleeper still "q"), and the teammate's projection didn't get the bump. Next: test pulling ESPN's or nflverse's
+   game-day inactives (or Sleeper with no cache) at the 80-min check and skipping status-Q players without a confirmed active.
+10. **💰 stale props:** 19-18 on 37 (Overs 7-13, Unders 12-5). Watch until 50.
+11. **Wind:** direction multiplier proposal (Oct 27) waiting. 8 vs 12 mph: re-check end of season. Week 13 CIN@CLE crosswind
+    pass Under (proj 150–182) lost to 306: one game, but check the pass-yds wind haircut at season's end.
+12. **Rushing yards:** bias +0.31, live Unders 18-11. Settled unless the bias passes +2.
 
 - **🎯 Parlays (2026-10-29):** Sunday 5-leg props parlay at 11:45 AM ET. Legs are treated as independent (one per game). Grade on the legs first (do the legs win at their blended chance?) and on the price: a parlay only pays if each leg's edge beats the book's cut five times over. Under ~50 parlays the W-L is pure luck (a fair 5-leg hits ~5-10%); judge the legs, not the tickets.
