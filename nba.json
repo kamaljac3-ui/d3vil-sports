@@ -58588,5 +58588,576 @@
    "fg3m": 3,
    "gradedOn": "2026-12-07"
   }
+ },
+ {
+  "id": "2026-12-08|401937080|krismurray|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:12:17.268Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "SAS",
+  "tags": [
+   "w/o Boozer, Grant, Jerome",
+   "+9.5 underdog"
+  ],
+  "mpg": 17.4,
+  "minProj": 27.520791199999994,
+  "stat": "reb",
+  "proj": 4.358447495215891,
+  "projRaw": 4.52317780808481,
+  "avg": 2.6,
+  "back": 0,
+  "starBack": false,
+  "min3": 29,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 10,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "morning",
+   "pregame",
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 23,
+   "pts": 5,
+   "reb": 1,
+   "ast": 1,
+   "pra": 7,
+   "fg3m": 1,
+   "gradedOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "2026-12-08|401937080|krismurray|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:12:17.268Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "SAS",
+  "tags": [
+   "w/o Boozer, Grant, Jerome",
+   "+9.5 underdog"
+  ],
+  "mpg": 17.4,
+  "minProj": 27.520791199999994,
+  "stat": "pts",
+  "proj": 6.691653500237372,
+  "projRaw": 6.639441114865796,
+  "avg": 4.05,
+  "back": 0,
+  "starBack": false,
+  "min3": 29,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 10,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "morning",
+   "pregame",
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 23,
+   "pts": 5,
+   "reb": 1,
+   "ast": 1,
+   "pra": 7,
+   "fg3m": 1,
+   "gradedOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "2026-12-08|401937080|krismurray|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:12:17.268Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "SAS",
+  "tags": [
+   "w/o Boozer, Grant, Jerome",
+   "+9.5 underdog"
+  ],
+  "mpg": 17.4,
+  "minProj": 27.520791199999994,
+  "stat": "pra",
+  "proj": 12.917609748311236,
+  "projRaw": 13.129860734762694,
+  "avg": 7.8500000000000005,
+  "back": 0,
+  "starBack": false,
+  "min3": 29,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 10,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 23,
+   "pts": 5,
+   "reb": 1,
+   "ast": 1,
+   "pra": 7,
+   "fg3m": 1,
+   "gradedOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "2026-12-08|401937080|taylorhendricks|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:12:17.268Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Taylor Hendricks",
+  "key": "taylorhendricks",
+  "team": "MEM",
+  "opp": "SAS",
+  "tags": [
+   "w/o Boozer, Grant, Jerome",
+   "+9.5 underdog"
+  ],
+  "mpg": 17.578947,
+  "minProj": 22.244248354985995,
+  "stat": "reb",
+  "proj": 4.8548008797220135,
+  "projRaw": 5.05009222900426,
+  "avg": 3.631579,
+  "back": 0,
+  "starBack": false,
+  "min3": 21,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 10,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "morning",
+   "pregame",
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 28,
+   "pts": 10,
+   "reb": 7,
+   "ast": 2,
+   "pra": 19,
+   "fg3m": 0,
+   "gradedOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "2026-12-08|401937080|taylorhendricks|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:12:17.268Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Taylor Hendricks",
+  "key": "taylorhendricks",
+  "team": "MEM",
+  "opp": "SAS",
+  "tags": [
+   "w/o Boozer, Grant, Jerome",
+   "+9.5 underdog"
+  ],
+  "mpg": 17.578947,
+  "minProj": 22.244248354985995,
+  "stat": "pra",
+  "proj": 17.029794940169115,
+  "projRaw": 17.395613008474186,
+  "avg": 13.05263127,
+  "back": 0,
+  "starBack": false,
+  "min3": 21,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 10,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 28,
+   "pts": 10,
+   "reb": 7,
+   "ast": 2,
+   "pra": 19,
+   "fg3m": 0,
+   "gradedOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "2026-12-08|401937080|taylorhendricks|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:12:17.268Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Taylor Hendricks",
+  "key": "taylorhendricks",
+  "team": "MEM",
+  "opp": "SAS",
+  "tags": [
+   "w/o Boozer, Grant, Jerome",
+   "+9.5 underdog"
+  ],
+  "mpg": 17.578947,
+  "minProj": 22.244248354985995,
+  "stat": "pts",
+  "proj": 11.068696976827114,
+  "projRaw": 11.242010490880247,
+  "avg": 8.578947,
+  "back": 0,
+  "starBack": false,
+  "min3": 21,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 10,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "morning",
+   "pregame"
+  ],
+  "result": {
+   "status": "final",
+   "min": 28,
+   "pts": 10,
+   "reb": 7,
+   "ast": 2,
+   "pra": 19,
+   "fg3m": 0,
+   "gradedOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "2026-12-08|401937080|camspencer|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:45:38.032Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Cam Spencer",
+  "key": "camspencer",
+  "team": "MEM",
+  "opp": "SAS",
+  "mpg": 24,
+  "minProj": 28.416681999999998,
+  "proj": 24.31006325746162,
+  "projRaw": 25.969806949454444,
+  "avg": 21.5833332,
+  "line": 27.5,
+  "po": 0.35665175492510115,
+  "price": -113,
+  "book": "FanDuel",
+  "prob": 0.5716741974876944,
+  "ev": 0.07758056694583115,
+  "modelP": 0.6433482450748989,
+  "mktP": 0.50000014990049,
+  "mktEV": -0.05752184133801436,
+  "soft": 0,
+  "why": "model",
+  "fair": {
+   "p": 0.50000014990049,
+   "book": "BetOnline.ag",
+   "L": 27.5
+  },
+  "l5": [
+   26,
+   16,
+   28,
+   22,
+   36
+  ],
+  "hits": 3,
+  "games": 5,
+  "h2h": {
+   "n": 4,
+   "diff": 2.2
+  },
+  "tags": [
+   "w/o Boozer, Grant, Jerome",
+   "+9.5 underdog"
+  ],
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 11,
+   "of": 30,
+   "pct": -3
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 29,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "board",
+   "pregame"
+  ],
+  "result": {
+   "status": "final",
+   "min": 37,
+   "pts": 15,
+   "reb": 6,
+   "ast": 6,
+   "pra": 27,
+   "fg3m": 1,
+   "gradedOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "2026-12-08|401937080|julianchampagnie|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:45:38.032Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Julian Champagnie",
+  "key": "julianchampagnie",
+  "team": "SAS",
+  "opp": "MEM",
+  "mpg": 27.541666,
+  "minProj": 28.034708058,
+  "proj": 16.95910939986475,
+  "projRaw": 17.382219994649027,
+  "avg": 17.1250001,
+  "line": 13.5,
+  "po": 0.6726590452030491,
+  "price": -125,
+  "book": "FanDuel",
+  "prob": 0.5863294476512795,
+  "ev": 0.055393005772303106,
+  "modelP": 0.6726590452030491,
+  "mktP": 0.49999985009951,
+  "mktEV": -0.100000269820882,
+  "soft": 0,
+  "why": "model",
+  "fair": {
+   "p": 0.49999985009951,
+   "book": "BetOnline.ag",
+   "L": 13.5
+  },
+  "l5": [
+   14,
+   24,
+   36,
+   7,
+   10
+  ],
+  "hits": 3,
+  "games": 5,
+  "h2h": {
+   "n": 4,
+   "diff": 3.1
+  },
+  "tags": [
+   "w/o Kornet"
+  ],
+  "rest": 4,
+  "dvp": {
+   "pos": "F",
+   "rank": 7,
+   "of": 30,
+   "pct": -6
+  },
+  "inj": null,
+  "compGap": null,
+  "revenge": null,
+  "back": 0,
+  "starBack": false,
+  "min3": 28,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "board"
+  ],
+  "result": {
+   "status": "final",
+   "min": 32,
+   "pts": 6,
+   "reb": 7,
+   "ast": 2,
+   "pra": 15,
+   "fg3m": 2,
+   "gradedOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "2026-12-08|401937080|taylorhendricks|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:45:38.203Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "name": "Taylor Hendricks",
+  "key": "taylorhendricks",
+  "team": "MEM",
+  "opp": "SAS",
+  "tags": [
+   "w/o Boozer, Grant, Jerome",
+   "+9.5 underdog"
+  ],
+  "mpg": 17.578947,
+  "minProj": 22.244248354985995,
+  "stat": "pra",
+  "proj": 17.087288090079298,
+  "projRaw": 17.455253205476453,
+  "avg": 13.05263127,
+  "line": 12.5,
+  "po": 0.7229928928743371,
+  "back": 0,
+  "starBack": false,
+  "min3": 21,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 10,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "pregame"
+  ],
+  "result": {
+   "status": "final",
+   "min": 28,
+   "pts": 10,
+   "reb": 7,
+   "ast": 2,
+   "pra": 19,
+   "fg3m": 0,
+   "gradedOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "2026-12-08|401937080|isaiahstewart|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-08",
+  "at": "2026-12-09T01:45:38.203Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "prop",
+  "name": "Isaiah Stewart",
+  "key": "isaiahstewart",
+  "team": "MEM",
+  "opp": "SAS",
+  "tags": [
+   "w/o Boozer, Grant, Jerome",
+   "+9.5 underdog"
+  ],
+  "mpg": 18.666666,
+  "minProj": 22.526755689974664,
+  "stat": "pra",
+  "proj": 18.993840299868545,
+  "projRaw": 19.433004460444547,
+  "avg": 15.3333328,
+  "line": 14.5,
+  "po": 0.7125154349107075,
+  "back": 0,
+  "starBack": false,
+  "min3": 20.666666666666668,
+  "rest": 3,
+  "dvp": {
+   "pos": "C",
+   "rank": 24,
+   "of": 30,
+   "pct": 7
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937080",
+  "tip": "2026-12-09T02:30Z",
+  "modes": [
+   "pregame"
+  ],
+  "result": {
+   "status": "final",
+   "min": 20,
+   "pts": 8,
+   "reb": 6,
+   "ast": 0,
+   "pra": 14,
+   "fg3m": 0,
+   "gradedOn": "2026-12-09"
+  }
  }
 ]
