@@ -59159,5 +59159,341 @@
    "fg3m": 0,
    "gradedOn": "2026-12-09"
   }
+ },
+ {
+  "id": "2026-12-10|401937112|alijahmartin|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-10",
+  "at": "2026-12-10T05:30:51.511Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Alijah Martin",
+  "key": "alijahmartin",
+  "team": "TOR",
+  "opp": "MIL",
+  "tags": [
+   "w/o Barrett",
+   "high team total",
+   "MIL 28th of 30 vs guards (+7% pts)"
+  ],
+  "mpg": 12.95,
+  "minProj": 16.455016666666666,
+  "stat": "pts",
+  "proj": 7.385260951332628,
+  "projRaw": 7.368786489308757,
+  "avg": 5.05,
+  "back": 0,
+  "starBack": false,
+  "min3": 18.666666666666668,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 28,
+   "of": 30,
+   "pct": 7
+  },
+  "h2h": {
+   "n": 2,
+   "diff": 9.4
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937112",
+  "tip": "2026-12-11T01:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-10|401937108|noaessengue|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-10",
+  "at": "2026-12-10T05:30:51.511Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Noa Essengue",
+  "key": "noaessengue",
+  "team": "CHI",
+  "opp": "ORL",
+  "tags": [
+   "high team total"
+  ],
+  "mpg": 13.476191,
+  "minProj": 17.664000216333335,
+  "stat": "pts",
+  "proj": 8.421812689807167,
+  "projRaw": 8.458746256369261,
+  "avg": 5.7619047,
+  "back": 0,
+  "starBack": false,
+  "min3": 20.333333333333332,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 22,
+   "of": 30,
+   "pct": 2
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937108",
+  "tip": "2026-12-11T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-10|401937108|jordanhawkins|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-10",
+  "at": "2026-12-10T05:30:51.511Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Jordan Hawkins",
+  "key": "jordanhawkins",
+  "team": "CHI",
+  "opp": "ORL",
+  "tags": [
+   "high team total"
+  ],
+  "mpg": 14.171242066666666,
+  "minProj": 18.546056306866667,
+  "stat": "pts",
+  "proj": 9.211259234884471,
+  "projRaw": 9.288868806397971,
+  "avg": 6.337254506666667,
+  "back": 0,
+  "starBack": false,
+  "min3": 21.333333333333332,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 6,
+   "of": 30,
+   "pct": -6
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937108",
+  "tip": "2026-12-11T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-10|401938680|isaiahjoe|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-10",
+  "at": "2026-12-10T05:30:51.511Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Isaiah Joe",
+  "key": "isaiahjoe",
+  "team": "DET",
+  "opp": "PHI",
+  "tags": [
+   "w/o Cunningham, Green, Reed",
+   "high team total"
+  ],
+  "mpg": 21.225351,
+  "minProj": 28.401069962999998,
+  "stat": "pra",
+  "proj": 21.515207719793388,
+  "projRaw": 24.21113340125318,
+  "avg": 14.9295773,
+  "back": 0,
+  "starBack": false,
+  "min3": 33,
+  "rest": 5,
+  "dvp": {
+   "pos": "G",
+   "rank": 12,
+   "of": 30,
+   "pct": -2
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401938680",
+  "tip": "2026-12-11T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-10|401938680|isaiahjoe|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-10",
+  "at": "2026-12-10T05:30:51.511Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Isaiah Joe",
+  "key": "isaiahjoe",
+  "team": "DET",
+  "opp": "PHI",
+  "tags": [
+   "w/o Cunningham, Green, Reed",
+   "high team total"
+  ],
+  "mpg": 21.225351,
+  "minProj": 28.401069962999998,
+  "stat": "pts",
+  "proj": 15.930308354560152,
+  "projRaw": 18.177005995997636,
+  "avg": 11.056338,
+  "back": 0,
+  "starBack": false,
+  "min3": 33,
+  "rest": 5,
+  "dvp": {
+   "pos": "G",
+   "rank": 12,
+   "of": 30,
+   "pct": -2
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401938680",
+  "tip": "2026-12-11T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-10|401937108|gogabitadze|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-10",
+  "at": "2026-12-10T05:30:51.511Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Goga Bitadze",
+  "key": "gogabitadze",
+  "team": "ORL",
+  "opp": "CHI",
+  "tags": [
+   "high team total"
+  ],
+  "mpg": 15.947369,
+  "minProj": 20.866263396999997,
+  "stat": "pts",
+  "proj": 6.814917733242314,
+  "projRaw": 6.769056501832086,
+  "avg": 4.736842,
+  "back": 0,
+  "starBack": false,
+  "min3": 24,
+  "rest": 4,
+  "dvp": {
+   "pos": "C",
+   "rank": 22,
+   "of": 30,
+   "pct": 6
+  },
+  "h2h": {
+   "n": 4,
+   "diff": 6.6
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401937108",
+  "tip": "2026-12-11T00:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-10|401938680|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-12-10",
+  "at": "2026-12-10T05:30:51.512Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401938680",
+  "tip": "2026-12-11T00:00Z",
+  "home": "PHI",
+  "away": "DET",
+  "name": "DET @ PHI",
+  "proj": 0.1318339426768378,
+  "projTotal": 215.47759421990673,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 22,
+    "pa": 106.0909090909091,
+    "l10": 101.1,
+    "rank": 2,
+    "of": 30
+   },
+   "home": {
+    "n": 24,
+    "pa": 111.29166666666667,
+    "l10": 112.5,
+    "rank": 12,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "away",
+  "team": "DET",
+  "line": 5.5,
+  "edge": 5.368166057323162,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-10|401937116|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-12-10",
+  "at": "2026-12-10T05:30:51.512Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401937116",
+  "tip": "2026-12-11T03:00Z",
+  "home": "SAC",
+  "away": "MIN",
+  "name": "MIN @ SAC",
+  "proj": -13.958319370001748,
+  "projTotal": 220.6550372150534,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 24,
+    "pa": 106.33333333333333,
+    "l10": 106.6,
+    "rank": 3,
+    "of": 30
+   },
+   "home": {
+    "n": 22,
+    "pa": 119,
+    "l10": 116.7,
+    "rank": 27,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "away",
+  "team": "MIN",
+  "line": -9.5,
+  "edge": 4.458319370001748,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": null
  }
 ]
