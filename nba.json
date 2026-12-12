@@ -59203,7 +59203,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 5,
+   "pts": 5,
+   "reb": 1,
+   "ast": 0,
+   "pra": 6,
+   "fg3m": 1,
+   "gradedOn": "2026-12-11"
+  }
  },
  {
   "id": "2026-12-10|401937108|noaessengue|boost|pts",
@@ -59243,7 +59252,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 13,
+   "pts": 9,
+   "reb": 2,
+   "ast": 0,
+   "pra": 11,
+   "fg3m": 1,
+   "gradedOn": "2026-12-11"
+  }
  },
  {
   "id": "2026-12-10|401937108|jordanhawkins|boost|pts",
@@ -59283,7 +59301,11 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "void",
+   "why": "not in box score",
+   "gradedOn": "2026-12-11"
+  }
  },
  {
   "id": "2026-12-10|401938680|isaiahjoe|boost|pra",
@@ -59324,7 +59346,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 12,
+   "reb": 5,
+   "ast": 8,
+   "pra": 25,
+   "fg3m": 2,
+   "gradedOn": "2026-12-11"
+  }
  },
  {
   "id": "2026-12-10|401938680|isaiahjoe|boost|pts",
@@ -59365,7 +59396,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 12,
+   "reb": 5,
+   "ast": 8,
+   "pra": 25,
+   "fg3m": 2,
+   "gradedOn": "2026-12-11"
+  }
  },
  {
   "id": "2026-12-10|401937108|gogabitadze|boost|pts",
@@ -59408,7 +59448,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 26,
+   "pts": 6,
+   "reb": 9,
+   "ast": 0,
+   "pra": 15,
+   "fg3m": 0,
+   "gradedOn": "2026-12-11"
+  }
  },
  {
   "id": "2026-12-10|401938680|game|spread|spread",
@@ -59451,7 +59500,14 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "hs": 93,
+   "as": 110,
+   "cover": 22.5,
+   "gradedOn": "2026-12-11"
+  },
+  "close": 4.5
  },
  {
   "id": "2026-12-10|401937116|game|spread|spread",
@@ -59494,6 +59550,13 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "hs": 109,
+   "as": 106,
+   "cover": -12.5,
+   "gradedOn": "2026-12-11"
+  },
+  "close": -10.5
  }
 ]
