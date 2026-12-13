@@ -1,42 +1,42 @@
 # NBA weekly review
 
-Updated 2026-12-11. Ledger: `nba.json` on this branch. Read with `nba-edges/LEARNINGS.md` on main.
+Updated 2026-12-12. Ledger: `nba.json` on this branch. Read with `nba-edges/LEARNINGS.md` on main.
 
 ## Last 7 days
 
-NBA (model nba-news): 5 picks (small sample: noise until ~100+)
-- Projection boosts: 2/5 beat their average (40%); model said +3.3, got -0.2 per pick
-NBA (model 2026-11-02-under-filter): 63 picks (small sample: noise until ~100+)
-- Projection boosts: 21/36 beat their average (58%); model said +2.9, got +1.3 per pick
-- Prop lines: 10-13 (43%), -3.9 units at -110 (break-even 52.4%)
-- Game spreads (model 4+ pts off the line): 2-2 (50%), -0.2 units at -110; vs the close: our way 2, against 0, avg +0.5
+NBA (model nba-news): 2 picks (small sample: noise until ~100+)
+- Projection boosts: 2/2 beat their average (100%); model said +4.6, got +5.2 per pick
+NBA (model 2026-11-02-under-filter): 49 picks (small sample: noise until ~100+)
+- Projection boosts: 21/28 beat their average (75%); model said +3.1, got +2.8 per pick
+- Prop lines: 8-10 (44%), -2.7 units at -110 (break-even 52.4%)
+- Game spreads (model 4+ pts off the line): 1-2 (33%), -1.1 units at -110; vs the close: our way 2, against 0, avg +0.7
 
-NBA by tag: 64 graded picks with tags logged (small sample: noise until ~100+)
-- no tags (9): props 1-4 -3.1u; boosts 0/4 beat avg (0%), said +1.9 got -3.6
-- teammate out (w/o) (45): props 7-7 -0.6u; boosts 18/31 beat avg (58%), said +3.2 got +1.5
+NBA by tag: 48 graded picks with tags logged (small sample: noise until ~100+)
+- no tags (4): props 1-3 -2.1u
+- teammate out (w/o) (34): props 5-5 -0.5u; boosts 18/24 beat avg (75%), said +3.4 got +3.1
 - 2+ days rest (43): props 7-9 -2.6u; boosts 20/27 beat avg (74%), said +3.1 got +2.7
 - soft D vs position (bottom 3) (1): boosts 0/1 beat avg (0%), said +2.3 got -0.0
 - tough D vs position (top 3) (7): props 2-0 +1.8u; boosts 2/5 beat avg (40%), said +2.9 got +0.7
-- D vs position: bottom half (25): props 1-5 -4.1u; boosts 9/19 beat avg (47%), said +2.7 got -0.1
-- D vs position: top half (34): props 9-8 +0.2u; boosts 12/17 beat avg (71%), said +3.2 got +2.9
-- high team total (32): props 2-7 -5.2u; boosts 14/23 beat avg (61%), said +3.2 got +1.0
+- D vs position: bottom half (14): props 0-3 -3.0u; boosts 9/11 beat avg (82%), said +3.1 got +2.5
+- D vs position: top half (32): props 8-7 +0.3u; boosts 12/17 beat avg (71%), said +3.2 got +2.9
+- high team total (26): props 2-5 -3.2u; boosts 14/19 beat avg (74%), said +3.4 got +2.1
 - blowout risk (3): boosts 0/3 beat avg (0%), said +2.1 got -4.5
-- 8+ pt underdog (16): props 3-1 +1.7u; boosts 4/12 beat avg (33%), said +2.6 got -1.3
+- 8+ pt underdog (13): props 3-1 +1.7u; boosts 4/9 beat avg (44%), said +2.6 got -0.5
 - cold H2H (5+ PRA under avg vs this opp) (1): props 0-1 -1.0u
-- hot H2H (5+ PRA over avg vs this opp) (4): props 1-1 -0.1u; boosts 1/2 beat avg (50%), said +2.2 got +0.6
-- PRA picks (37): props 10-13 -3.9u; boosts 7/14 beat avg (50%), said +4.5 got +1.5
-- PRA board (top 10 of the slate) (20): props 9-11 -2.8u
-- PRA board: your book softer than the market (💰) (4): props 1-3 -2.1u
-- PRA board: market agrees (its chance 50%+) (12): props 4-8 -4.4u
-- PRA board: market disagrees (under 50%) (8): props 5-3 +1.5u
+- hot H2H (5+ PRA over avg vs this opp) (3): props 0-1 -1.0u; boosts 1/2 beat avg (50%), said +2.2 got +0.6
+- PRA picks (28): props 8-10 -2.7u; boosts 7/10 beat avg (70%), said +4.9 got +4.4
+- PRA board (top 10 of the slate) (16): props 7-9 -2.6u
+- PRA board: your book softer than the market (💰) (3): props 1-2 -1.1u
+- PRA board: market agrees (its chance 50%+) (9): props 3-6 -3.3u
+- PRA board: market disagrees (under 50%) (7): props 4-3 +0.6u
 - PRA over, star (avg 30+) (2): props 1-1 -0.1u
-- PRA under, star (avg 30+) (3): props 2-1 +0.8u
-- PRA over, role player (avg < 20) (9): props 5-4 +0.5u
-- sent < 2h before tip (43): props 9-11 -2.8u; boosts 13/23 beat avg (57%), said +3.1 got +0.7
-- sent 2h+ before tip (21): props 1-2 -1.1u; boosts 10/18 beat avg (56%), said +2.9 got +1.7
-- Model vs market on 20 picks (log loss, lower = better): market only 0.709, 25% model 0.719, 50% model 0.735, 75% model 0.758, model only 0.789; best market only (small sample)
-- Minutes: projected 24.6, played 23.6 (avg miss 5.9, 11 picks 8+ min short); per-minute rate 80% of projected
-- Didn't play (void): 1/65 (2%)
+- PRA under, star (avg 30+) (1): props 1-0 +0.9u
+- PRA over, role player (avg < 20) (6): props 4-2 +1.6u
+- sent < 2h before tip (32): props 7-9 -2.6u; boosts 13/16 beat avg (81%), said +3.3 got +2.7
+- sent 2h+ before tip (16): props 1-1 -0.1u; boosts 10/14 beat avg (71%), said +3.2 got +3.2
+- Model vs market on 16 picks (log loss, lower = better): market only 0.709, 25% model 0.722, 50% model 0.741, 75% model 0.767, model only 0.800; best market only (small sample)
+- Minutes: projected 25.1, played 25.4 (avg miss 5.9, 7 picks 8+ min short); per-minute rate 89% of projected
+- Didn't play (void): 1/49 (2%)
 
 ## Season (by model version when there's more than one)
 
@@ -130,4 +130,4 @@ NBA by tag: 849 graded picks with tags logged
 
 - Under ~100 graded picks a group is noise. Closing-line value (did the line move our way after the alert?) settles faster than W-L: about 50 picks with a close.
 - A tag only matters against the "no tags" row in the same table, and only if it holds week after week.
-- 1094 graded, 0 pending, 27 void.
+- 1094 graded, 14 pending, 27 void.

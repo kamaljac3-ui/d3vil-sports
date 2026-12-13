@@ -59558,5 +59558,520 @@
    "gradedOn": "2026-12-11"
   },
   "close": -10.5
+ },
+ {
+  "id": "2026-12-12|401910090|krismurray|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T07:25:14.468Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "MIL",
+  "tags": [
+   "w/o Boozer, Jerome",
+   "high team total",
+   "MIL 30th of 30 vs forwards (+8% pts)"
+  ],
+  "mpg": 17.666666,
+  "minProj": 23.16299972466667,
+  "stat": "pts",
+  "proj": 6.294151758831762,
+  "projRaw": 6.22145821117956,
+  "avg": 4.095238,
+  "back": 0,
+  "starBack": false,
+  "min3": 26.666666666666668,
+  "rest": 4,
+  "dvp": {
+   "pos": "F",
+   "rank": 30,
+   "of": 30,
+   "pct": 8
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910090",
+  "tip": "2026-12-12T22:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910090|krismurray|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T07:25:14.468Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Kris Murray",
+  "key": "krismurray",
+  "team": "MEM",
+  "opp": "MIL",
+  "tags": [
+   "w/o Boozer, Jerome",
+   "high team total",
+   "MIL 30th of 30 vs forwards (+8% pts)"
+  ],
+  "mpg": 17.666666,
+  "minProj": 23.16299972466667,
+  "stat": "pra",
+  "proj": 11.404305635193882,
+  "projRaw": 11.560043190035147,
+  "avg": 7.8095236,
+  "back": 0,
+  "starBack": false,
+  "min3": 26.666666666666668,
+  "rest": 4,
+  "dvp": {
+   "pos": "F",
+   "rank": 30,
+   "of": 30,
+   "pct": 8
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910090",
+  "tip": "2026-12-12T22:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910090|ousmanedieng|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T07:25:14.468Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Ousmane Dieng",
+  "key": "ousmanedieng",
+  "team": "MIL",
+  "opp": "MEM",
+  "tags": [
+   "w/o Kuzma, Turner",
+   "+9.5 underdog"
+  ],
+  "mpg": 16.066668,
+  "minProj": 20.871011153383996,
+  "stat": "pts",
+  "proj": 8.374434406003253,
+  "projRaw": 8.408926820192695,
+  "avg": 5.9333334,
+  "back": 0,
+  "starBack": false,
+  "min3": 20,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 4,
+   "of": 30,
+   "pct": -7
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910090",
+  "tip": "2026-12-12T22:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910095|boneshyland|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T07:25:14.468Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Bones Hyland",
+  "key": "boneshyland",
+  "team": "MIN",
+  "opp": "PHX",
+  "tags": [
+   "w/o Ball"
+  ],
+  "mpg": 16.92,
+  "minProj": 22.45796,
+  "stat": "pts",
+  "proj": 16.907769486244383,
+  "projRaw": 17.38193952286476,
+  "avg": 12.04,
+  "back": 0,
+  "starBack": false,
+  "min3": 26,
+  "rest": 2,
+  "dvp": {
+   "pos": "G",
+   "rank": 27,
+   "of": 30,
+   "pct": 6
+  },
+  "h2h": {
+   "n": 2,
+   "diff": 6.3
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910095",
+  "tip": "2026-12-13T02:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910095|boneshyland|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T07:25:14.468Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Bones Hyland",
+  "key": "boneshyland",
+  "team": "MIN",
+  "opp": "PHX",
+  "tags": [
+   "w/o Ball"
+  ],
+  "mpg": 16.92,
+  "minProj": 22.45796,
+  "stat": "pra",
+  "proj": 24.07370501560395,
+  "projRaw": 24.70257366763895,
+  "avg": 17.16,
+  "back": 0,
+  "starBack": false,
+  "min3": 26,
+  "rest": 2,
+  "dvp": {
+   "pos": "G",
+   "rank": 27,
+   "of": 30,
+   "pct": 6
+  },
+  "h2h": {
+   "n": 2,
+   "diff": 6.3
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910095",
+  "tip": "2026-12-13T02:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910095|boneshyland|boost|ast",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T07:25:14.468Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Bones Hyland",
+  "key": "boneshyland",
+  "team": "MIN",
+  "opp": "PHX",
+  "tags": [
+   "w/o Ball"
+  ],
+  "mpg": 16.92,
+  "minProj": 22.45796,
+  "stat": "ast",
+  "proj": 4.4718446537101215,
+  "projRaw": 4.6197845907946204,
+  "avg": 3.2,
+  "back": 0,
+  "starBack": false,
+  "min3": 26,
+  "rest": 2,
+  "dvp": {
+   "pos": "G",
+   "rank": 27,
+   "of": 30,
+   "pct": 6
+  },
+  "h2h": {
+   "n": 2,
+   "diff": 6.3
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910095",
+  "tip": "2026-12-13T02:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910093|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T07:25:14.469Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910093",
+  "tip": "2026-12-13T01:00Z",
+  "home": "CLE",
+  "away": "GSW",
+  "name": "GSW @ CLE",
+  "proj": -2.0702486537010634,
+  "projTotal": 229.28057875122298,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 23,
+    "pa": 112.34782608695652,
+    "l10": 112.3,
+    "rank": 17,
+    "of": 30
+   },
+   "home": {
+    "n": 24,
+    "pa": 118,
+    "l10": 121,
+    "rank": 26,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "away",
+  "team": "GSW",
+  "line": 3.5,
+  "edge": 5.570248653701063,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910096|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T07:25:14.469Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910096",
+  "tip": "2026-12-13T02:30Z",
+  "home": "UTA",
+  "away": "DEN",
+  "name": "DEN @ UTA",
+  "proj": -1.0037685665205807,
+  "projTotal": 231.44388985105252,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 22,
+    "pa": 115.81818181818181,
+    "l10": 119,
+    "rank": 22,
+    "of": 30
+   },
+   "home": {
+    "n": 25,
+    "pa": 114.92,
+    "l10": 111.4,
+    "rank": 20,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "home",
+  "team": "UTA",
+  "line": 5.5,
+  "edge": 4.496231433479419,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910093|brandonwilliams|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T17:53:37.312Z",
+  "kind": "boost",
+  "name": "Brandon Williams",
+  "key": "brandonwilliams",
+  "team": "GSW",
+  "opp": "CLE",
+  "tags": [
+   "w/o Green",
+   "high team total"
+  ],
+  "mpg": 15.75,
+  "minProj": 16.61975,
+  "stat": "pts",
+  "proj": 12.925357814621023,
+  "projRaw": 13.19433524145218,
+  "avg": 10.8125,
+  "gain": 0.4155941303410664,
+  "gameId": "401910093",
+  "tip": "2026-12-13T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910093|charlesbassey|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T17:53:37.312Z",
+  "kind": "boost",
+  "name": "Charles Bassey",
+  "key": "charlesbassey",
+  "team": "GSW",
+  "opp": "CLE",
+  "tags": [
+   "w/o Green",
+   "high team total"
+  ],
+  "mpg": 17.238094,
+  "minProj": 19.217666155333333,
+  "stat": "pts",
+  "proj": 12.26021013696753,
+  "projRaw": 12.494916022047876,
+  "avg": 9.714286,
+  "gain": 0.3654883765274466,
+  "gameId": "401910093",
+  "tip": "2026-12-13T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910093|charlesbassey|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T17:53:37.312Z",
+  "kind": "boost",
+  "name": "Charles Bassey",
+  "key": "charlesbassey",
+  "team": "GSW",
+  "opp": "CLE",
+  "tags": [
+   "w/o Green",
+   "high team total"
+  ],
+  "mpg": 17.238094,
+  "minProj": 19.217666155333333,
+  "stat": "pra",
+  "proj": 20.854337784899577,
+  "projRaw": 21.36298110466761,
+  "avg": 17.33333357,
+  "gain": 0.6248878558250404,
+  "gameId": "401910093",
+  "tip": "2026-12-13T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910093|guisantos|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T17:53:37.312Z",
+  "kind": "boost",
+  "name": "Gui Santos",
+  "key": "guisantos",
+  "team": "GSW",
+  "opp": "CLE",
+  "tags": [
+   "w/o Green",
+   "high team total"
+  ],
+  "mpg": 19.45,
+  "minProj": 22.114516666666667,
+  "stat": "pts",
+  "proj": 10.57197668281443,
+  "projRaw": 10.719696827354817,
+  "avg": 8.2,
+  "gain": 0.27755178536681235,
+  "gameId": "401910093",
+  "tip": "2026-12-13T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910093|guisantos|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T17:53:37.312Z",
+  "kind": "boost",
+  "name": "Gui Santos",
+  "key": "guisantos",
+  "team": "GSW",
+  "opp": "CLE",
+  "tags": [
+   "w/o Green",
+   "high team total"
+  ],
+  "mpg": 19.45,
+  "minProj": 22.114516666666667,
+  "stat": "pra",
+  "proj": 17.433144874547256,
+  "projRaw": 17.81402580347226,
+  "avg": 14.049999999999999,
+  "gain": 0.4612364272940219,
+  "gameId": "401910093",
+  "tip": "2026-12-13T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-12|401910093|guisantos|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-12",
+  "at": "2026-12-12T17:53:37.312Z",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Gui Santos",
+  "key": "guisantos",
+  "team": "GSW",
+  "mpg": 19.45,
+  "proj": 17.433144874547256,
+  "proj0": 16.98851295863582,
+  "projRaw": 17.81402580347226,
+  "avg": 14.049999999999999,
+  "line": 16.5,
+  "po": 0.5476101091660592,
+  "price": 100,
+  "book": "FanDuel",
+  "prob": 0.5476101091660592,
+  "ev": 0.09522021833211847,
+  "mktP": 0.45526450180047884,
+  "fair": {
+   "p": 0.45526450180047884,
+   "book": "BetOnline.ag",
+   "L": 15.5
+  },
+  "model": "2026-11-02-under-filter",
+  "gameId": "401910093",
+  "tip": "2026-12-13T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
  }
 ]
