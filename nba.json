@@ -59599,7 +59599,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 28,
+   "pts": 8,
+   "reb": 9,
+   "ast": 3,
+   "pra": 20,
+   "fg3m": 1,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910090|krismurray|boost|pra",
@@ -59641,7 +59650,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 28,
+   "pts": 8,
+   "reb": 9,
+   "ast": 3,
+   "pra": 20,
+   "fg3m": 1,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910090|ousmanedieng|boost|pts",
@@ -59682,7 +59700,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 17,
+   "pts": 2,
+   "reb": 1,
+   "ast": 5,
+   "pra": 8,
+   "fg3m": 0,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910095|boneshyland|boost|pts",
@@ -59725,7 +59752,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 34,
+   "pts": 28,
+   "reb": 5,
+   "ast": 6,
+   "pra": 39,
+   "fg3m": 7,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910095|boneshyland|boost|pra",
@@ -59768,7 +59804,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 34,
+   "pts": 28,
+   "reb": 5,
+   "ast": 6,
+   "pra": 39,
+   "fg3m": 7,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910095|boneshyland|boost|ast",
@@ -59811,7 +59856,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 34,
+   "pts": 28,
+   "reb": 5,
+   "ast": 6,
+   "pra": 39,
+   "fg3m": 7,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910093|game|spread|spread",
@@ -59854,7 +59908,14 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "hs": 106,
+   "as": 116,
+   "cover": 13.5,
+   "gradedOn": "2026-12-13"
+  },
+  "close": 3.5
  },
  {
   "id": "2026-12-12|401910096|game|spread|spread",
@@ -59897,7 +59958,14 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "hs": 123,
+   "as": 137,
+   "cover": -8.5,
+   "gradedOn": "2026-12-13"
+  },
+  "close": 5.5
  },
  {
   "id": "2026-12-12|401910093|brandonwilliams|boost|pts",
@@ -59925,7 +59993,16 @@
   "modes": [
    "news"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 13,
+   "pts": 2,
+   "reb": 0,
+   "ast": 0,
+   "pra": 2,
+   "fg3m": 0,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910093|charlesbassey|boost|pts",
@@ -59953,7 +60030,16 @@
   "modes": [
    "news"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 24,
+   "pts": 12,
+   "reb": 7,
+   "ast": 3,
+   "pra": 22,
+   "fg3m": 0,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910093|charlesbassey|boost|pra",
@@ -59981,7 +60067,16 @@
   "modes": [
    "news"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 24,
+   "pts": 12,
+   "reb": 7,
+   "ast": 3,
+   "pra": 22,
+   "fg3m": 0,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910093|guisantos|boost|pts",
@@ -60009,7 +60104,16 @@
   "modes": [
    "news"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 25,
+   "pts": 6,
+   "reb": 1,
+   "ast": 4,
+   "pra": 11,
+   "fg3m": 0,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910093|guisantos|boost|pra",
@@ -60037,7 +60141,16 @@
   "modes": [
    "news"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 25,
+   "pts": 6,
+   "reb": 1,
+   "ast": 4,
+   "pra": 11,
+   "fg3m": 0,
+   "gradedOn": "2026-12-13"
+  }
  },
  {
   "id": "2026-12-12|401910093|guisantos|prop|pra",
@@ -60071,6 +60184,352 @@
   "tip": "2026-12-13T01:00Z",
   "modes": [
    "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 25,
+   "pts": 6,
+   "reb": 1,
+   "ast": 4,
+   "pra": 11,
+   "fg3m": 0,
+   "gradedOn": "2026-12-13"
+  }
+ },
+ {
+  "id": "2026-12-13|401910101|jordanhawkins|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-13",
+  "at": "2026-12-13T05:51:19.368Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Jordan Hawkins",
+  "key": "jordanhawkins",
+  "team": "CHI",
+  "opp": "HOU",
+  "tags": [
+   "w/o Powell",
+   "high team total",
+   "+10.5 underdog"
+  ],
+  "mpg": 14.171242066666666,
+  "minProj": 20.882859401531864,
+  "stat": "pts",
+  "proj": 10.634428382386286,
+  "projRaw": 10.785366332687998,
+  "avg": 6.337254506666667,
+  "back": 0,
+  "starBack": false,
+  "min3": 21.333333333333332,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 16,
+   "of": 30,
+   "pct": -1
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910101",
+  "tip": "2026-12-13T23:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-13|401910101|jordanhawkins|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-13",
+  "at": "2026-12-13T05:51:19.368Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Jordan Hawkins",
+  "key": "jordanhawkins",
+  "team": "CHI",
+  "opp": "HOU",
+  "tags": [
+   "w/o Powell",
+   "high team total",
+   "+10.5 underdog"
+  ],
+  "mpg": 14.171242066666666,
+  "minProj": 20.882859401531864,
+  "stat": "pra",
+  "proj": 14.762227568738162,
+  "projRaw": 15.043364697861165,
+  "avg": 8.973855866666668,
+  "back": 0,
+  "starBack": false,
+  "min3": 21.333333333333332,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 16,
+   "of": 30,
+   "pct": -1
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910101",
+  "tip": "2026-12-13T23:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-13|401910101|jordanhawkins|boost|fg3m",
+  "sport": "nba",
+  "date": "2026-12-13",
+  "at": "2026-12-13T05:51:19.368Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Jordan Hawkins",
+  "key": "jordanhawkins",
+  "team": "CHI",
+  "opp": "HOU",
+  "tags": [
+   "w/o Powell",
+   "high team total",
+   "+10.5 underdog"
+  ],
+  "mpg": 14.171242066666666,
+  "minProj": 20.882859401531864,
+  "stat": "fg3m",
+  "proj": 1.947441250192921,
+  "projRaw": 2.0333798131935326,
+  "avg": 1.1947712286666667,
+  "back": 0,
+  "starBack": false,
+  "min3": 21.333333333333332,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 16,
+   "of": 30,
+   "pct": -1
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910101",
+  "tip": "2026-12-13T23:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-13|401910101|noaessengue|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-13",
+  "at": "2026-12-13T05:51:19.368Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Noa Essengue",
+  "key": "noaessengue",
+  "team": "CHI",
+  "opp": "HOU",
+  "tags": [
+   "w/o Powell",
+   "high team total",
+   "+10.5 underdog"
+  ],
+  "mpg": 13.454545,
+  "minProj": 18.986304697709997,
+  "stat": "pts",
+  "proj": 9.549684868897112,
+  "projRaw": 9.644731723340811,
+  "avg": 5.909091,
+  "back": 0,
+  "starBack": false,
+  "min3": 19,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 8,
+   "of": 30,
+   "pct": -6
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910101",
+  "tip": "2026-12-13T23:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-13|401910101|noaessengue|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-13",
+  "at": "2026-12-13T05:51:19.368Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Noa Essengue",
+  "key": "noaessengue",
+  "team": "CHI",
+  "opp": "HOU",
+  "tags": [
+   "w/o Powell",
+   "high team total",
+   "+10.5 underdog"
+  ],
+  "mpg": 13.454545,
+  "minProj": 18.986304697709997,
+  "stat": "pra",
+  "proj": 14.769014258419565,
+  "projRaw": 15.050404832385441,
+  "avg": 9.50000006,
+  "back": 0,
+  "starBack": false,
+  "min3": 19,
+  "rest": 3,
+  "dvp": {
+   "pos": "F",
+   "rank": 8,
+   "of": 30,
+   "pct": -6
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910101",
+  "tip": "2026-12-13T23:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-13|401910100|isaiahjoe|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-13",
+  "at": "2026-12-13T05:51:19.368Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Isaiah Joe",
+  "key": "isaiahjoe",
+  "team": "DET",
+  "opp": "IND",
+  "tags": [
+   "w/o Cunningham, Green, Reed",
+   "high team total"
+  ],
+  "mpg": 21.225351,
+  "minProj": 28.401069962999998,
+  "stat": "pts",
+  "proj": 16.325741905554196,
+  "projRaw": 18.7358879185269,
+  "avg": 11.056338,
+  "back": 0,
+  "starBack": false,
+  "min3": 33,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 22,
+   "of": 30,
+   "pct": 3
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910100",
+  "tip": "2026-12-13T22:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-13|401910098|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-12-13",
+  "at": "2026-12-13T05:51:19.368Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910098",
+  "tip": "2026-12-13T20:00Z",
+  "home": "BKN",
+  "away": "BOS",
+  "name": "BOS @ BKN",
+  "proj": -13.318492903940022,
+  "projTotal": 214.00238638071036,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 25,
+    "pa": 101.96,
+    "l10": 99.8,
+    "rank": 1,
+    "of": 30
+   },
+   "home": {
+    "n": 23,
+    "pa": 116.8695652173913,
+    "l10": 115.6,
+    "rank": 25,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "away",
+  "team": "BOS",
+  "line": -8.5,
+  "edge": 4.818492903940022,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-13|401910102|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-12-13",
+  "at": "2026-12-13T05:51:19.368Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910102",
+  "tip": "2026-12-14T00:00Z",
+  "home": "SAS",
+  "away": "LAC",
+  "name": "LAC @ SAS",
+  "proj": 10.817975381709186,
+  "projTotal": 220.6352383603479,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 23,
+    "pa": 115.43478260869566,
+    "l10": 112.5,
+    "rank": 21,
+    "of": 30
+   },
+   "home": {
+    "n": 26,
+    "pa": 106.26923076923077,
+    "l10": 106.3,
+    "rank": 4,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "home",
+  "team": "SAS",
+  "line": -6.5,
+  "edge": 4.317975381709186,
+  "tick": false,
+  "modes": [
+   "morning"
   ],
   "result": null
  }
