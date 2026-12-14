@@ -82925,7 +82925,87 @@
     "dew": 23
    },
    "outs": {},
-   "why": ""
+   "why": "",
+   "hm": 3,
+   "tot": 51,
+   "res": "L",
+   "units": -1,
+   "close": -3,
+   "clv": 4.25,
+   "tres": "W",
+   "tunits": 0.909,
+   "tclose": 40.5,
+   "tclv": 2.25,
+   "graded": "2026-12-14"
+  },
+  {
+   "key": "update|401862844",
+   "S": 2026,
+   "wk": 15,
+   "gid": 401862844,
+   "card": "update",
+   "ver": "v1",
+   "params": "2026-09-27",
+   "sentAt": "2026-12-10T17:58:39.689Z",
+   "mins": 3001,
+   "kick": "2026-12-12T20:00:00.000Z",
+   "away": "NAVY",
+   "home": "ARMY",
+   "conf": true,
+   "neutral": true,
+   "lm": -3,
+   "lt": 37.5,
+   "lmOpen": -0.75,
+   "ltOpen": 37.75,
+   "src": "Draft Kings",
+   "om": -2.9,
+   "ot": 64.7,
+   "se": 0.1,
+   "te": 27.2,
+   "spick": false,
+   "tpick": false,
+   "swild": false,
+   "min": {
+    "spread": 4,
+    "total": 8,
+    "week": 4
+   },
+   "f": {
+    "home": 0,
+    "capZ": 0,
+    "travel": 0.1,
+    "tz": 0,
+    "rest": -0.1,
+    "climb": 0,
+    "descend": 0,
+    "humid": 0,
+    "heat": 0,
+    "dome": false
+   },
+   "rest": {
+    "home": 14,
+    "away": 14.1
+   },
+   "wx": {
+    "wind": 7.4,
+    "gust": 14,
+    "precip": 0,
+    "temp": 48,
+    "dew": 21
+   },
+   "outs": {},
+   "why": "",
+   "hm": 3,
+   "tot": 51,
+   "res": "W",
+   "units": 0.909,
+   "close": -3,
+   "clv": 0,
+   "tres": "W",
+   "tunits": 0.909,
+   "tclose": 40.5,
+   "tclv": 3,
+   "graded": "2026-12-14"
   }
  ]
 }
