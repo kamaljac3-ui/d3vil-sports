@@ -29,6 +29,7 @@ Logged as `ctx.model_version` on every pick since Oct 25, 2026 (`nfl-props/conte
 | `RATING=srs` (schedule-adjusted) | 50.0% / 51.3% / 50.8% | Rejected |
 | Live 2026 ✅ picks | Spreads 9-11-1, ML 12-11-1 (−4.2u). The close moved against 21 of 24 ML picks | ✅ **off since Oct 24**; numbers shown as info only |
 | Totals model | Runs about a point above the market every season; big "overs" miss | Totals edges off |
+| Re-check Dec 15: 2026 wk 4–14 | Spread 3+ pts off 50-57-2 (46.7%; week 14 alone 4-3), every game 69-87-4 (44.2%), ML 6+ pts 59-54-1 (−20.8u), totals 79-81. Margin error 10.62 vs closing spread 9.12 (160 games) | Still no edge; ✅ stays off |
 | Re-check Dec 8: 2026 wk 4–13 | Spread 3+ pts off 46-54-2 (46.0%; week 13 alone 3-8), every game 63-78-4 (44.7%), ML 6+ pts 54-50-1 (−19.6u; week 13 2-10), totals 71-74. Margin error 10.53 vs closing spread 8.97 (145 games) | Still no edge, getting worse; ✅ stays off |
 | Re-check Dec 1: 2026 wk 4–12 | Spread 3+ pts off 43-46-2 (48.3%), every game 60-67-4, ML 6+ pts 52-40-1 (−10.3u), totals 64-67. Margin error 10.19 vs closing spread 8.91 (131 games) | Still no edge; ✅ stays off |
 | Re-check Nov 24: 2026 wk 4–11 | Spread 3+ pts off 38-40-2 (48.7%), every game 55-57-3, ML 6+ pts 45-37-1 (−10.0u), totals 58-57. Margin error 10.12 vs closing spread 9.01 (115 games) | Still no edge; ✅ stays off |
@@ -48,20 +49,23 @@ Logged as `ctx.model_version` on every pick since Oct 25, 2026 (`nfl-props/conte
 | Freezing temperature beyond time of year; cold or muggy totals | Nothing | — | Rejected |
 | Division underdogs / primetime / Thursday | 52.1% / ~50% / nothing; primetime unders 53.5% since 2012 but overs before | Era-inconsistent | Rejected |
 | Team or QB records in division or primetime games | First-half vs second-half correlation ≈ 0 (0.03, −0.04, 0.02) | Yes (split-half) | Rejected |
-| Defense missing a starting CB | Offenses 54.2% ATS in 2020–25 (650 games) but 48.1% in 2013–19. **2026: 13-16 (44.8%)** as of week 8 | Fails on 2013–19 and on 2026 so far (**27-29, 48.2%** at week 13) | ⚠️ tag only; **drop bar reached** (48 games, below 50%): removal queued for Kamal's OK |
-| Offense missing 2+ starting O-linemen | Covered 43.9% (364): 45.2% in 2013–19, 42.9% in 2020–25; −9 pass yds, +0.2 sacks | Holds in both eras and in 2026 (**6-16, 27.3%** as of week 13) | ⚠️ tag. Strongest angle; candidate for the model only with a proper fit/holdout test |
-| Defense missing a DL/LB vs a run-heavy offense | Offense +8 rush yds, +1.4 pts over the implied team total (507 games), 49.3% ATS. 2026: 14-15 ATS (week 13) | Era split not checked for the team-total effect | ⚠️ tag (team-total angle) |
+| Defense missing a starting CB | Offenses 54.2% ATS in 2020–25 (650 games) but 48.1% in 2013–19. **2026: 13-16 (44.8%)** as of week 8 | Fails on 2013–19 and on 2026 so far (**30-30, 50.0%** at week 14; was 27-29 at week 13) | ⚠️ tag only; back at exactly 50%, so no longer below the drop bar: removal withdrawn Dec 15, watch |
+| Offense missing 2+ starting O-linemen | Covered 43.9% (364): 45.2% in 2013–19, 42.9% in 2020–25; −9 pass yds, +0.2 sacks | Holds in both eras and in 2026 (**7-18, 28.0%** as of week 14) | ⚠️ tag. Strongest angle, but measured with hindsight (who actually missed the game) and picked from ~20 situations: needs alert-time closing-line evidence first |
+| Defense missing a DL/LB vs a run-heavy offense | Offense +8 rush yds, +1.4 pts over the implied team total (507 games), 49.3% ATS. 2026: 16-16 ATS (week 14) | Era split not checked for the team-total effect | ⚠️ tag (team-total angle) |
 | Single missing O-lineman, safety, WR, TE or RB; DL alone | Small or era-inconsistent | — | Rejected |
 | Wind (`research/wind-direction.js`): unders at 12+ mph | 55–58% unders; **crosswind 16+ 64.1% (66 games)** | ⚠️ Measured on actual wind (ERA5), not the forecast: partly hindsight | ⚠️ tag |
 | 💰 Stale prices vs Pinnacle's no-vig price | Live 2026: 6 lines picks (1-5, −1.70u), 3 beat the close (week 13 ATL +6.5: close flat, lost) | Not enough picks | Kept: the sound idea |
 
 ## Open questions for the weekly review
 
-1. **Tags by side:** three tagged game-line picks all season (IND ML +570 and TEN ML +700 cb_missing on the picked team; week 13
-   ATL +6.5 with qb_questionable on ATL and front7_missing_vs_run on DET), all lost, closes flat. Grade at 30+ tagged picks.
-2. **Missing-CB tag:** 27-29 (48.2%) at 56 games, below 50% and 48.1% in 2013–19. Removal from `tags.js` waiting for Kamal's OK.
-3. **O-line tag:** 6-16 (27.3%) in 2026; the fade keeps holding. Stays a tag while the rating model is off.
-4. **💰 stale prices:** 6 lines picks all season (1-5), 3 beat the close. Too few. Don't loosen `MIN_EV` without closing-line evidence.
-5. **Delivery:** week 13 3/6 slots: Sunday 4:05 and 4:25 PM and MNF missed (NFL Lines runs Sunday 13:32 → 21:53 UTC and Monday
-   15:26 → Tuesday 05:03 UTC; the 2-hourly cron fired about twice a day all week). Fourth straight week. Self-relay + `GD_MIN=5`
-   + ESPN kickoff cross-check proposed Nov 24, Dec 1, Dec 8. The Tuesday review cron again hadn't fired by 10:40 AM ET (started by hand).
+1. **Tags by side:** still three tagged game-line picks all season, all lost, closes flat (none in week 14). Grade at 30+ tagged picks.
+2. **Missing-CB tag:** 30-30 (50.0%) at 60 games. Not below 50% any more, so the removal proposal is withdrawn. Re-check at season's end.
+3. **O-line tag:** 7-18 (28.0%) in 2026; the fade keeps holding on 25 games (under 50 = watch). Next step once delivery works: log the
+   line at alert time for every tagged game (info only), so the fade can be graded on closing-line value rather than hindsight.
+4. **💰 stale prices:** 6 lines picks all season (1-5), 3 beat the close; none in week 14 (only one slot was sent). Don't loosen `MIN_EV`.
+5. **Delivery (urgent):** week 14 **1/6 slots** (only Sunday night). GitHub started the 2-hourly cron 4–5×/day in late October, about 3×/day
+   in mid-November and 1–2×/day in December (Dec 10, 12, 14: once). Every run that started worked; most exited at once because no
+   window fell inside their 5.75 h. **Replay** of the real start times (weeks 10–14) reproduces the actual delivery in weeks 11–14 (week 10 is off by one slot). A
+   relay (a finishing run starts the next one when a window is due soon) gives: 12 h look-ahead 9/10 w12, 6/6 w13, 5/6 w14; **18 h
+   look-ahead every slot in weeks 10–14**, about 4 more short or sleeping runs a week. `GD_MIN=5` alone fixes only one slot (w11).
+   Proposed Nov 24, Dec 1, Dec 8 and Dec 15 (now with 18 h instead of 12 h). Week 14–15 kickoffs all match ESPN (31 games).
