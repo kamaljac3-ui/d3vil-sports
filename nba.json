@@ -61069,5 +61069,343 @@
    "fg3m": 2,
    "gradedOn": "2026-12-15"
   }
+ },
+ {
+  "id": "2026-12-15|401910115|carterbryant|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-15",
+  "at": "2026-12-15T11:52:05.988Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Carter Bryant",
+  "key": "carterbryant",
+  "team": "SAS",
+  "opp": "CLE",
+  "tags": [
+   "w/o Fox, Johnson"
+  ],
+  "mpg": 14.08,
+  "minProj": 19.698373333333333,
+  "stat": "pts",
+  "proj": 6.313214387577653,
+  "projRaw": 6.241503036359257,
+  "avg": 3.88,
+  "back": 0,
+  "starBack": false,
+  "min3": 23.333333333333332,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 27,
+   "of": 30,
+   "pct": 5
+  },
+  "h2h": {
+   "n": 2,
+   "diff": -3.4
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910115",
+  "tip": "2026-12-16T01:00Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-15|401910115|carterbryant|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-15",
+  "at": "2026-12-15T11:52:05.988Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Carter Bryant",
+  "key": "carterbryant",
+  "team": "SAS",
+  "opp": "CLE",
+  "tags": [
+   "w/o Fox, Johnson"
+  ],
+  "mpg": 14.08,
+  "minProj": 19.698373333333333,
+  "stat": "pra",
+  "proj": 10.985728754308052,
+  "projRaw": 11.125834807373499,
+  "avg": 6.92,
+  "back": 0,
+  "starBack": false,
+  "min3": 23.333333333333332,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 27,
+   "of": 30,
+   "pct": 5
+  },
+  "h2h": {
+   "n": 2,
+   "diff": -3.4
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910115",
+  "tip": "2026-12-16T01:00Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-15|401910115|carterbryant|boost|fg3m",
+  "sport": "nba",
+  "date": "2026-12-15",
+  "at": "2026-12-15T11:52:05.988Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Carter Bryant",
+  "key": "carterbryant",
+  "team": "SAS",
+  "opp": "CLE",
+  "tags": [
+   "w/o Fox, Johnson"
+  ],
+  "mpg": 14.08,
+  "minProj": 19.698373333333333,
+  "stat": "fg3m",
+  "proj": 1.5028580746516862,
+  "projRaw": 1.5442894110579606,
+  "avg": 0.96,
+  "back": 0,
+  "starBack": false,
+  "min3": 23.333333333333332,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 27,
+   "of": 30,
+   "pct": 5
+  },
+  "h2h": {
+   "n": 2,
+   "diff": -3.4
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910115",
+  "tip": "2026-12-16T01:00Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-15|401910115|carterbryant|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-15",
+  "at": "2026-12-15T11:52:05.988Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Carter Bryant",
+  "key": "carterbryant",
+  "team": "SAS",
+  "opp": "CLE",
+  "tags": [
+   "w/o Fox, Johnson"
+  ],
+  "mpg": 14.08,
+  "minProj": 19.698373333333333,
+  "stat": "reb",
+  "proj": 3.4257739812308916,
+  "projRaw": 3.533078536338526,
+  "avg": 2.2,
+  "back": 0,
+  "starBack": false,
+  "min3": 23.333333333333332,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 27,
+   "of": 30,
+   "pct": 5
+  },
+  "h2h": {
+   "n": 2,
+   "diff": -3.4
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910115",
+  "tip": "2026-12-16T01:00Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-15|401910116|jamorant|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-15",
+  "at": "2026-12-15T11:52:05.988Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Ja Morant",
+  "key": "jamorant",
+  "team": "POR",
+  "opp": "DEN",
+  "tags": [
+   "w/o Holiday, Lillard",
+   "high team total",
+   "DEN 2nd of 30 vs guards (-8% pts)"
+  ],
+  "mpg": 28.45,
+  "minProj": 32.37651666666666,
+  "stat": "pra",
+  "proj": 37.3523854117491,
+  "projRaw": 40.824495950365844,
+  "avg": 30.75,
+  "back": 0,
+  "starBack": false,
+  "min3": 34.666666666666664,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 2,
+   "of": 30,
+   "pct": -8
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910116",
+  "tip": "2026-12-16T04:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-15|401910116|jamorant|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-15",
+  "at": "2026-12-15T11:52:05.988Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Ja Morant",
+  "key": "jamorant",
+  "team": "POR",
+  "opp": "DEN",
+  "tags": [
+   "w/o Holiday, Lillard",
+   "high team total",
+   "DEN 2nd of 30 vs guards (-8% pts)"
+  ],
+  "mpg": 28.45,
+  "minProj": 32.37651666666666,
+  "stat": "pts",
+  "proj": 23.5924590637997,
+  "projRaw": 26.11808574986107,
+  "avg": 19.45,
+  "back": 0,
+  "starBack": false,
+  "min3": 34.666666666666664,
+  "rest": 3,
+  "dvp": {
+   "pos": "G",
+   "rank": 2,
+   "of": 30,
+   "pct": -8
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910116",
+  "tip": "2026-12-16T04:00Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-15|401910115|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-12-15",
+  "at": "2026-12-15T11:52:05.988Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910115",
+  "tip": "2026-12-16T01:00Z",
+  "home": "CLE",
+  "away": "SAS",
+  "name": "SAS @ CLE",
+  "proj": -8.525134786872393,
+  "projTotal": 226.7428440662266,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 27,
+    "pa": 106.25925925925925,
+    "l10": 107.8,
+    "rank": 2,
+    "of": 30
+   },
+   "home": {
+    "n": 25,
+    "pa": 117.92,
+    "l10": 121.1,
+    "rank": 26,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "away",
+  "team": "SAS",
+  "line": -4.5,
+  "edge": 4.025134786872393,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-15|401910115|victorwembanyama|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-15",
+  "at": "2026-12-15T23:48:14.390Z",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Victor Wembanyama",
+  "key": "victorwembanyama",
+  "team": "SAS",
+  "mpg": 31.666666,
+  "proj": 52.24461448482466,
+  "proj0": 51.41185494866612,
+  "projRaw": 55.78885287833811,
+  "avg": 47.791668,
+  "line": 50.5,
+  "po": 0.5610111395279078,
+  "price": -113,
+  "book": "FanDuel",
+  "prob": 0.5610111395279078,
+  "ev": 0.05748117450835727,
+  "mktP": 0.4432732012755961,
+  "fair": {
+   "p": 0.4432732012755961,
+   "book": "Pinnacle",
+   "L": 48.5
+  },
+  "model": "2026-11-02-under-filter",
+  "gameId": "401910115",
+  "tip": "2026-12-16T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
  }
 ]

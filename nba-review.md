@@ -124,4 +124,4 @@ NBA by tag: 875 graded picks with tags logged
 
 - Under ~100 graded picks a group is noise. Closing-line value (did the line move our way after the alert?) settles faster than W-L: about 50 picks with a close.
 - A tag only matters against the "no tags" row in the same table, and only if it holds week after week.
-- 1126 graded, 0 pending, 27 void.
+- 1126 graded, 8 pending, 27 void.
