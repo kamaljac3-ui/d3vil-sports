@@ -1,4 +1,4 @@
-# NFL bots: season review (updated 2026-12-15)
+# NFL bots: season review (updated 2026-12-16)
 
 Ledger: `nfl/picks.json` (every graded pick), `nfl/delivery.json` (alerts sent per week). Graded by `nfl-lines/grade.js`.
 
