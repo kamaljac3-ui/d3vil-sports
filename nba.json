@@ -61112,7 +61112,16 @@
    "morning",
    "news"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 26,
+   "pts": 5,
+   "reb": 3,
+   "ast": 3,
+   "pra": 11,
+   "fg3m": 1,
+   "gradedOn": "2026-12-16"
+  }
  },
  {
   "id": "2026-12-15|401910115|carterbryant|boost|pra",
@@ -61156,7 +61165,16 @@
    "morning",
    "news"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 26,
+   "pts": 5,
+   "reb": 3,
+   "ast": 3,
+   "pra": 11,
+   "fg3m": 1,
+   "gradedOn": "2026-12-16"
+  }
  },
  {
   "id": "2026-12-15|401910115|carterbryant|boost|fg3m",
@@ -61200,7 +61218,16 @@
    "morning",
    "news"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 26,
+   "pts": 5,
+   "reb": 3,
+   "ast": 3,
+   "pra": 11,
+   "fg3m": 1,
+   "gradedOn": "2026-12-16"
+  }
  },
  {
   "id": "2026-12-15|401910115|carterbryant|boost|reb",
@@ -61244,7 +61271,16 @@
    "morning",
    "news"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 26,
+   "pts": 5,
+   "reb": 3,
+   "ast": 3,
+   "pra": 11,
+   "fg3m": 1,
+   "gradedOn": "2026-12-16"
+  }
  },
  {
   "id": "2026-12-15|401910116|jamorant|boost|pra",
@@ -61286,7 +61322,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 34,
+   "pts": 21,
+   "reb": 7,
+   "ast": 4,
+   "pra": 32,
+   "fg3m": 1,
+   "gradedOn": "2026-12-16"
+  }
  },
  {
   "id": "2026-12-15|401910116|jamorant|boost|pts",
@@ -61328,7 +61373,16 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "min": 34,
+   "pts": 21,
+   "reb": 7,
+   "ast": 4,
+   "pra": 32,
+   "fg3m": 1,
+   "gradedOn": "2026-12-16"
+  }
  },
  {
   "id": "2026-12-15|401910115|game|spread|spread",
@@ -61371,7 +61425,14 @@
   "modes": [
    "morning"
   ],
-  "result": null
+  "result": {
+   "status": "final",
+   "hs": 113,
+   "as": 117,
+   "cover": -0.5,
+   "gradedOn": "2026-12-16"
+  },
+  "close": -3.5
  },
  {
   "id": "2026-12-15|401910115|victorwembanyama|prop|pra",
@@ -61403,6 +61464,926 @@
   "model": "2026-11-02-under-filter",
   "gameId": "401910115",
   "tip": "2026-12-16T01:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": {
+   "status": "final",
+   "min": 31,
+   "pts": 39,
+   "reb": 12,
+   "ast": 1,
+   "pra": 52,
+   "fg3m": 2,
+   "gradedOn": "2026-12-16"
+  }
+ },
+ {
+  "id": "2026-12-16|401910123|carterbryant|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T07:19:07.525Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Carter Bryant",
+  "key": "carterbryant",
+  "team": "SAS",
+  "opp": "TOR",
+  "tags": [
+   "w/o Fox, Harper, Johnson",
+   "b2b 2nd night"
+  ],
+  "mpg": 14.08,
+  "minProj": 21.483373333333333,
+  "stat": "reb",
+  "proj": 4.0665674054911145,
+  "projRaw": 4.213326332793115,
+  "avg": 2.2,
+  "back": 0,
+  "starBack": false,
+  "min3": 26.333333333333332,
+  "rest": 1,
+  "dvp": {
+   "pos": "F",
+   "rank": 9,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": {
+   "n": 3,
+   "diff": 0.1
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910123",
+  "tip": "2026-12-17T00:30Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910123|carterbryant|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T07:19:07.525Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Carter Bryant",
+  "key": "carterbryant",
+  "team": "SAS",
+  "opp": "TOR",
+  "tags": [
+   "w/o Fox, Harper, Johnson",
+   "b2b 2nd night"
+  ],
+  "mpg": 14.08,
+  "minProj": 21.483373333333333,
+  "stat": "pts",
+  "proj": 7.148288384726539,
+  "projRaw": 7.119603979733479,
+  "avg": 3.88,
+  "back": 0,
+  "starBack": false,
+  "min3": 26.333333333333332,
+  "rest": 1,
+  "dvp": {
+   "pos": "F",
+   "rank": 9,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": {
+   "n": 3,
+   "diff": 0.1
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910123",
+  "tip": "2026-12-17T00:30Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910123|carterbryant|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T07:19:07.525Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Carter Bryant",
+  "key": "carterbryant",
+  "team": "SAS",
+  "opp": "TOR",
+  "tags": [
+   "w/o Fox, Harper, Johnson",
+   "b2b 2nd night"
+  ],
+  "mpg": 14.08,
+  "minProj": 21.483373333333333,
+  "stat": "pra",
+  "proj": 12.67123751164393,
+  "projRaw": 12.874287875149307,
+  "avg": 6.92,
+  "back": 0,
+  "starBack": false,
+  "min3": 26.333333333333332,
+  "rest": 1,
+  "dvp": {
+   "pos": "F",
+   "rank": 9,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": {
+   "n": 3,
+   "diff": 0.1
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910123",
+  "tip": "2026-12-17T00:30Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910123|carterbryant|boost|fg3m",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T07:19:07.525Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Carter Bryant",
+  "key": "carterbryant",
+  "team": "SAS",
+  "opp": "TOR",
+  "tags": [
+   "w/o Fox, Harper, Johnson",
+   "b2b 2nd night"
+  ],
+  "mpg": 14.08,
+  "minProj": 21.483373333333333,
+  "stat": "fg3m",
+  "proj": 1.70034931362748,
+  "projRaw": 1.761551500140242,
+  "avg": 0.96,
+  "back": 0,
+  "starBack": false,
+  "min3": 26.333333333333332,
+  "rest": 1,
+  "dvp": {
+   "pos": "F",
+   "rank": 9,
+   "of": 30,
+   "pct": -5
+  },
+  "h2h": {
+   "n": 3,
+   "diff": 0.1
+  },
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910123",
+  "tip": "2026-12-17T00:30Z",
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910128|petenance|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T07:19:07.525Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Pete Nance",
+  "key": "petenance",
+  "team": "MIL",
+  "opp": "HOU",
+  "tags": [
+   "w/o Jr., Turner",
+   "blowout risk",
+   "+14.5 underdog"
+  ],
+  "mpg": 15.680851,
+  "minProj": 24.488088254004666,
+  "stat": "pts",
+  "proj": 9.11684265620221,
+  "projRaw": 9.189587440801482,
+  "avg": 5.4042554,
+  "back": 0,
+  "starBack": false,
+  "min3": 25.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 7,
+   "of": 30,
+   "pct": -6
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910128",
+  "tip": "2026-12-17T01:30Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910128|petenance|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T07:19:07.525Z",
+  "model": "2026-11-02-under-filter",
+  "kind": "boost",
+  "name": "Pete Nance",
+  "key": "petenance",
+  "team": "MIL",
+  "opp": "HOU",
+  "tags": [
+   "w/o Jr., Turner",
+   "blowout risk",
+   "+14.5 underdog"
+  ],
+  "mpg": 15.680851,
+  "minProj": 24.488088254004666,
+  "stat": "pra",
+  "proj": 15.045768097722094,
+  "projRaw": 15.337493877305077,
+  "avg": 9.0851065,
+  "back": 0,
+  "starBack": false,
+  "min3": 25.666666666666668,
+  "rest": 2,
+  "dvp": {
+   "pos": "F",
+   "rank": 7,
+   "of": 30,
+   "pct": -6
+  },
+  "h2h": null,
+  "inj": null,
+  "compGap": null,
+  "gameId": "401910128",
+  "tip": "2026-12-17T01:30Z",
+  "modes": [
+   "morning",
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910117|game|spread|spread",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T07:19:07.525Z",
+  "model": "2026-11-02-under-filter",
+  "key": "game",
+  "stat": "spread",
+  "gameId": "401910117",
+  "tip": "2026-12-17T00:00Z",
+  "home": "BOS",
+  "away": "WAS",
+  "name": "WAS @ BOS",
+  "proj": 16.95164942468058,
+  "projTotal": 217.18236003166118,
+  "b2b": [],
+  "def": {
+   "away": {
+    "n": 26,
+    "pa": 115.8076923076923,
+    "l10": 112.4,
+    "rank": 21,
+    "of": 30
+   },
+   "home": {
+    "n": 27,
+    "pa": 102.11111111111111,
+    "l10": 102.1,
+    "rank": 1,
+    "of": 30
+   }
+  },
+  "kind": "spread",
+  "side": "home",
+  "team": "BOS",
+  "line": -11.5,
+  "edge": 5.4516494246805784,
+  "tick": false,
+  "modes": [
+   "morning"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910128|petenance|boost|fg3m",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T15:18:29.114Z",
+  "kind": "boost",
+  "name": "Pete Nance",
+  "key": "petenance",
+  "team": "MIL",
+  "opp": "HOU",
+  "tags": [
+   "w/o Jakucionis, Jr., Turner",
+   "blowout risk",
+   "+14.5 underdog"
+  ],
+  "mpg": 15.680851,
+  "minProj": 24.488088254004666,
+  "stat": "fg3m",
+  "proj": 1.7833803698787332,
+  "projRaw": 1.8528947963462412,
+  "avg": 1.0638298,
+  "gain": 0.04392089603236049,
+  "gameId": "401910128",
+  "tip": "2026-12-17T01:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910128|petenance|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T15:18:29.114Z",
+  "kind": "boost",
+  "name": "Pete Nance",
+  "key": "petenance",
+  "team": "MIL",
+  "opp": "HOU",
+  "tags": [
+   "w/o Jakucionis, Jr., Turner",
+   "blowout risk",
+   "+14.5 underdog"
+  ],
+  "mpg": 15.680851,
+  "minProj": 24.488088254004666,
+  "stat": "reb",
+  "proj": 4.353942324313574,
+  "projRaw": 4.518395248740525,
+  "avg": 2.6595745,
+  "gain": 0.10710374293477187,
+  "gameId": "401910128",
+  "tip": "2026-12-17T01:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910128|ajgreen|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T15:18:29.114Z",
+  "kind": "boost",
+  "name": "AJ Green",
+  "key": "ajgreen",
+  "team": "MIL",
+  "opp": "HOU",
+  "tags": [
+   "w/o Jakucionis, Jr., Turner",
+   "blowout risk",
+   "+14.5 underdog"
+  ],
+  "mpg": 15.538462,
+  "minProj": 18.838788624889332,
+  "stat": "pts",
+  "proj": 8.592389976486409,
+  "projRaw": 8.638112488418937,
+  "avg": 6.3846154,
+  "gain": 0.20607543736099032,
+  "gameId": "401910128",
+  "tip": "2026-12-17T01:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910129|boneshyland|boost|ast",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:47:28.124Z",
+  "kind": "boost",
+  "name": "Bones Hyland",
+  "key": "boneshyland",
+  "team": "MIN",
+  "opp": "LAL",
+  "tags": [
+   "w/o Beringer",
+   "high team total"
+  ],
+  "mpg": 17.851852,
+  "minProj": 24.032814876,
+  "stat": "ast",
+  "proj": 4.893533274713254,
+  "projRaw": 5.06648863846743,
+  "avg": 3.3703704,
+  "gain": 0.18161359249152387,
+  "gameId": "401910129",
+  "tip": "2026-12-17T02:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910129|boneshyland|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:47:28.124Z",
+  "kind": "boost",
+  "name": "Bones Hyland",
+  "key": "boneshyland",
+  "team": "MIN",
+  "opp": "LAL",
+  "tags": [
+   "w/o Beringer",
+   "high team total"
+  ],
+  "mpg": 17.851852,
+  "minProj": 24.032814876,
+  "stat": "pts",
+  "proj": 18.85625387332083,
+  "projRaw": 19.430819004543462,
+  "avg": 12.925926,
+  "gain": 0.6965180613797202,
+  "gameId": "401910129",
+  "tip": "2026-12-17T02:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910129|boneshyland|boost|fg3m",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:47:28.124Z",
+  "kind": "boost",
+  "name": "Bones Hyland",
+  "key": "boneshyland",
+  "team": "MIN",
+  "opp": "LAL",
+  "tags": [
+   "w/o Beringer",
+   "high team total"
+  ],
+  "mpg": 17.851852,
+  "minProj": 24.032814876,
+  "stat": "fg3m",
+  "proj": 3.742962182859562,
+  "projRaw": 4.008650366182136,
+  "avg": 2.6666667,
+  "gain": 0.1436942715152365,
+  "gameId": "401910129",
+  "tip": "2026-12-17T02:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910129|boneshyland|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:47:28.124Z",
+  "kind": "boost",
+  "name": "Bones Hyland",
+  "key": "boneshyland",
+  "team": "MIN",
+  "opp": "LAL",
+  "tags": [
+   "w/o Beringer",
+   "high team total"
+  ],
+  "mpg": 17.851852,
+  "minProj": 24.032814876,
+  "stat": "pra",
+  "proj": 26.91684012632968,
+  "projRaw": 27.651883948474776,
+  "avg": 18.555555599999998,
+  "gain": 0.9912107460207977,
+  "gameId": "401910129",
+  "tip": "2026-12-17T02:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910129|terrenceshannon|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:47:28.124Z",
+  "kind": "boost",
+  "name": "Terrence Shannon Jr.",
+  "key": "terrenceshannon",
+  "team": "MIN",
+  "opp": "LAL",
+  "tags": [
+   "w/o Beringer",
+   "high team total"
+  ],
+  "mpg": 24.772728,
+  "minProj": 28.081136664,
+  "stat": "pts",
+  "proj": 15.742853989280087,
+  "projRaw": 17.02431842443168,
+  "avg": 13.636364,
+  "gain": 0.38276367900640196,
+  "gameId": "401910129",
+  "tip": "2026-12-17T02:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910129|terrenceshannon|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:47:28.124Z",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Terrence Shannon Jr.",
+  "key": "terrenceshannon",
+  "team": "MIN",
+  "mpg": 24.772728,
+  "proj": 22.64924655786225,
+  "proj0": 22.245264634562748,
+  "projRaw": 24.301246356365333,
+  "avg": 19.6818185,
+  "line": 16.5,
+  "po": 0.7657694835560898,
+  "price": -102,
+  "book": "FanDuel",
+  "prob": 0.7657694835560898,
+  "ev": 0.516523879199315,
+  "mktP": 0.4693877551020409,
+  "fair": {
+   "p": 0.4693877551020409,
+   "book": "BetOnline.ag",
+   "L": 16.5
+  },
+  "model": "2026-11-02-under-filter",
+  "gameId": "401910129",
+  "tip": "2026-12-17T02:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910122|santialdama|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:51:30.512Z",
+  "kind": "boost",
+  "name": "Santi Aldama",
+  "key": "santialdama",
+  "team": "DAL",
+  "opp": "BKN",
+  "tags": [
+   "w/o Washington",
+   "high team total"
+  ],
+  "mpg": 14.533334,
+  "minProj": 19.488933608666667,
+  "stat": "pts",
+  "proj": 9.23192529537214,
+  "projRaw": 9.310599679676278,
+  "avg": 6.2,
+  "gain": 0.44395459513795643,
+  "gameId": "401910122",
+  "tip": "2026-12-17T00:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910122|santialdama|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:51:30.512Z",
+  "kind": "boost",
+  "name": "Santi Aldama",
+  "key": "santialdama",
+  "team": "DAL",
+  "opp": "BKN",
+  "tags": [
+   "w/o Washington",
+   "high team total"
+  ],
+  "mpg": 14.533334,
+  "minProj": 19.488933608666667,
+  "stat": "pra",
+  "proj": 14.749772660091814,
+  "projRaw": 15.030444668145035,
+  "avg": 10.199999940000001,
+  "gain": 0.716692286959308,
+  "gameId": "401910122",
+  "tip": "2026-12-17T00:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910122|santialdama|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:51:30.512Z",
+  "kind": "boost",
+  "name": "Santi Aldama",
+  "key": "santialdama",
+  "team": "DAL",
+  "opp": "BKN",
+  "tags": [
+   "w/o Washington",
+   "high team total"
+  ],
+  "mpg": 14.533334,
+  "minProj": 19.488933608666667,
+  "stat": "reb",
+  "proj": 4.165404866743708,
+  "projRaw": 4.318249327753405,
+  "avg": 3.0666666,
+  "gain": 0.20590581680708375,
+  "gameId": "401910122",
+  "tip": "2026-12-17T00:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910122|danielgafford|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:51:30.512Z",
+  "kind": "boost",
+  "name": "Daniel Gafford",
+  "key": "danielgafford",
+  "team": "DAL",
+  "opp": "BKN",
+  "tags": [
+   "w/o Washington",
+   "high team total"
+  ],
+  "mpg": 23.666666,
+  "minProj": 28.219333058,
+  "stat": "pts",
+  "proj": 12.360404477004188,
+  "projRaw": 13.408968879679833,
+  "avg": 10.25,
+  "gain": 0.37495009412631397,
+  "gameId": "401910122",
+  "tip": "2026-12-17T00:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910122|danielgafford|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:51:30.512Z",
+  "kind": "boost",
+  "name": "Daniel Gafford",
+  "key": "danielgafford",
+  "team": "DAL",
+  "opp": "BKN",
+  "tags": [
+   "w/o Washington",
+   "high team total"
+  ],
+  "mpg": 23.666666,
+  "minProj": 28.219333058,
+  "stat": "pra",
+  "proj": 21.74725521026948,
+  "projRaw": 23.49097439172813,
+  "avg": 18.3333332,
+  "gain": 0.656869528025009,
+  "gameId": "401910122",
+  "tip": "2026-12-17T00:30Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910117|baylorscheierman|boost|pts",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:53:32.512Z",
+  "kind": "boost",
+  "name": "Baylor Scheierman",
+  "key": "baylorscheierman",
+  "team": "BOS",
+  "opp": "WAS",
+  "tags": [
+   "w/o White",
+   "high team total"
+  ],
+  "mpg": 19.307692,
+  "minProj": 24.634076796000002,
+  "stat": "pts",
+  "proj": 9.327049889934205,
+  "projRaw": 9.410625541466041,
+  "avg": 6.8076925,
+  "gain": 0.3296814453301593,
+  "gameId": "401910117",
+  "tip": "2026-12-17T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910117|baylorscheierman|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:53:32.512Z",
+  "kind": "boost",
+  "name": "Baylor Scheierman",
+  "key": "baylorscheierman",
+  "team": "BOS",
+  "opp": "WAS",
+  "tags": [
+   "w/o White",
+   "high team total"
+  ],
+  "mpg": 19.307692,
+  "minProj": 24.634076796000002,
+  "stat": "pra",
+  "proj": 16.681312303591916,
+  "projRaw": 17.03411649750199,
+  "avg": 12.5000001,
+  "gain": 0.5967543944952141,
+  "gameId": "401910117",
+  "tip": "2026-12-17T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910117|mitchellrobinson|boost|pra",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:53:32.512Z",
+  "kind": "boost",
+  "name": "Mitchell Robinson",
+  "key": "mitchellrobinson",
+  "team": "BOS",
+  "opp": "WAS",
+  "tags": [
+   "w/o White",
+   "high team total"
+  ],
+  "mpg": 18.68421,
+  "minProj": 22.591578730000002,
+  "stat": "pra",
+  "proj": 14.9020226691024,
+  "projRaw": 15.188380362139421,
+  "avg": 11.84210494,
+  "gain": 0.5512460396158705,
+  "gameId": "401910117",
+  "tip": "2026-12-17T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910117|baylorscheierman|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:53:32.512Z",
+  "kind": "boost",
+  "name": "Baylor Scheierman",
+  "key": "baylorscheierman",
+  "team": "BOS",
+  "opp": "WAS",
+  "tags": [
+   "w/o White",
+   "high team total"
+  ],
+  "mpg": 19.307692,
+  "minProj": 24.634076796000002,
+  "stat": "reb",
+  "proj": 5.175428498331238,
+  "projRaw": 5.390461250882418,
+  "avg": 4.076923,
+  "gain": 0.18884345661789848,
+  "gameId": "401910117",
+  "tip": "2026-12-17T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910117|mitchellrobinson|boost|reb",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:53:32.512Z",
+  "kind": "boost",
+  "name": "Mitchell Robinson",
+  "key": "mitchellrobinson",
+  "team": "BOS",
+  "opp": "WAS",
+  "tags": [
+   "w/o White",
+   "high team total"
+  ],
+  "mpg": 18.68421,
+  "minProj": 22.591578730000002,
+  "stat": "reb",
+  "proj": 7.2511765162022295,
+  "projRaw": 7.594015409981136,
+  "avg": 6.0526314,
+  "gain": 0.2756166766779815,
+  "gameId": "401910117",
+  "tip": "2026-12-17T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910117|baylorscheierman|prop|pra",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T17:53:32.512Z",
+  "kind": "prop",
+  "stat": "pra",
+  "name": "Baylor Scheierman",
+  "key": "baylorscheierman",
+  "team": "BOS",
+  "mpg": 19.307692,
+  "proj": 16.681312303591916,
+  "proj0": 16.106041067298534,
+  "projRaw": 17.03411649750199,
+  "avg": 12.5000001,
+  "line": 13.5,
+  "po": 0.6603655315926641,
+  "price": -118,
+  "book": "FanDuel",
+  "prob": 0.6603655315926641,
+  "ev": 0.21999733802712518,
+  "mktP": 0.5355567868411514,
+  "fair": {
+   "p": 0.5355567868411514,
+   "book": "BetOnline.ag",
+   "L": 14.5
+  },
+  "model": "2026-11-02-under-filter",
+  "gameId": "401910117",
+  "tip": "2026-12-17T00:00Z",
+  "modes": [
+   "news"
+  ],
+  "result": null
+ },
+ {
+  "id": "2026-12-16|401910128|ajgreen|boost|fg3m",
+  "sport": "nba",
+  "date": "2026-12-16",
+  "at": "2026-12-16T18:33:48.403Z",
+  "kind": "boost",
+  "name": "AJ Green",
+  "key": "ajgreen",
+  "team": "MIL",
+  "opp": "HOU",
+  "tags": [
+   "w/o Ament, Jakucionis, Jr., Turner",
+   "blowout risk",
+   "+15.5 underdog"
+  ],
+  "mpg": 15.538462,
+  "minProj": 18.838788624889332,
+  "stat": "fg3m",
+  "proj": 2.428604829377868,
+  "projRaw": 2.5627126835840133,
+  "avg": 1.8461539,
+  "gain": 0.07661696112397065,
+  "gameId": "401910128",
+  "tip": "2026-12-17T01:30Z",
   "modes": [
    "news"
   ],
