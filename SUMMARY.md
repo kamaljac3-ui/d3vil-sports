@@ -1,56 +1,56 @@
 # Bot results
 
-Updated 2026-12-19. 0 picks waiting on games to finish.
+Updated 2026-12-20. 0 picks waiting on games to finish.
 
 ## Last 7 days
 
 MLB: no graded picks yet.
 
-NBA (model nba-news): 42 picks (small sample: noise until ~100+)
-- Projection boosts: 26/42 beat their average (62%); model said +2.6, got +1.6 per pick
-NBA (model 2026-11-02-under-filter): 145 picks
-- Projection boosts: 52/78 beat their average (67%); model said +3.2, got +3.2 per pick
-- Prop lines: 25-28 (47%), -5.3 units at -110 (break-even 52.4%)
-  - Closing line: close our way 4, against 6 of 14 (line avg +0.0, price -0.7 pts of implied chance on 9) (beating the close is the early sign of a real edge; closes before 2026-11-01 were taken in the same run as the pick, so they read 0)
-- Held-back unders (not sent): 1-0 (100%). Under 52.4% means cutting them helped.
-- Game spreads (model 4+ pts off the line): 6-8 (43%), -2.5 units at -110; vs the close: our way 6, against 4, avg +0.3
+NBA (model nba-news): 37 picks (small sample: noise until ~100+)
+- Projection boosts: 24/37 beat their average (65%); model said +2.6, got +2.0 per pick
+NBA (model 2026-11-02-under-filter): 163 picks
+- Projection boosts: 53/84 beat their average (63%); model said +3.1, got +2.6 per pick
+- Prop lines: 29-36 (45%), -9.6 units at -110 (break-even 52.4%)
+  - Closing line: close our way 5, against 12 of 23 (line avg -0.1, price -0.7 pts of implied chance on 14) (beating the close is the early sign of a real edge; closes before 2026-11-01 were taken in the same run as the pick, so they read 0)
+- Held-back unders (not sent): 2-1 (67%). Under 52.4% means cutting them helped.
+- Game spreads (model 4+ pts off the line): 6-8 (43%), -2.5 units at -110; vs the close: our way 6, against 5, avg +0.2
 NBA (model 0.7699421974910811): 1 picks (small sample: noise until ~100+)
 - 💰 Stale prices (your book vs the sharp no-vig line): 0-1 (0%), -1.0 units at the prices taken, promised +6.1% EV a bet
 NBA (model 0.5283657698043933): 1 picks (small sample: noise until ~100+)
 - 💰 Stale prices (your book vs the sharp no-vig line): 1-0 (100%), +0.9 units at the prices taken, promised +3.3% EV a bet
 
-NBA by tag: 171 graded picks with tags logged
+NBA by tag: 185 graded picks with tags logged
 - no tags (6): props 2-2 -0.2u; 💰 1-1 (50%), -0.1 units at the prices taken, promised +4.7% EV a bet
-- teammate out (w/o) (150): props 16-18 -3.5u, close our way 4, against 4 of 11 (line avg +0.0, price -0.1 pts of implied chance on 6); boosts 74/116 beat avg (64%), said +3.0 got +2.6
-- b2b 2nd night (10): props 2-0 +1.8u, close our way 0, against 0 of 1 (line avg +0.0, price +0.0 pts of implied chance on 1); boosts 5/8 beat avg (63%), said +2.7 got +6.1
-- 2+ days rest (22): props 3-5 -2.3u, close our way 0, against 2 of 3 (line avg +0.0, price -1.8 pts of implied chance on 3); boosts 11/14 beat avg (79%), said +4.0 got +5.4
-- soft D vs position (bottom 3) (10): props 3-2 +0.7u, close our way 2, against 0 of 2 (line avg +1.5); boosts 5/5 beat avg (100%), said +3.5 got +7.2
-- tough D vs position (top 3) (18): props 2-5 -3.2u, close our way 0, against 1 of 1 (line avg +0.0, price -1.9 pts of implied chance on 1); boosts 9/11 beat avg (82%), said +3.4 got +3.2
-- D vs position: bottom half (57): props 10-11 -1.9u, close our way 3, against 4 of 10 (line avg +0.1, price -0.7 pts of implied chance on 6); boosts 27/36 beat avg (75%), said +3.0 got +4.5
-- D vs position: top half (70): props 12-16 -5.1u, close our way 1, against 2 of 4 (line avg -0.3, price -0.6 pts of implied chance on 3); boosts 25/42 beat avg (60%), said +3.3 got +2.2
-- high team total (126): props 18-20 -3.6u, close our way 4, against 6 of 13 (line avg +0.0, price -0.7 pts of implied chance on 8); boosts 54/88 beat avg (61%), said +3.0 got +2.1
+- teammate out (w/o) (160): props 20-25 -6.8u, close our way 5, against 9 of 19 (line avg -0.1, price -0.4 pts of implied chance on 10); boosts 72/115 beat avg (63%), said +3.0 got +2.4
+- b2b 2nd night (19): props 3-4 -1.3u, close our way 1, against 1 of 4 (line avg +0.3, price -0.2 pts of implied chance on 3); boosts 7/12 beat avg (58%), said +2.9 got +4.8
+- 2+ days rest (20): props 3-5 -2.3u, close our way 0, against 2 of 3 (line avg +0.0, price -1.8 pts of implied chance on 3); boosts 9/12 beat avg (75%), said +4.1 got +4.9
+- soft D vs position (bottom 3) (9): props 3-3 -0.3u, close our way 2, against 0 of 2 (line avg +1.5); boosts 3/3 beat avg (100%), said +3.9 got +6.6
+- tough D vs position (top 3) (21): props 2-6 -4.2u, close our way 0, against 2 of 2 (line avg +0.0, price -1.3 pts of implied chance on 2); boosts 10/13 beat avg (77%), said +3.2 got +3.2
+- D vs position: bottom half (62): props 12-14 -3.1u, close our way 3, against 6 of 12 (line avg -0.1, price -0.7 pts of implied chance on 6); boosts 24/36 beat avg (67%), said +3.0 got +3.2
+- D vs position: top half (84): props 14-22 -9.3u, close our way 2, against 6 of 11 (line avg -0.1, price -0.7 pts of implied chance on 8); boosts 29/48 beat avg (60%), said +3.3 got +2.2
+- high team total (139): props 21-27 -7.9u, close our way 4, against 12 of 20 (line avg -0.1, price -0.9 pts of implied chance on 12); boosts 55/91 beat avg (60%), said +3.0 got +2.1
 - blowout risk (29): props 4-3 +0.6u, close our way 0, against 1 of 1 (line avg +0.0, price -1.9 pts of implied chance on 1); boosts 12/22 beat avg (55%), said +2.5 got +0.9
-- 8+ pt underdog (37): props 5-5 -0.5u, close our way 0, against 3 of 4 (line avg -0.5, price -1.0 pts of implied chance on 2); boosts 18/27 beat avg (67%), said +3.0 got +2.9
-- cold H2H (5+ PRA under avg vs this opp) (5): props 0-2 -2.0u, close our way 0, against 0 of 1 (line avg +0.0, price -0.5 pts of implied chance on 1); boosts 1/3 beat avg (33%), said +3.3 got -1.0
-- hot H2H (5+ PRA over avg vs this opp) (14): props 4-4 -0.4u, close our way 1, against 2 of 4 (line avg -0.3, price -0.3 pts of implied chance on 3); boosts 6/6 beat avg (100%), said +4.0 got +10.1
-- PRA picks (86): props 22-27 -7.0u, close our way 4, against 6 of 14 (line avg +0.0, price -0.7 pts of implied chance on 9); 💰 1-1 (50%), -0.1 units at the prices taken, promised +4.7% EV a bet; boosts 23/35 beat avg (66%), said +4.4 got +3.6
-- PRA board (top 10 of the slate) (28): props 12-16 -5.1u, close our way 4, against 6 of 14 (line avg +0.0, price -0.7 pts of implied chance on 9)
+- 8+ pt underdog (36): props 5-5 -0.5u, close our way 0, against 3 of 4 (line avg -0.5, price -1.0 pts of implied chance on 2); boosts 18/26 beat avg (69%), said +3.0 got +3.2
+- cold H2H (5+ PRA under avg vs this opp) (7): props 0-4 -4.0u, close our way 0, against 0 of 2 (line avg +0.0, price -0.0 pts of implied chance on 2); boosts 1/3 beat avg (33%), said +3.3 got -1.0
+- hot H2H (5+ PRA over avg vs this opp) (11): props 4-4 -0.4u, close our way 1, against 2 of 4 (line avg -0.3, price -0.3 pts of implied chance on 3); boosts 3/3 beat avg (100%), said +3.7 got +6.7
+- PRA picks (97): props 26-36 -12.4u, close our way 5, against 12 of 23 (line avg -0.1, price -0.7 pts of implied chance on 14); 💰 1-1 (50%), -0.1 units at the prices taken, promised +4.7% EV a bet; boosts 22/33 beat avg (67%), said +4.5 got +2.9
+- PRA board (top 10 of the slate) (38): props 14-24 -11.3u, close our way 5, against 12 of 23 (line avg -0.1, price -0.7 pts of implied chance on 14)
 - PRA board: your book softer than the market (💰) (5): props 3-2 +0.7u, close our way 1, against 1 of 4 (line avg +0.3, price -0.2 pts of implied chance on 2)
 - PRA board: market-only pick (1): props 1-0 +0.9u, close our way 0, against 0 of 1 (line avg +0.0, price +0.0 pts of implied chance on 1)
-- PRA board: market agrees (its chance 50%+) (15): props 9-6 +2.2u, close our way 3, against 5 of 11 (line avg +0.0, price -0.7 pts of implied chance on 8)
-- PRA board: market disagrees (under 50%) (12): props 3-9 -6.3u, close our way 1, against 1 of 3 (line avg +0.0, price +0.0 pts of implied chance on 1)
-- PRA over, star (avg 30+) (11): props 6-5 +0.5u, close our way 0, against 1 of 2 (line avg +0.0, price -1.0 pts of implied chance on 2)
-- PRA under, star (avg 30+) (3): props 1-2 -1.1u, close our way 1, against 0 of 1 (line avg +2.0)
-- PRA over, role player (avg < 20) (10): props 5-5 -0.5u, close our way 0, against 2 of 3 (line avg -0.3, price -2.0 pts of implied chance on 2)
-- PRA under, role player (avg < 20) (6): props 2-4 -2.2u, close our way 2, against 1 of 4 (line avg -0.3, price +0.6 pts of implied chance on 3)
+- PRA board: market agrees (its chance 50%+) (20): props 10-10 -0.9u, close our way 3, against 8 of 15 (line avg -0.1, price -0.9 pts of implied chance on 11)
+- PRA board: market disagrees (under 50%) (16): props 4-12 -8.4u, close our way 2, against 3 of 7 (line avg +0.0, price -0.2 pts of implied chance on 3)
+- PRA over, star (avg 30+) (13): props 7-6 +0.4u, close our way 0, against 3 of 4 (line avg -0.5, price -1.0 pts of implied chance on 2)
+- PRA under, star (avg 30+) (4): props 1-3 -2.1u, close our way 1, against 0 of 1 (line avg +2.0)
+- PRA over, role player (avg < 20) (12): props 5-7 -2.5u, close our way 0, against 3 of 4 (line avg -0.5, price -2.0 pts of implied chance on 2)
+- PRA under, role player (avg < 20) (7): props 3-4 -1.3u, close our way 2, against 2 of 5 (line avg -0.2, price +0.1 pts of implied chance on 4)
 - listed questionable / day-to-day / probable (2): boosts 2/2 beat avg (100%), said +2.6 got +1.2
-- first game back (1): props 0-1 -1.0u
+- first game back (2): props 1-1 -0.1u
 - star teammate back (1): props 0-1 -1.0u
-- sent < 2h before tip (85): props 13-14 -2.2u; 💰 1-1 (50%), -0.1 units at the prices taken, promised +4.7% EV a bet; boosts 34/56 beat avg (61%), said +2.7 got +3.0
-- sent 2h+ before tip (86): props 9-13 -4.8u, close our way 4, against 6 of 14 (line avg +0.0, price -0.7 pts of implied chance on 9); boosts 44/64 beat avg (69%), said +3.2 got +2.4
-- Model vs market on 27 picks (log loss, lower = better): market only 0.682, 25% model 0.702, 50% model 0.732, 75% model 0.773, model only 0.830; best market only (small sample)
-- Minutes: projected 24.1, played 25.1 (avg miss 5.3, 11 picks 8+ min short); per-minute rate 89% of projected
-- Didn't play (void): 8/179 (4%); on a b2b 2nd night 0/10 (0%)
+- sent < 2h before tip (94): props 15-15 -1.4u; 💰 1-1 (50%), -0.1 units at the prices taken, promised +4.7% EV a bet; boosts 36/62 beat avg (58%), said +2.7 got +2.9
+- sent 2h+ before tip (91): props 11-21 -11.0u, close our way 5, against 12 of 23 (line avg -0.1, price -0.7 pts of implied chance on 14); boosts 41/59 beat avg (69%), said +3.3 got +2.0
+- Model vs market on 36 picks (log loss, lower = better): market only 0.683, 25% model 0.707, 50% model 0.741, 75% model 0.786, model only 0.845; best market only (small sample)
+- Minutes: projected 24.5, played 25.4 (avg miss 5.2, 12 picks 8+ min short); per-minute rate 88% of projected
+- Didn't play (void): 8/193 (4%); on a b2b 2nd night 0/19 (0%)
 
 ## All time
 
@@ -66,13 +66,13 @@ NBA (model pre-2026-10-24): 130 picks
 - Prop lines: 65-46 (59%), +13.1 units at -110 (break-even 52.4%)
 NBA (model nba-news): 181 picks
 - Projection boosts: 120/181 beat their average (66%); model said +2.8, got +2.8 per pick
-NBA (model 2026-11-02-under-filter): 823 picks
-- Projection boosts: 232/392 beat their average (59%); model said +3.1, got +2.2 per pick
-- Prop lines: 188-180 (51%), -9.1 units at -110 (break-even 52.4%)
-  - Closing line: close our way 17, against 15 of 37 (line avg +0.3, price -0.5 pts of implied chance on 18) (beating the close is the early sign of a real edge; closes before 2026-11-01 were taken in the same run as the pick, so they read 0)
-- Held-back unders (not sent): 17-14 (55%). Under 52.4% means cutting them helped.
+NBA (model 2026-11-02-under-filter): 850 picks
+- Projection boosts: 238/404 beat their average (59%); model said +3.1, got +2.2 per pick
+- Prop lines: 192-189 (50%), -14.5 units at -110 (break-even 52.4%)
+  - Closing line: close our way 18, against 21 of 46 (line avg +0.2, price -0.5 pts of implied chance on 23) (beating the close is the early sign of a real edge; closes before 2026-11-01 were taken in the same run as the pick, so they read 0)
+- Held-back unders (not sent): 18-15 (55%). Under 52.4% means cutting them helped.
 - 🎯 Parlays: 1-1, +11.4 units (promised chance 8% a parlay); legs won 7/9
-- Game spreads (model 4+ pts off the line): 25-36 (41%), -13.3 units at -110; vs the close: our way 19, against 13, avg +0.2
+- Game spreads (model 4+ pts off the line): 26-37 (41%), -13.4 units at -110; vs the close: our way 19, against 14, avg +0.2
 NBA (model 2026-10-29-market): 70 picks (small sample: noise until ~100+)
 - Projection boosts: 16/22 beat their average (73%); model said +2.8, got +2.3 per pick
 - Prop lines: 24-18 (57%), +3.8 units at -110 (break-even 52.4%)
@@ -118,38 +118,38 @@ NBA (model 0.3960964439401262): 1 picks (small sample: noise until ~100+)
 NBA (model 0.34970852170479616): 1 picks (small sample: noise until ~100+)
 - 💰 Stale prices (your book vs the sharp no-vig line): 0-1 (0%), -1.0 units at the prices taken, promised +3.2% EV a bet
 
-NBA by tag: 1020 graded picks with tags logged
+NBA by tag: 1045 graded picks with tags logged
 - no tags (66): props 13-22 -10.2u, close our way 0, against 0 of 1 (line avg +0.0); 💰 5-12 (29%), -7.6 units at the prices taken, promised +5.0% EV a bet; boosts 8/14 beat avg (57%), said +2.1 got +2.3
-- teammate out (w/o) (785): props 154-136 +4.0u, close our way 14, against 11 of 44 (line avg +0.2, price +0.1 pts of implied chance on 13); boosts 320/495 beat avg (65%), said +3.0 got +2.7
-- b2b 2nd night (145): props 44-29 +11.0u, close our way 1, against 4 of 12 (line avg -0.1, price -1.1 pts of implied chance on 3); boosts 41/72 beat avg (57%), said +3.0 got +1.9
+- teammate out (w/o) (806): props 158-143 +0.6u, close our way 15, against 16 of 52 (line avg +0.1, price -0.2 pts of implied chance on 17); boosts 325/505 beat avg (64%), said +3.0 got +2.6
+- b2b 2nd night (154): props 45-33 +7.9u, close our way 2, against 5 of 15 (line avg +0.0, price -0.7 pts of implied chance on 5); boosts 43/76 beat avg (57%), said +3.0 got +1.9
 - 2+ days rest (217): props 51-39 +7.4u, close our way 4, against 4 of 9 (line avg +0.4, price -0.3 pts of implied chance on 6); boosts 85/127 beat avg (67%), said +3.1 got +2.7
-- soft D vs position (bottom 3) (85): props 21-13 +6.1u, close our way 6, against 1 of 7 (line avg +1.3, price -1.0 pts of implied chance on 2); boosts 32/51 beat avg (63%), said +3.3 got +2.4
-- tough D vs position (top 3) (53): props 15-11 +2.6u, close our way 0, against 1 of 1 (line avg +0.0, price -1.9 pts of implied chance on 1); boosts 18/27 beat avg (67%), said +3.0 got +3.4
-- D vs position: bottom half (334): props 76-69 +0.1u, close our way 9, against 7 of 19 (line avg +0.4, price -0.2 pts of implied chance on 10); boosts 119/189 beat avg (63%), said +3.1 got +2.6
-- D vs position: top half (275): props 68-61 +0.8u, close our way 3, against 4 of 8 (line avg +0.0, price -1.0 pts of implied chance on 4); boosts 83/146 beat avg (57%), said +3.1 got +2.4
-- high team total (538): props 98-89 +0.1u, close our way 8, against 10 of 24 (line avg +0.1, price -0.9 pts of implied chance on 10); boosts 198/351 beat avg (56%), said +3.1 got +1.9
+- soft D vs position (bottom 3) (86): props 21-14 +5.1u, close our way 6, against 1 of 7 (line avg +1.3, price -1.0 pts of implied chance on 2); boosts 32/51 beat avg (63%), said +3.3 got +2.4
+- tough D vs position (top 3) (56): props 15-12 +1.6u, close our way 0, against 2 of 2 (line avg +0.0, price -1.3 pts of implied chance on 2); boosts 19/29 beat avg (66%), said +3.0 got +3.4
+- D vs position: bottom half (344): props 78-72 -1.1u, close our way 9, against 9 of 21 (line avg +0.2, price -0.2 pts of implied chance on 10); boosts 121/194 beat avg (62%), said +3.1 got +2.6
+- D vs position: top half (290): props 70-67 -3.4u, close our way 4, against 8 of 15 (line avg +0.0, price -0.9 pts of implied chance on 9); boosts 87/153 beat avg (57%), said +3.1 got +2.3
+- high team total (558): props 101-96 -4.2u, close our way 8, against 16 of 31 (line avg -0.0, price -0.9 pts of implied chance on 14); boosts 203/361 beat avg (56%), said +3.1 got +1.9
 - blowout risk (153): props 30-23 +4.3u, close our way 5, against 4 of 14 (line avg +0.4, price -0.2 pts of implied chance on 5); boosts 50/100 beat avg (50%), said +3.0 got +1.1
 - 8+ pt underdog (254): props 49-38 +6.5u, close our way 6, against 6 of 15 (line avg +0.3, price -1.2 pts of implied chance on 6); boosts 92/167 beat avg (55%), said +3.1 got +2.4
-- cold H2H (5+ PRA under avg vs this opp) (67): props 19-19 -1.7u, close our way 2, against 0 of 4 (line avg +0.3, price +0.4 pts of implied chance on 2); boosts 13/29 beat avg (45%), said +2.7 got +0.5
+- cold H2H (5+ PRA under avg vs this opp) (69): props 19-21 -3.7u, close our way 2, against 0 of 5 (line avg +0.2, price +0.4 pts of implied chance on 3); boosts 13/29 beat avg (45%), said +2.7 got +0.5
 - hot H2H (5+ PRA over avg vs this opp) (88): props 28-28 -2.5u, close our way 2, against 3 of 7 (line avg +0.3, price -0.4 pts of implied chance on 4); boosts 21/32 beat avg (66%), said +3.6 got +3.9
-- PRA picks (602): props 204-194 -8.6u, close our way 19, against 15 of 42 (line avg +0.3, price -0.4 pts of implied chance on 19); 💰 5-12 (29%), -7.6 units at the prices taken, promised +5.0% EV a bet; boosts 122/187 beat avg (65%), said +4.5 got +3.8
-- PRA board (top 10 of the slate) (307): props 161-146 +0.3u, close our way 19, against 15 of 40 (line avg +0.3, price -0.4 pts of implied chance on 19)
+- PRA picks (617): props 208-203 -13.9u, close our way 20, against 21 of 51 (line avg +0.2, price -0.5 pts of implied chance on 24); 💰 5-12 (29%), -7.6 units at the prices taken, promised +5.0% EV a bet; boosts 124/189 beat avg (66%), said +4.5 got +3.8
+- PRA board (top 10 of the slate) (317): props 163-154 -5.8u, close our way 20, against 21 of 49 (line avg +0.2, price -0.5 pts of implied chance on 24)
 - PRA board: your book softer than the market (💰) (61): props 37-24 +9.6u, close our way 4, against 3 of 10 (line avg +0.3, price -1.0 pts of implied chance on 3)
 - PRA board: market-only pick (3): props 3-0 +2.7u, close our way 0, against 0 of 1 (line avg +0.0, price +0.0 pts of implied chance on 1)
-- PRA board: market agrees (its chance 50%+) (177): props 98-79 +10.1u, close our way 12, against 9 of 25 (line avg +0.3, price -0.8 pts of implied chance on 13)
-- PRA board: market disagrees (under 50%) (121): props 60-61 -6.5u, close our way 7, against 6 of 15 (line avg +0.3, price +0.5 pts of implied chance on 6)
-- PRA over, star (avg 30+) (37): props 20-17 +1.2u, close our way 0, against 1 of 2 (line avg +0.0, price -1.0 pts of implied chance on 2)
-- PRA under, star (avg 30+) (39): props 21-18 +1.1u, close our way 2, against 2 of 4 (line avg +0.3)
-- PRA over, role player (avg < 20) (67): props 31-36 -7.8u, close our way 1, against 4 of 7 (line avg +0.0, price -1.4 pts of implied chance on 4)
-- PRA under, role player (avg < 20) (76): props 38-38 -3.5u, close our way 8, against 2 of 12 (line avg +0.4, price +1.5 pts of implied chance on 5)
+- PRA board: market agrees (its chance 50%+) (182): props 99-83 +7.0u, close our way 12, against 12 of 29 (line avg +0.2, price -0.9 pts of implied chance on 16)
+- PRA board: market disagrees (under 50%) (125): props 61-64 -8.6u, close our way 8, against 8 of 19 (line avg +0.2, price +0.3 pts of implied chance on 8)
+- PRA over, star (avg 30+) (39): props 21-18 +1.1u, close our way 0, against 3 of 4 (line avg -0.5, price -1.0 pts of implied chance on 2)
+- PRA under, star (avg 30+) (40): props 21-19 +0.1u, close our way 2, against 2 of 4 (line avg +0.3)
+- PRA over, role player (avg < 20) (69): props 31-38 -9.8u, close our way 1, against 5 of 8 (line avg -0.1, price -1.4 pts of implied chance on 4)
+- PRA under, role player (avg < 20) (77): props 39-38 -2.5u, close our way 8, against 3 of 13 (line avg +0.4, price +1.0 pts of implied chance on 6)
 - listed questionable / day-to-day / probable (20): props 5-6 -1.5u; boosts 5/9 beat avg (56%), said +2.6 got +0.2
-- first game back (6): props 3-3 -0.3u, close our way 1, against 0 of 1 (line avg +1.0)
+- first game back (7): props 4-3 +0.6u, close our way 1, against 0 of 1 (line avg +1.0)
 - star teammate back (17): props 5-10 -5.5u; boosts 0/2 beat avg (0%), said +2.2 got -2.2
-- sent < 2h before tip (580): props 113-112 -9.3u, close our way 0, against 0 of 18 (line avg +0.0); 💰 5-12 (29%), -7.6 units at the prices taken, promised +5.0% EV a bet; boosts 207/338 beat avg (61%), said +2.8 got +2.1
-- sent 2h+ before tip (440): props 103-90 +3.6u, close our way 19, against 15 of 40 (line avg +0.3, price -0.4 pts of implied chance on 19); boosts 159/247 beat avg (64%), said +3.2 got +3.0
-- Model vs market on 298 picks (log loss, lower = better): market only 0.690, 25% model 0.693, 50% model 0.705, 75% model 0.728, model only 0.765; best market only
-- Minutes: projected 24.4, played 25.2 (avg miss 5.2, 79 picks 8+ min short); per-minute rate 94% of projected
-- Didn't play (void): 33/1053 (3%); on a b2b 2nd night 10/155 (6%)
+- sent < 2h before tip (589): props 115-113 -8.5u, close our way 0, against 0 of 18 (line avg +0.0); 💰 5-12 (29%), -7.6 units at the prices taken, promised +5.0% EV a bet; boosts 209/344 beat avg (61%), said +2.8 got +2.1
+- sent 2h+ before tip (456): props 105-98 -2.6u, close our way 20, against 21 of 49 (line avg +0.2, price -0.5 pts of implied chance on 24); boosts 163/253 beat avg (64%), said +3.2 got +3.0
+- Model vs market on 307 picks (log loss, lower = better): market only 0.690, 25% model 0.694, 50% model 0.707, 75% model 0.731, model only 0.769; best market only
+- Minutes: projected 24.5, played 25.3 (avg miss 5.2, 80 picks 8+ min short); per-minute rate 94% of projected
+- Didn't play (void): 33/1078 (3%); on a b2b 2nd night 10/164 (6%)
 
 ## How to read this
 
@@ -159,6 +159,35 @@ NBA by tag: 1020 graded picks with tags logged
 
 ## Recent picks
 
+- 2026-12-19 Zuby Ejiofor PTS (boost, proj 8.4, avg 5.4): 8
+- 2026-12-19 Zuby Ejiofor PRA (boost, proj 15.4, avg 10.3): 12
+- 2026-12-19 Sidy Cissoko PRA (prop, o11.5): 5
+- 2026-12-19 Santi Aldama PTS (boost, proj 10.9, avg 7.4): 7
+- 2026-12-19 Ryan Kalkbrenner PRA (prop, o10.5): 10
+- 2026-12-19 Rui Hachimura PRA (prop, o17.5): 15
+- 2026-12-19 POR @ CHA CHA +3.5 (spread, closed 3.5): 119-108
+- 2026-12-19 Marvin Bagley III PTS (boost, proj 8.2, avg 6.1): 6
+- 2026-12-19 Luguentz Dort PRA (prop, u18.5): 10
+- 2026-12-19 LAL @ DEN LAL +5.5 (spread, closed 6.5): 114-106
+- 2026-12-19 Kevin Porter Jr. PRA (prop, o17.5): 18
+- 2026-12-19 Julian Strawther PTS (boost, proj 9.3, avg 7.2): 0
+- 2026-12-19 Jrue Holiday PRA (prop, o17.5): 24
+- 2026-12-19 Josh Giddey PRA (shadow, u29.5): 12
+- 2026-12-19 Jalen Suggs PRA (prop, u26.5): 33
+- 2026-12-19 Ja Morant PTS (boost, proj 23.5, avg 19.4): 31
+- 2026-12-19 Ja Morant PRA (prop, o29.5): 41
+- 2026-12-19 Ja Morant AST (boost, proj 9.6, avg 8.1): 7
+- 2026-12-19 Grayson Allen PRA (prop, o19.5): 14
+- 2026-12-19 Goga Bitadze PTS (boost, proj 8.5, avg 5.8): 4
+- 2026-12-19 Goga Bitadze PRA (boost, proj 18.2, avg 12.5): 17
+- 2026-12-19 Donovan Clingan PRA (prop, o23.5): 15
+- 2026-12-19 Desmond Bane PRA (prop, u27.5): 28
+- 2026-12-19 Deni Avdija PRA (prop, o38.5): 37
+- 2026-12-19 Corey Kispert PTS (boost, proj 13.8, avg 9.4): 15
+- 2026-12-19 Cooper Flagg PRA (prop, u46.5): 63
+- 2026-12-19 Coby White PTS (boost, proj 20.7, avg 18.1): 30
+- 2026-12-19 Christian Anderson PTS (boost, proj 9.4, avg 7.4): 2
+- 2026-12-19 Austin Reaves PRA (shadow, u37.5): 39
 - 2026-12-18 Zach LaVine PRA (prop, o23.5): 26
 - 2026-12-18 Will Riley PTS (boost, proj 7.9, avg 4.2): 10
 - 2026-12-18 Will Riley PRA (boost, proj 10.7, avg 5.7): 13
@@ -344,17 +373,3 @@ NBA by tag: 1020 graded picks with tags logged
 - 2026-12-13 Jordan Hawkins 3PM (boost, proj 1.9, avg 1.2): 3
 - 2026-12-13 Isaiah Joe PTS (boost, proj 16.3, avg 11.1): 5
 - 2026-12-13 BOS @ BKN BOS -8.5 (spread, closed -7.5): 115-105
-- 2026-12-12 Ousmane Dieng PTS (boost, proj 8.4, avg 5.9): 2
-- 2026-12-12 Kris Murray PTS (boost, proj 6.3, avg 4.1): 8
-- 2026-12-12 Kris Murray PRA (boost, proj 11.4, avg 7.8): 20
-- 2026-12-12 Gui Santos PTS (boost, proj 10.6, avg 8.2): 6
-- 2026-12-12 Gui Santos PRA (prop, o16.5): 11
-- 2026-12-12 Gui Santos PRA (boost, proj 17.4, avg 14.0): 11
-- 2026-12-12 GSW @ CLE GSW +3.5 (spread, closed 3.5): 116-106
-- 2026-12-12 DEN @ UTA UTA +5.5 (spread, closed 5.5): 137-123
-- 2026-12-12 Charles Bassey PTS (boost, proj 12.3, avg 9.7): 12
-- 2026-12-12 Charles Bassey PRA (boost, proj 20.9, avg 17.3): 22
-- 2026-12-12 Brandon Williams PTS (boost, proj 12.9, avg 10.8): 2
-- 2026-12-12 Bones Hyland PTS (boost, proj 16.9, avg 12.0): 28
-- 2026-12-12 Bones Hyland PRA (boost, proj 24.1, avg 17.2): 39
-- 2026-12-12 Bones Hyland AST (boost, proj 4.5, avg 3.2): 6
