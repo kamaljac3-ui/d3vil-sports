@@ -82,5 +82,12 @@
   "lines_sent": 1,
   "props_games": 15,
   "props_checked": 1
+ },
+ {
+  "week": 15,
+  "lines_slots": 8,
+  "lines_sent": 8,
+  "props_games": 16,
+  "props_checked": 16
  }
 ]

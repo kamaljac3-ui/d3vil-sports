@@ -1,25 +1,25 @@
-# NFL bots: season review (updated 2026-12-16)
+# NFL bots: season review (updated 2026-12-22)
 
 Ledger: `nfl/picks.json` (every graded pick), `nfl/delivery.json` (alerts sent per week). Graded by `nfl-lines/grade.js`.
 
-## Week 14
+## Week 15
 
 | pick type | record | win % | units | closing line |
 |---|---|---|---|---|
-| Props model | 4-4 | 50.0% | -1.43u |  |
-| Props 💰 stale | 0-3 | 0.0% | -3.00u |  |
-| Lines 💰 stale | 0-0 | - | +0.00u |  |
+| Props model | 24-14 | 63.2% | +4.72u |  |
+| Props 💰 stale | 5-1 | 83.3% | +3.15u |  |
+| Lines 💰 stale | 1-2 | 33.3% | +3.20u | 2/3 beat close |
 | Lines model ✅ | 0-0 | - | +0.00u |  |
 
-Alerts delivered: lines 1/6 slots, props game-day checks 1/15 games.
+Alerts delivered: lines 8/8 slots, props game-day checks 16/16 games.
 
 ## Season to date
 
 | pick type | record | win % | units | closing line |
 |---|---|---|---|---|
-| Props model | 146-156 | 48.3% | -34.52u |  |
-| Props 💰 stale | 19-21 | 47.5% | -3.63u |  |
-| Lines 💰 stale | 1-5 | 16.7% | -1.70u | 3/6 beat close |
+| Props model | 170-170 | 50.0% | -29.80u |  |
+| Props 💰 stale | 24-22 | 52.2% | -0.48u |  |
+| Lines 💰 stale | 2-7 | 22.2% | +1.50u | 5/9 beat close |
 | Lines model ✅ | 21-22-2 | 48.8% | -4.21u | 5/45 beat close |
 
 ## By week
@@ -38,21 +38,58 @@ Alerts delivered: lines 1/6 slots, props game-day checks 1/15 games.
 | 12 | 4-7 (-3.5u) | 2-2 (-0.2u) | 0-1 (-1.0u) |  | 8/10 |
 | 13 | 11-10 (-1.2u) | 2-0 (+1.9u) | 0-1 (-1.0u) |  | 3/6 |
 | 14 | 4-4 (-1.4u) | 0-3 (-3.0u) |  |  | 1/6 |
+| 15 | 24-14 (+4.7u) | 5-1 (+3.2u) | 1-2 (+3.2u) |  | 8/8 |
 
-## Week 14 picks
+## Week 15 picks
 
-- L Props model: Emmett Johnson Over 9.5 rushYds (FanDuel -114) -1.00u
-- W Props model: Kyle Monangai Under 1.5 rec (FanDuel -260) +0.38u
-- L Props 💰 stale: Christian Watson Over 72.5 recYds (fanduel -114) -1.00u
-- L Props 💰 stale: Derrick Henry Over 60.5 rushYds (fanduel -114) -1.00u
-- L Props 💰 stale: Tee Higgins Over 59.5 recYds (fanduel -114) -1.00u
-- L Props model: Josh Jacobs Under 53.5 rushYds (FanDuel -113) -1.00u
-- void Props model: Kaleb Johnson Over 6.5 rushYds (FanDuel -113)
-- L Props model: DJ Moore Under 4.5 rec (FanDuel -158) -1.00u
-- W Props model: Josh Jacobs Under 3.5 rec (FanDuel -160) +0.63u
-- W Props model: Christian Watson Under 75.5 recYds (FanDuel -113) +0.88u
-- L Props model: DJ Moore Under 51.5 recYds (FanDuel -113) -1.00u
-- W Props model: Matthew Golden Under 5.5 rec (FanDuel -148) +0.68u
+- W Props model: Josh Williams Under 21.5 rushYds (FanDuel -114) +0.88u
+- L Props model: Sean Tucker Under 63.5 rushYds (FanDuel -114) -1.00u
+- W Props model: Josh Downs Under 4.5 rec (FanDuel -180) +0.56u
+- L Props model: Jahmyr Gibbs Under 90.5 rushYds (FanDuel -114) -1.00u
+- W Props 💰 stale: Travis Hunter Under 4.5 recYds (fanduel -115) +0.87u
+- W Props 💰 stale: Zay Flowers Under 80.5 recYds (fanduel -114) +0.88u
+- W Props 💰 stale: Hunter Henry Over 2.5 rec (fanduel -132) +0.76u
+- W Props 💰 stale: Travis Kelce Over 3.5 rec (fanduel -130) +0.77u
+- W Props 💰 stale: Patrick Mahomes Under 228.5 passYds (fanduel -114) +0.88u
+- L Props 💰 stale: Javonte Williams Under 62.5 rushYds (fanduel -114) -1.00u
+- L Lines 💰 stale: PHI ML +570 (fanduel +570) -1.00u
+- L Lines 💰 stale: MIA ML +700 (fanduel +700) -1.00u
+- L Props model: Chase Brown Under 55.5 rushYds (FanDuel -114) -1.00u
+- W Props model: Josh Cameron Over 12.5 recYds (FanDuel -114) +0.88u
+- L Props model: Jakobi Meyers Over 30.5 recYds (FanDuel -114) -1.00u
+- W Props model: Nico Collins Under 66.5 recYds (FanDuel -114) +0.88u
+- void Props model: Kayshon Boutte Over 13.5 recYds (FanDuel -114)
+- W Props model: Jaylen Warren Under 3.5 rec (FanDuel -188) +0.53u
+- W Props model: Jacoby Brissett Under 233.5 passYds (FanDuel -114) +0.88u
+- W Props model: Derrick Henry Under 62.5 rushYds (FanDuel -114) +0.88u
+- W Props model: Zay Flowers Under 80.5 recYds (FanDuel -114) +0.88u
+- W Props model: Josh Williams Under 21.5 rushYds (FanDuel -114) +0.88u
+- W Props model: Ted Hurst III Under 3.5 rec (FanDuel -166) +0.60u
+- W Props model: Emeka Egbuka Under 4.5 rec (FanDuel -146) +0.68u
+- W Props model: Baker Mayfield Over 14.5 rushYds (FanDuel -114) +0.88u
+- W Props model: Sean Tucker Over 63.5 rushYds (FanDuel -114) +0.88u
+- L Props model: 5-leg parlay +2995 -1.00u
+- W Props model: Garrett Wilson Under 4.5 rec (FanDuel -106) +0.94u
+- W Props model: Harrison Wallace III Over 43.5 recYds (FanDuel -113) +0.88u
+- L Props model: Geno Smith Under 229.5 passYds (FanDuel -113) -1.00u
+- L Props model: Blake Corum Under 93.5 rushYds (FanDuel -113) -1.00u
+- W Props model: George Pickens Under 5.5 rec (FanDuel -174) +0.57u
+- W Props model: CeeDee Lamb Under 7.5 rec (FanDuel -136) +0.74u
+- W Props model: Evan Engram Under 2.5 rec (FanDuel -166) +0.60u
+- L Props model: Brock Bowers Under 5.5 rec (FanDuel -130) -1.00u
+- L Props model: Brock Bowers Under 63.5 recYds (FanDuel -113) -1.00u
+- L Props model: Bo Nix Under 233.5 passYds (FanDuel -113) -1.00u
+- W Props model: Fernando Mendoza Over 189.5 passYds (FanDuel -113) +0.88u
+- L Props model: Michael Mayer Over 22.5 recYds (FanDuel -113) -1.00u
+- L Props model: Michael Mayer Over 2.5 rec (FanDuel -128) -1.00u
+- L Props model: Justin Jefferson Under 7.5 rec (FanDuel -114) -1.00u
+- W Props model: Jahmyr Gibbs Over 83.5 rushYds (FanDuel -113) +0.88u
+- W Lines 💰 stale: NE ML +520 (fanduel +520) +5.20u
+- W Props model: Josh Downs Under 4.5 rec (FanDuel -180) +0.56u
+- L Props model: Eli Raridon Under 2.5 rec (FanDuel -180) -1.00u
+- W Props model: Josh Downs Under 41.5 recYds (FanDuel -114) +0.88u
+- W Props model: Patrick Mahomes Under 228.5 passYds (FanDuel -114) +0.88u
+- W Props model: Rashee Rice Under 3.5 rec (FanDuel -160) +0.63u
 
 ## By tag (season, excluding the retired lines ✅ picks)
 
@@ -60,25 +97,27 @@ Every pick logs its situation since Oct 25, 2026 (nfl-props/context.js), tagged 
 
 | tag | picks | record | units | beat close | avg CLV (pts) | avg CLV (win prob) |
 |---|---|---|---|---|---|---|
-| cb_missing | 2 | 0-2 | -2.00u | 50% of 2 |  | 0.001 |
+| cb_missing | 4 | 0-4 | -4.00u | 50% of 4 |  | 0.002 |
 | front7_missing_vs_run | 1 | 0-1 | -1.00u | 0% of 1 | 0.00 |  |
-| qb_changed | 27 | 13-14 | -3.14u |  |  |  |
-| qb_questionable | 1 | 0-1 | -1.00u | 0% of 1 | 0.00 |  |
+| late_season_warm_visitor | 1 | 0-1 | -1.00u | 0% of 1 |  | -0.000 |
+| qb_changed | 36 | 16-20 | -6.85u |  |  |  |
+| qb_questionable | 2 | 1-1 | +4.20u | 50% of 2 | 0.00 | 0.008 |
 | questionable | 19 | 6-13 | -8.34u |  |  |  |
-| teammate_out | 52 | 24-28 | -8.32u |  |  |  |
+| teammate_out | 56 | 28-28 | -4.80u |  |  |  |
 | wind_12_16 | 1 | 0-1 | -1.00u |  |  |  |
+| wind_16 | 10 | 9-1 | +10.09u | 100% of 1 |  | 0.008 |
 | wind_along_12 | 15 | 8-7 | -0.36u |  |  |  |
 | wind_cross_12 | 9 | 4-5 | -1.75u |  |  |  |
 | wind_cross_16 | 4 | 2-2 | -0.62u |  |  |  |
-| no tags (baseline) | 162 | 79-83 | -16.57u |  |  |  |
-| logged before context (pre Oct 25) | 80 | 39-41 | -3.63u | 67% of 3 | 3.00 | 0.001 |
+| no tags (baseline) | 184 | 93-91 | -13.41u |  |  |  |
+| logged before context (pre Oct 25) | 81 | 39-42 | -4.63u | 67% of 3 | 3.00 | 0.001 |
 
 ## By model version
 
 | version | picks | record | units | beat close | avg CLV (pts) | avg CLV (win prob) |
 |---|---|---|---|---|---|---|
 | before versioning | 74 | 39-35 | +2.37u | 67% of 3 | 3.00 | 0.001 |
-| lines-2026.10.24 | 3 | 0-3 | -3.00u | 33% of 3 | 0.00 | 0.001 |
-| props-2026.10.24 | 271 | 127-144 | -39.21u |  |  |  |
+| lines-2026.10.24 | 6 | 1-5 | +0.20u | 50% of 6 | 0.00 | 0.003 |
+| props-2026.10.24 | 315 | 156-159 | -31.35u |  |  |  |
 
-Props snap share: projected 66% vs actual 69% on 223 picks; role misreads (off by 15+ points): 56.
+Props snap share: projected 66% vs actual 69% on 259 picks; role misreads (off by 15+ points): 66.
