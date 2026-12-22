@@ -45,6 +45,7 @@ Logged as `ctx.model_version` on every pick since Oct 25, 2026 (`nfl-props/conte
 | Pass-yds bias: faster baselines (`LG_PRIOR_GAMES` 16 / 32 vs 64, Nov 24) | 2026 wk 4–11 and 2025 wk 4–18 | 2026 pass bias −4.89 → −4.47 / −4.63, MAE 63.13 → 63.11; 2025 MAE 60.43 → 60.44 | No gain in either season | **Rejected**; stay at 64 |
 | Passing-yards bias split into attempts vs yards per dropback (Dec 1, open question 5: season bias passed −5) | Throwaway backtest dump, team level (projected team dropbacks and yards per dropback vs actual, every team-game with a projected QB, no filter on who finished the game) | 2026 wk 4–12: team passing bias −2.2 yds (dropbacks 35.0 vs 35.0; yds/dropback 6.67 vs 6.76). 2025 wk 4–18: −0.4 (34.4 vs 34.2; 6.58 vs 6.67). Halves swing ±5 with no pattern | Both seasons: the team projection is on target. Full-game starters alone show −11 to −13, but that group is picked by outcome (benched QBs drop out), so it isn't a fair test | **No change.** The QB-row −5 comes from how passing splits between QBs in games with a change, not from attempts or efficiency. Question closed |
 | Two or more picks on one player, decision at 50 players (Dec 15) | Live FanDuel picks, latest alert per bet: 51 players | Multi 35-62 (36.1% vs 54.1% needed, −32.41u); singles 83-66 (55.7% vs 55.2% needed, +1.46u) | The backtest shows no such gap in 2025 or 2026 wk 4–10 (Nov 17 row), and the singles only break even | **No change.** Not a model property; a one-pick cap would cut losses, not make an edge. Closed unless `MODEL_PICKS` stays on |
+| Bengals running backs had no snap share (Dec 22, found through Chase Brown's empty `proj_snap`) | nflverse's snap file labels CIN backs `HB`; `SKILL` in `data.js` has no `HB`, so every CIN back's snaps were dropped and he fell back to usage shares. Fix: add `HB:"RB"` | CIN RB rush MAE 2025 18.87 → 18.72, 2026 22.39 → 22.08; rec 1.25 → 1.20, 1.58 → 1.52. League-wide unchanged (rush 21.38 → 21.40, 21.67 → 21.68) | **Bug, fix tested, waiting for a yes.** Bump `VERSIONS` with it. Only CIN is affected |
 | A CB who got torched the last 2 games | 2023–25 proxy (PBU/tackler) | Regresses almost fully next game (58.5 → 28.3 vs 26.0 average) | — | **Rejected** |
 
 ## Live record (graded by `nfl-lines/grade.js`, ledger `bot-results:nfl/`)
@@ -162,24 +163,40 @@ Backtest 2026 wk 4–14 (Dec 15): rec yds 21.31 vs 23.09 (bias −0.58), rec 1.4
 63.03 vs 67.18 (bias −3.64, was −3.13). Edge-call hit rates 64.2–69.2% (vs the recent average, not the book). Buckets calibrated
 (0.58–0.70 → 66.9%). No drift. 2025 wk 4–18 reference unchanged.
 
+**Dec 22 review (week 15):** best week so far. Model picks once per bet **22-11 (+6.28u, 66.7% vs 55.8% needed)**, all FanDuel, all game day (4 Friday
+picks were repeated or replaced on Sunday). Ledger row 24-14 (+4.72u) also counts 2 Friday repeats that won, the losing Friday side of two
+flips (Sean Tucker and Gibbs: Friday Under, game-day Over once Irving / Vaki and Pacheco were out) and the parlay (L, 1 of 5 legs). 1 void (Boutte). A
+no-edge bettor wins 22+ of these 33 about 9% of the time, so this proves nothing alone. **Season FanDuel 140-139 (50.2% vs 54.9% needed, model
+said 63.8%), −24.67u** on 279 bets in 73 games; resampling whole games gives −56u to +6u, above zero 5.5% of the time. Unders 106-100, Overs
+34-39. Edge <8 / 8–15 / 15+ pts: 53.6% / 49.3% / 40.7%. Rush-yds Unders 19-14 (+2.74u). Multi 37-66 (2-4 this week), singles 103-73 (20-7).
+Tags: no tags 74-69, teammate_out 27-27 (4-0 this week, all Overs but Collins), qb_changed 16-20 (3-6), questionable 5-13 (none this week), any wind 14-11.
+Snap 15+ over projection 18-21; no projected snap 2-9 (Chase Brown was the HB bug above). Misses: Bowers U5.5/U63.5 (9 for 110) and Nix U233.5
+(326) in one game; Corum U93.5 (149, 81% of snaps vs 51% projected). 💰 stale props **5-1 (+3.15u)**; season **24-22 (−0.48u)**: Unders 15-6,
+Overs 9-16. Parlay retry bug didn't fire (sent on the first try).
+
+**Delivery week 15: 16/16 games**, all 80 min out (see nfl-lines question 5). **Old prices again:** the 11:40 AM Sunday and 6:55 PM Monday alerts downloaded the
+whole FanDuel slate, then priced off Friday's: Downs U4.5 −180, Flowers U80.5 −114 and Williams U21.5 −114 match Friday's quotes exactly.
+
+Backtest 2026 wk 4–15 (Dec 22): rec yds 21.31 vs 23.08 (bias −0.61), rec 1.48 vs 1.56 (−0.01), rush 21.67 vs 23.07 (−0.24), pass 62.26 vs
+67.33 (bias −3.50, was −3.64). Edge-call hit rates 64.7–70.3% (vs the recent average, not the book). Buckets calibrated (0.58–0.70 → 67.4%). No drift.
+2025 wk 4–18 reference unchanged.
+
 ## Open questions for the weekly review
 
-1. **Live edge vs FanDuel (most important):** 246 FanDuel picks, 48.0% vs 54.7% needed, −30.95u; bigger claimed edges do worse.
-   `MODEL_PICKS=0` (shadow log) proposed Nov 17, Nov 24, Dec 1, Dec 8, Dec 15.
-2. **Fresh game-day prices** (`ODDS_ON_GAMEDAY=1`, proposed since Nov 24). Still off. Week 14's BUF@GB picks did get same-hour prices, but
-   only because the parlay retry bug above kept refreshing them; fixing that bug without this setting brings old prices back.
-3. **Delivery (urgent):** 1/15 checks. Replay of real start times, weeks 10–14: relay with an 18 h look-ahead reaches every game; 12 h
-   misses 1 (w13) and 2 (w14). See nfl-lines/LEARNINGS.md question 5.
+1. **Live edge vs FanDuel (most important):** 279 FanDuel picks, 50.2% vs 54.9% needed, −24.67u, after a 22-11 week. Bigger claimed edges still do
+   worse. `MODEL_PICKS=0` (shadow log) proposed since Nov 17. If picks stay on: does week 16 hold above the price?
+2. **Fresh game-day prices** (`ODDS_ON_GAMEDAY=1`, proposed since Nov 24). Still off; three week-15 picks repeated Friday's price exactly.
+3. **Delivery:** 16/16 in week 15 on GitHub's luck; week-16 slate replays at 3 to 16 of 16 games without the relay, 16 of 16 with it. See nfl-lines question 5.
 4. ~~Two picks on one player~~ closed Dec 15 (see angle row).
-5. ~~Passing yards~~ closed Dec 1. Team-level re-open bar ±8; QB-row bias −3.64.
-6. **Reporting fixes** (once per game, parlay row, FanDuel-only row, keep `sharp`): waiting since Nov 10; dedupe by hand.
-7. **Thin-data picks:** `MIN_PICK_GAMES=2` waiting since Nov 10 (live 2-8).
-8. **Role reads:** snap 15+ over projection 14-18. "Snap dip" tag (Nov 3) waiting. New example the other way: a backup whose snaps
-   collapse when the starter returns (Emmett Johnson). Grade at 50+ (32 now).
-9. **Questionable / inactive players at game day:** 5-13 on 18 picks, worst tag. ESPN's game roster has `active` and `didNotPlay` fields, but
-   after the game `active` is false for everyone, so it can't be tested afterwards: log it live at the 80-minute check first.
-10. **💰 stale props:** 19-21 on 40 (Overs 7-16, Unders 12-5). Watch until 50; then decide whether Overs stay.
+5. ~~Passing yards~~ closed Dec 1. Team-level re-open bar ±8; QB-row bias −3.50.
+6. **Reporting fixes** (once per bet, flips keep the latest side, parlay row, FanDuel-only row, keep `sharp`): waiting since Nov 10; dedupe by hand.
+7. **Thin-data picks:** `MIN_PICK_GAMES=2` waiting since Nov 10 (live 2-8, not counting Chase Brown).
+8. **Role reads:** snap 15+ over projection 18-21 on 39. "Snap dip" tag (Nov 3) waiting. Grade at 50+.
+9. **Questionable / inactive players at game day:** 5-13 on 18 picks, worst tag, none in week 15. ESPN's game roster has `active` and `didNotPlay` fields,
+   but after the game `active` is false for everyone, so it can't be tested afterwards: log it live at the 80-minute check first.
+10. **💰 stale props:** 24-22 on 46 (Overs 9-16, Unders 15-6). Reaches 50 next week: decide then whether Overs stay.
 11. **Wind:** direction multiplier proposal (Oct 27) waiting. 8 vs 12 mph: re-check at season's end.
-12. **Rushing yards:** bias +0.11, live Unders 17-12. Settled unless the bias passes +2.
+12. **Rushing yards:** bias −0.24, live Unders 19-14. Settled unless the bias passes ±2.
+13. **HB label fix** (Bengals backs): tested, waiting for a yes.
 
 - **🎯 Parlays (2026-10-29):** Sunday 5-leg props parlay at 11:45 AM ET. Legs are treated as independent (one per game). Grade on the legs first (do the legs win at their blended chance?) and on the price: a parlay only pays if each leg's edge beats the book's cut five times over. Under ~50 parlays the W-L is pure luck (a fair 5-leg hits ~5-10%); judge the legs, not the tickets.
