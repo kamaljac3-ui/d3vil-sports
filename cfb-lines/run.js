@@ -49,7 +49,8 @@ async function modelContext(ctx){
 
 // Usual starting QB per team: most starts (most pass attempts, 8+) in its last 3 games.
 async function usualQBs(ctx,wk){
-  const box={};for(let w=Math.max(1,wk-4);w<wk;w++)Object.assign(box,await D.passers(S,S,w,w<wk-1?24*30:12));
+  // D.POST (20) itself is never a real week: wk===D.POST would ask CFBD for postseason week 0, a 400.
+  const box={};for(let w=Math.max(1,wk-4);w<wk;w++){if(w===D.POST)continue;Object.assign(box,await D.passers(S,S,w,w<wk-1?24*30:12));}
   const st={};
   for(const g of ctx.games.filter(g=>g.done&&g.wk<wk))for(const t of [g.home,g.away]){const q=box[g.id]&&box[g.id][t]&&box[g.id][t][0];
     if(q&&q.att>=8)(st[t]||(st[t]=[])).push(q);}
